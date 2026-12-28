@@ -27,5 +27,14 @@ layout: compress
 
     {% include scripts.html %}
 
+    <!-- Re-fit the header menu once the web fonts have loaded -->
+    <script>
+      (function () {
+        function refit() { window.dispatchEvent(new Event('resize')); }
+        window.addEventListener('load', refit);
+        if (document.fonts) { document.fonts.ready.then(refit); }
+      })();
+    </script>
+
   </body>
 </html>

@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-My CV is listed below. You can also find a downloadable pdf version [here](https://rossgore.github.io/files/fullcv_RossJGore.pdf).
+My CV is listed below. You can also find a downloadable pdf version [here](https://rossgore.github.io/files/fullcv_RossJGore.pdf). You can also browse my [talks and presentations](/talks/) and [service](/service/service/).
 
 Education
 ======

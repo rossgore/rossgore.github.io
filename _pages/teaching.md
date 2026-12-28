@@ -36,3 +36,7 @@ Alexander Nwala. Advisor(s): Michael Nelson and Michele Wiegle. (Summer 2020). _
 {% for post in site.teaching reversed %}
   {% include archive-single.html %}
 {% endfor %}
+
+## Service
+
+Read about my [community, university and professional service](/service/service/).

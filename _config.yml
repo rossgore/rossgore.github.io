@@ -25,19 +25,19 @@ author:
   name             : "Dr. Ross Gore"
   pronouns         : # example: "he/his"  
   bio              : "I am a Research Associate Professor at Old Dominion University. My work focuses on data science and predictive analytics. I am passionate about extracting useful information from new and diverse data sources to help inform decision making."
-  location         : "Suffolk, VA 23435"
+  location         :
   employer         : "Old Dominion University"
   uri              : # URL
   email            : "rgore@odu.edu" 
 
   # Academic websites
-  arxiv            : "https://arxiv.org/search/cs?searchtype=author&query=Gore%2C+Ross"
+  arxiv            :
   googlescholar    : "https://scholar.google.com/citations?user=Sp4pikIAAAAJ"
   impactstory      : # URL
   orcid            : "http://orcid.org/0000-0003-4065-6146"
-  semantic         : "https://www.semanticscholar.org/author/Ross-Gore/1843121"
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=ross+gore"
-  researchgate     : "https://www.researchgate.net/profile/Ross-Gore"
+  semantic         :
+  pubmed           :
+  researchgate     :
   ieee             : "https://ieeexplore.ieee.org/author/37086128573"
 
   # Repositories and software development
@@ -49,7 +49,7 @@ author:
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  twitter          : "rossgore"
+  twitter          :
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
@@ -96,7 +96,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true      # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
@@ -303,10 +303,10 @@ whitelist:
 #  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
 #  - <base_path/my-awesome-category/index.html ~> path: /
 category_archive:
-  type: liquid
+  type: # removed with the template archive pages
   path: /categories/
 tag_archive:
-  type: liquid
+  type: # removed with the template archive pages
   path: /tags/
 # https://github.com/jekyll/jekyll-archives
 # jekyll-archives:

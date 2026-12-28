@@ -5,20 +5,20 @@
 # prevent it from being included in the site.
 
 main:
+  - title: "Research"
+    url: /research/research/
+
   - title: "Publications"
     url: /publications/
 
-  - title: "Talks"
-    url: /talks/    
-
-  - title: "Teaching"
-    url: /teaching/    
-    
-  - title: "CV"
-    url: /cv/
-    
-  - title: "Funded Research"
+  - title: "Funding"
     url: /portfolio/
 
   - title: "In the News"
     url: /news/
+
+  - title: "Teaching"
+    url: /teaching/
+
+  - title: "CV"
+    url: /cv/

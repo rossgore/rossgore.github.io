@@ -7,6 +7,31 @@ author_profile: true
 
 {% include base_path %}
 
+## Highlighted Awards
+
+<div class="project-cards">
+  <section class="project-card">
+    <h3>Distributed Virtual Readiness Testing for Autonomies</h3>
+    <p class="award-amount">$974,999</p>
+    <p>Principal Investigator, National Security Technology Accelerator, 2026 to 2027</p>
+  </section>
+  <section class="project-card">
+    <h3>Modeling Religious Change</h3>
+    <p class="award-amount">$4,112,707</p>
+    <p>Principal Investigator, John Templeton Foundation, 2020 to 2023</p>
+  </section>
+  <section class="project-card">
+    <h3>Federal Systems Integration and Management Center (FEDSIM)</h3>
+    <p class="award-amount">$1,727,908.99</p>
+    <p>Co-Principal Investigator, Frontier Technology Inc., 2021 to 2024</p>
+  </section>
+  <section class="project-card">
+    <h3>Center of Excellence in Cyber Security</h3>
+    <p class="award-amount">$984,352</p>
+    <p>Co-Principal Investigator, Norfolk State University, 2015 to 2019</p>
+  </section>
+</div>
+
 ## Grants Awarded
 
 ### Principal Investigator (PI)
