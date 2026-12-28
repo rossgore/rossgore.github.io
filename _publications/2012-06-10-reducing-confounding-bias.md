@@ -2,6 +2,7 @@
 title: "Reducing confounding bias in predicate-level statistical debugging metrics"
 collection: publications
 category: conferences
+topics: [verification]
 permalink: /publication/2012-reducing-confounding-bias
 excerpt: 'This paper presents methods for reducing confounding bias in predicate-level statistical debugging metrics, improving the accuracy and reliability of software debugging techniques.'
 date: 2012-06-10

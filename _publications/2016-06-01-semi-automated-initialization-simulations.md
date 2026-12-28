@@ -2,6 +2,7 @@
 title: "Semi-automated initialization of simulations: an application to healthcare"
 collection: publications
 category: manuscripts
+topics: [simulation, health]
 permalink: /publication/2016-semi-automated-initialization-simulations
 excerpt: 'This paper presents a semi-automated approach for initializing simulations, with a specific application to healthcare scenarios.'
 date: 2016-01-01

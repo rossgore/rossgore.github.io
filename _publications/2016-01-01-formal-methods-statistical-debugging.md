@@ -2,6 +2,7 @@
 title: "Formal methods, statistical debugging and exploratory analysis in support of system development: Towards a verification and validation calculator tool"
 collection: publications
 category: manuscripts
+topics: [verification]
 permalink: /publication/2016-formal-methods-statistical-debugging
 excerpt: 'This paper discusses the integration of formal methods, statistical debugging, and exploratory analysis to support system development, proposing a verification and validation calculator tool.'
 date: 2016-01-01

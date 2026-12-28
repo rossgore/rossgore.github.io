@@ -2,6 +2,7 @@
 title: "Applying enhanced fault localization technology to Monte Carlo simulations"
 collection: publications
 category: conferences
+topics: [verification]
 permalink: /publication/2011-fault-localization-monte-carlo
 excerpt: 'This paper presents an application of enhanced fault localization techniques to Monte Carlo simulations, improving the ability to identify and diagnose issues in complex stochastic models.'
 date: 2011-01-01

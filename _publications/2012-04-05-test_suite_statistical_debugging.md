@@ -2,6 +2,7 @@
 title: "Modifying test suite composition to enable effective predicate-level statistical debugging"
 collection: publications
 category: conferences
+topics: [verification]
 permalink: /publication/2012-test-suite-statistical-debugging
 excerpt: 'This paper discusses techniques for modifying test suite composition to improve the effectiveness of predicate-level statistical debugging, enhancing software testing and fault localization processes.'
 date: 2012-01-01

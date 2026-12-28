@@ -2,6 +2,7 @@
 title: "Causal program slicing"
 collection: publications
 category: conferences
+topics: [verification]
 permalink: /publication/2009-causal-program-slicing
 excerpt: 'This paper introduces causal program slicing, a technique that combines program slicing with causal inference to identify the parts of a program that are causally related to specific behaviors or outputs.'
 date: 2009-01-01

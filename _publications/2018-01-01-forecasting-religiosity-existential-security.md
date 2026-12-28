@@ -2,6 +2,7 @@
 title: "Forecasting changes in religiosity and existential security with an agent-based model"
 collection: publications
 category: manuscripts
+topics: [social]
 permalink: /publication/2018-forecasting-religiosity-existential-security
 excerpt: 'This paper uses an agent-based model to forecast changes in religiosity and existential security, exploring the dynamics between these factors.'
 date: 2018-01-01

@@ -2,6 +2,7 @@
 title: "Application of one-, three-, and seven-day forecasts during early onset on the COVID-19 epidemic dataset using moving average, autoregressive, autoregressive moving average, autoregressive integrated moving average, and naïve forecasting methods"
 collection: publications
 category: manuscripts
+topics: [health]
 permalink: /publication/2021-covid19-forecasting-methods
 excerpt: 'This paper applies various forecasting methods to predict COVID-19 cases during the early onset of the epidemic, comparing different time horizons and statistical techniques.'
 date: 2021-01-01

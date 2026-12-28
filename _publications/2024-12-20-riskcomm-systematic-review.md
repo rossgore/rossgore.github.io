@@ -2,6 +2,7 @@
 title: "Enhancing risk and crisis communication with computational methods: A systematic literature review"
 collection: publications
 category: manuscripts
+topics: [communication]
 permalink: /publication/2024-riskcomm-systematic-review
 excerpt: 'This paper reviews recent risk communication literature and highlights the need for more research on computational methods to improve both aspects of message construction efficacy and efficiency.'
 date: 2024-12-15

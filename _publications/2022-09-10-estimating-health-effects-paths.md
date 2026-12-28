@@ -2,6 +2,7 @@
 title: "Estimating the health effects of adding bicycle and pedestrian paths at the census tract level: multiple model comparison"
 collection: publications
 category: manuscripts
+topics: [health]
 permalink: /publication/2022-estimating-health-effects-paths
 excerpt: 'This paper compares multiple models to estimate the health effects of adding bicycle and pedestrian paths at the census tract level.'
 date: 2022-01-01

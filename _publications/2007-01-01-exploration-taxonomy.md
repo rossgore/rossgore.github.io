@@ -2,6 +2,7 @@
 title: "An exploration-based taxonomy for emergent behavior analysis in simulations"
 collection: publications
 category: conferences
+topics: [simulation, verification]
 permalink: /publication/2007-exploration-taxonomy
 excerpt: 'This paper presents a taxonomy for analyzing emergent behavior in simulations. It provides a structured approach to explore and categorize unexpected behaviors that arise in complex simulation models.'
 date: 2007-01-01

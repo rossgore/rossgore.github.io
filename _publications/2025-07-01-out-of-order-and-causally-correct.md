@@ -2,6 +2,7 @@
 title: "Out of Order and Causally Correct: Ready Event Discovery through Data-Dependence Analysis"
 collection: publications
 category: conferences
+topics: [simulation]
 permalink: /publication/2025-out-of-order-and-causally-correct
 excerpt: 'This paper explores Data-dependence analysis for identifying causally-unordered events in simulations. Utilizing a novel event graph formalism is used for the identification of ready events and scheduling dependencies. Experimental testing on several discrete-event simulation models demonstrates the ability to locate and execute numerous events, dependent on model characteristics. This research provides a foundation for developing a parallel runtime framework, enabling dynamically identify and execute ready events in a multi-threaded environment.'
 date: 2025-07-01

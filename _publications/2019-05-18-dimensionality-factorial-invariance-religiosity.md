@@ -2,6 +2,7 @@
 title: "Dimensionality and factorial invariance of religiosity among Christians and the religiously unaffiliated: A cross-cultural analysis based on the International Social Survey Programme"
 collection: publications
 category: manuscripts
+topics: [social]
 permalink: /publication/2019-dimensionality-factorial-invariance-religiosity
 excerpt: 'This paper examines the dimensionality and factorial invariance of religiosity across different cultural contexts, focusing on Christians and the religiously unaffiliated.'
 date: 2019-01-01

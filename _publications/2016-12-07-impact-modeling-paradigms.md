@@ -2,6 +2,7 @@
 title: "The impact of modeling paradigms on the outcome of simulation studies: An experimental case study"
 collection: publications
 category: conferences
+topics: [simulation]
 permalink: /publication/2016-impact-modeling-paradigms
 excerpt: 'This paper presents an experimental case study on the impact of modeling paradigms on simulation study outcomes.'
 date: 2016-01-01

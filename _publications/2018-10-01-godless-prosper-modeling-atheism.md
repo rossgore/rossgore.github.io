@@ -2,6 +2,7 @@
 title: "Why do the godless prosper? Modeling the cognitive and coalitional mechanisms that promote atheism"
 collection: publications
 category: manuscripts
+topics: [social]
 permalink: /publication/2018-godless-prosper-modeling-atheism
 excerpt: 'This paper models the cognitive and coalitional mechanisms that promote atheism, exploring why non-religious individuals may prosper.'
 date: 2018-01-01

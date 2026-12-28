@@ -21,10 +21,10 @@ repository               : "rossgore.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "ross-gore-headshot-2026.jpg"
   name             : "Dr. Ross Gore"
   pronouns         : # example: "he/his"  
-  bio              : "I am Research Associate Professor at Old Dominion University My work focuses on data science and predictive analytics. I am is passionate about extracting useful information from new and diverse data sources to help inform decision making."
+  bio              : "I am a Research Associate Professor at Old Dominion University. My work focuses on data science and predictive analytics. I am passionate about extracting useful information from new and diverse data sources to help inform decision making."
   location         : "Suffolk, VA 23435"
   employer         : "Old Dominion University"
   uri              : # URL
@@ -54,11 +54,13 @@ author:
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
   books:
-    title: 'Books'
+    title: 'Books and Book Chapters'
   manuscripts:
     title: 'Journal Articles'    
   conferences:
     title: 'Conference Papers'
+  preprints:
+    title: 'Preprints'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"

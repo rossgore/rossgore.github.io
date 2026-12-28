@@ -2,6 +2,7 @@
 title: "Markov chain modeling of cyber threats"
 collection: publications
 category: manuscripts
+topics: [cybersecurity]
 permalink: /publication/2017-markov-chain-cyber-threats
 excerpt: 'This paper presents the application of Markov chain modeling to analyze and predict cyber threats, providing insights into cybersecurity risk assessment and management.'
 date: 2017-01-01

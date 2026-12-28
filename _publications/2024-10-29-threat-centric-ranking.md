@@ -2,6 +2,7 @@
 title: "A Relevance Model for Threat-Centric Ranking of Cybersecurity Vulnerabilities"
 collection: publications
 category: manuscripts
+topics: [cybersecurity]
 permalink: /publication/2024-threat-centric-ranking
 excerpt: 'This paper presents a framework for vulnerability management that uses public data sources and adversary criteria from MITRE ATT&CK to prioritize vulnerabilities, demonstrating significant improvements over CVSS in identifying targeted vulnerabilities and reducing patching costs.'
 date: 2024-10-01

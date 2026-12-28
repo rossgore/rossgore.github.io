@@ -2,6 +2,7 @@
 title: "Modeling radicalization and violent extremism"
 collection: publications
 category: manuscripts
+topics: [social]
 permalink: /publication/2020-modeling-radicalization-extremism
 excerpt: 'This paper presents models for understanding and analyzing the processes of radicalization and violent extremism using computational or theoretical approaches.'
 date: 2020-08-01

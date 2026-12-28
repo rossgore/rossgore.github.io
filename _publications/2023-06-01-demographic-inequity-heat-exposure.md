@@ -2,6 +2,7 @@
 title: "Understanding and assessing demographic (in)equity resulting from extreme heat and direct sunlight exposure due to lack of tree canopies in Norfolk, VA using agent-based modeling"
 collection: publications
 category: manuscripts
+topics: [social, health]
 permalink: /publication/2023-demographic-inequity-heat-exposure
 excerpt: 'This paper uses agent-based modeling to assess demographic inequity resulting from extreme heat and direct sunlight exposure due to lack of tree canopies in Norfolk, VA.'
 date: 2023-01-01

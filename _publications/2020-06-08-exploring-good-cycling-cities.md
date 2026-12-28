@@ -2,6 +2,7 @@
 title: "Exploring good cycling cities using multivariate statistics"
 collection: publications
 category: manuscripts
+topics: [health]
 permalink: /publication/2020-exploring-good-cycling-cities
 excerpt: 'This study investigates the characteristics of 119 cities to explore what factors help make a city good for cycling using multivariate statistical techniques.'
 date: 2020-01-01

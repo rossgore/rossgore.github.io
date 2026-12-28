@@ -2,6 +2,7 @@
 title: "You are what you tweet: connecting the geographic variation in Americas obesity rate to twitter content"
 collection: publications
 category: manuscripts
+topics: [health, communication]
 permalink: /publication/2015-tweet-obesity-rate
 excerpt: 'This paper explores the relationship between Twitter content and geographic variations in obesity rates across America, using social media data to understand health trends.'
 date: 2015-01-01

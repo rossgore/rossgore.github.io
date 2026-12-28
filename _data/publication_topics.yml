@@ -1,0 +1,16 @@
+# Topic filters on the Publications page.
+# Add "topics: [ai, health]" to a file in _publications to place it under a filter.
+- id: ai
+  title: "AI and Machine Learning"
+- id: cybersecurity
+  title: "Cybersecurity"
+- id: health
+  title: "Health"
+- id: social
+  title: "Social Simulation"
+- id: simulation
+  title: "Modeling and Simulation"
+- id: verification
+  title: "Debugging and Validation"
+- id: communication
+  title: "Risk Communication and Social Media"

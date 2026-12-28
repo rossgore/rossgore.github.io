@@ -2,6 +2,7 @@
 title: "Observations on the practice and profession of modeling and simulation: A survey approach"
 collection: publications
 category: manuscripts
+topics: [simulation]
 permalink: /publication/2018-observations-modeling-simulation
 excerpt: 'This paper presents findings from a survey on the practice and profession of modeling and simulation, providing insights into the field.'
 date: 2018-01-01

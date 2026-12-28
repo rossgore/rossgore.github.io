@@ -2,6 +2,7 @@
 title: "An overview of modeling and simulation using content analysis"
 collection: publications
 category: manuscripts
+topics: [simulation]
 permalink: /publication/2015-overview-modeling-simulation
 excerpt: 'This paper provides an overview of modeling and simulation using content analysis techniques, offering insights into trends and patterns in the field.'
 date: 2015-01-01

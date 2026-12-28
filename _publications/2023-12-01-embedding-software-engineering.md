@@ -2,6 +2,7 @@
 title: "Embedding Software Engineering in Mixed Methods Research: Computationally Enhanced Risk Communication"
 collection: publications
 category: manuscripts
+topics: [communication]
 permalink: /publication/2023-embedding-software-engineering
 excerpt: 'This paper explores the integration of software engineering techniques into mixed methods research, focusing on computationally enhanced approaches for risk communication.'
 date: 2023-01-01

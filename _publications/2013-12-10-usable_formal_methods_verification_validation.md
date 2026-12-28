@@ -2,6 +2,7 @@
 title: "The need for usable formal methods in verification and validation"
 collection: publications
 category: conferences
+topics: [verification]
 permalink: /publication/2013-usable-formal-methods-verification-validation
 excerpt: 'This paper discusses the importance of developing usable formal methods for verification and validation in simulation and modeling.'
 date: 2013-12-10

@@ -2,6 +2,7 @@
 title: "Simulation for cybersecurity: state of the art and future directions"
 collection: publications
 category: manuscripts
+topics: [simulation, cybersecurity]
 permalink: /publication/2021-simulation-cybersecurity
 excerpt: 'This paper reviews the state of the art in cybersecurity simulation and outlines future directions for research and application in this field.'
 date: 2021-01-01

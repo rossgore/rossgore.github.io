@@ -2,6 +2,7 @@
 title: "Mobile data as public health decision enabler: a case study of cardiac and neurological emergencies"
 collection: publications
 category: conferences
+topics: [health]
 permalink: /publication/2015-mobile-data-public-health
 excerpt: 'This paper explores the use of mobile data in public health decision-making, focusing on a case study involving cardiac and neurological emergencies.'
 date: 2015-01-01

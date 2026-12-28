@@ -13,7 +13,7 @@ My CV is listed below. You can also find a downloadable pdf version [here](https
 
 Education
 ======
-* Ph.D in Computer Science, University of Virginia, 2012
+* Ph.D. in Computer Science, University of Virginia, 2012
 * M.S. in Computer Science, University of Virginia, 2007
 * B.S. in Computer Science, University of Richmond, 2003
 
@@ -25,15 +25,15 @@ Work experience
 * Summer 2014: Research Assistant Professor
   * Old Dominion University | Virginia Modeling Analysis and Simulation Center | 
 
-- Lead research on data science and predictive analytics in areas ranging including the obesity epidemic in the USA, improving risk communication, and religiosity and extremism in the Middle East. In total this work has yielded $698,869 ($330,130 of Credit) in externally funded research with me serving as principal investigator.
+- Lead research on data science and predictive analytics in areas including the obesity epidemic in the USA, improving risk communication, and religiosity and extremism in the Middle East. In total this work has yielded more than $7,000,000 ($5,000,000+ of Credit) in externally funded research with me serving as principal investigator.
 
-- Co-led research by extracting useful information from new and diverse data sources to help inform decision making in domains from cyber security (understanding Advanced Persistent Cyber Threats), medical (studying the efficacy of game-based training for critical care personnel in the armed forces), emergency services (providing risk analysis for bioterror threats) and Department of Defense (DoD) applications (developing algorithms to effective search databases to facilitate the United States Navy establishing internal partnering agreements with ally nations). In total with work has yielded $6,050,108 ($1,113,127 of Credit) in externally funded research as co-principal investigator.
+- Co-led research by extracting useful information from new and diverse data sources to help inform decision making in domains from cyber security (understanding Advanced Persistent Cyber Threats), medical (studying the efficacy of game-based training for critical care personnel in the armed forces), emergency services (providing risk analysis for bioterror threats) and Department of Defense (DoD) applications (developing algorithms to effectively search databases to facilitate the United States Navy establishing international partnering agreements with ally nations).
 
-- Conduct research on simulation validation and debugging. Support simulation platforms are testing grounds for these methods with partial funding from principal investigator and co-principal investigator efforts (7 journal publications, 14 peer-reviewed conference papers and 3 book chapters).
+- Conduct research on simulation validation and debugging. Support simulation platforms as testing grounds for these methods with partial funding from principal investigator and co-principal investigator efforts (20+ journal publications, 30+ peer-reviewed conference papers and 3 book chapters).
 
 * Summer 2013: Visiting Assistant Professor
   * Gettysburg College | Department of Computer Science | 
-- Taught computer science courses and supervise research for undergraduate students (3 courses covering 6 section taught, 2 undergraduate research projects supervised).
+- Taught computer science courses and supervised research for undergraduate students (3 courses covering 6 sections taught, 2 undergraduate research projects supervised).
 
 * Summer 2012: Post Doctoral Research Associate
   * Old Dominion University | Virginia Modeling Analysis and Simulation Center | 
@@ -65,7 +65,12 @@ Teaching
   
 Awards and Honors
 ======
+- Institute of Coastal Adaptation and Resilience (ICAR) Fellow (2025)
+- Honorable Mention: 2024 Norfolk Datathon
+- Coastal Virginia (CoVA) Commonwealth Cyber Initiative (CCI) Fellow (2024)
 - Sigma Xi Scientific Research Honor Society (2024)
+- 2nd Place: 2023 Norfolk Datathon
+- Honorable Mention: 2022 Norfolk Datathon
 - Data for Refugees Challenge (D4R) Safety and Security Prize Winner: Characterizing the mobile phone use patterns of refugee hosting provinces in Turkey (2019)
 - Orange Data 4 Development (D4D) Practical Application Prize Winner: Mobile Data as Public-Health Decision Enabler (2015)
 - Finalist: Best Paper at the Winter Simulation Conference (2011)
@@ -78,13 +83,14 @@ Awards and Honors
 
 University Service
 ======
+- Leadership Team of ODU HEROES Initiative
 - Member of ODU High Performance Computing Committee
 - ODU / HRBRC research faculty search committees (three)
 - ODU / HRBRC project scientist search committees (three)
 - ODU HPC research scientist search committee
 - VMASC/ODU project scientist search committees (three)
-- Served on 3 ODU graduate student PhD dissertation committees (CMSE & CS Depts.)
-- Represented Old Dominion University at the 2014 and 2017 Annual Capitol Hill Modeling & Simulation Expo – presented research from Old Dominion University to house of representative members, senators and staff aides
+- Served on 5 ODU graduate student PhD dissertation committees (CMSE & CS Depts.)
+- Represented Old Dominion University at the 2014 and 2017 Annual Capitol Hill Modeling & Simulation Expo – presented research from Old Dominion University to House of Representatives members, senators and staff aides
 
 Membership in Professional Societies
 ======
@@ -120,15 +126,17 @@ Publication Peer-Reviewer
 
 ### Conference Organizing
 
+- Member of Program Committee – 2023 – 2024 International Conference on Data Science, Technology, and Applications (DATA). This entails 2 consecutive years of serving on the Program Committee.
 - Member of Program Committee - 2021 – 2024 Annual Modeling and Simulation Conference (ANNSIM). This entails 3 consecutive years of serving on the Program Committee.
-- Member of Program Committee - 2014 - 2020 SCS Spring Simulation Conference. This entails 7 consecutive years of serving on the Program Committee.
-- Member of Program Committee - 2014 - 2021 SCS Winter Simulation Conference. This entails 8 consecutive years of serving on the Program Committee.
+- Member of Program Committee - 2014 - 2026 SCS Spring Simulation Conference. This entails 12 consecutive years of serving on the Program Committee.
+- Member of Program Committee - 2014 - 2026 SCS Winter Simulation Conference. This entails 12 consecutive years of serving on the Program Committee.
 - Member of Program Committee – 2014, 2015, 2018 MODSIM World Conference.
 - Tutorial Chair – 2016 SCS Spring Simulation Conference, Pasadena, CA
 
 ## Community Engagement
 
-- Co-led VMASC/ODU team that participated in the 2022 City of Norfolk Datathon (Honorable Mention) and 2023 Hampton Roads Datathon (2nd Place Overall).
+- Member of hosting committee for 2024 Hampton Roads Datathon. Helped shape the topic and event experience, identified judges, and organized prize support for participants.
+- Co-led VMASC/ODU team that participated in the 2022 City of Norfolk Datathon (Honorable Mention) and the 2023/2024 Hampton Roads Datathon (2nd Place / Honorable Mention).
 - Participated in the analysis and writeup of State of the Region: Hampton Roads 2018
 - Work on understanding health effects of bicycle and pedestrian paths in Hampton Roads area with two presentations given to advocates and decision makers (2017).
 - Created data analytics dashboard and annual reporting capability for Portsmouth Fire, Rescue and Emergency Services related to performance evaluation (2015).

@@ -2,6 +2,7 @@
 title: "Modeling and simulation framework for systems engineering"
 collection: publications
 category: manuscripts
+topics: [simulation]
 permalink: /publication/2014-modeling-simulation-framework
 excerpt: 'This paper presents a comprehensive framework for applying modeling and simulation techniques to systems engineering problems.'
 date: 2014-01-01

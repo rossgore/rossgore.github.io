@@ -2,6 +2,7 @@
 title: "A characterization of cybersecurity simulation scenarios"
 collection: publications
 category: conferences
+topics: [simulation, cybersecurity]
 permalink: /publication/2016-characterization-cybersecurity-scenarios
 excerpt: 'This paper provides a characterization of cybersecurity simulation scenarios.'
 date: 2016-01-01

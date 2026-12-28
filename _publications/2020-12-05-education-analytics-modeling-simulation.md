@@ -2,6 +2,7 @@
 title: "Education in analytics needed for the modeling & simulation process"
 collection: publications
 category: conferences
+topics: [simulation]
 permalink: /publication/2020-education-analytics-modeling-simulation
 excerpt: 'This paper discusses the need for education in analytics to support the modeling and simulation process, highlighting the importance of analytical skills in M&S.'
 date: 2020-01-01

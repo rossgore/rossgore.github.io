@@ -2,6 +2,7 @@
 title: "Identifying key papers within a journal via network centrality measures"
 collection: publications
 category: manuscripts
+topics: [simulation]
 permalink: /publication/2016-identifying-key-papers
 excerpt: 'This paper presents a method for identifying key papers within a journal using network centrality measures.'
 date: 2016-01-01

@@ -2,6 +2,7 @@
 title: "Toward a formalism of modeling and simulation using model theory"
 collection: publications
 category: manuscripts
+topics: [simulation]
 permalink: /publication/2014-formalism-modeling-simulation
 excerpt: 'This paper proposes a formalism for modeling and simulation using model theory, aiming to provide a more rigorous mathematical foundation for the field.'
 date: 2014-06-01

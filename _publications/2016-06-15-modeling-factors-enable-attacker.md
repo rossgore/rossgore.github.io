@@ -2,6 +2,7 @@
 title: "Towards modeling factors that enable an attacker"
 collection: publications
 category: conferences
+topics: [cybersecurity]
 permalink: /publication/2016-modeling-factors-enable-attacker
 excerpt: 'This paper explores modeling approaches for factors that enable an attacker in cybersecurity scenarios.'
 date: 2016-01-01

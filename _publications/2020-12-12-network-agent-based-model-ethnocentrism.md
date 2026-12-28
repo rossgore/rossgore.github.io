@@ -2,6 +2,7 @@
 title: "A network agent-based model of ethnocentrism and intergroup cooperation"
 collection: publications
 category: manuscripts
+topics: [social]
 permalink: /publication/2020-network-agent-based-model-ethnocentrism
 excerpt: 'This paper presents a network agent-based model exploring ethnocentrism and intergroup cooperation, examining how mechanisms like preexisting markers, imitation, and reaction to non-cooperating agents influence group dynamics and network formation.'
 date: 2020-01-01

@@ -2,6 +2,7 @@
 title: "A generative model of the mutual escalation of anxiety between religious groups"
 collection: publications
 category: manuscripts
+topics: [social]
 permalink: /publication/2018-generative-model-religious-anxiety
 excerpt: 'This paper presents a generative model exploring the mutual escalation of anxiety between religious groups, providing insights into inter-religious conflicts.'
 date: 2018-01-01

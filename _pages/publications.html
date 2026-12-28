@@ -5,32 +5,72 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
+{% if site.author.googlescholar %}
+  <p class="pub-intro">You can also find my articles on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</p>
 {% endif %}
 
+<form class="pub-tools" id="pub-tools" role="search" hidden>
+  <div class="pub-tools__row">
+    <div class="pub-field pub-field--search">
+      <label for="pub-search">Search publications</label>
+      <input type="search" id="pub-search" autocomplete="off" placeholder="Title, author, venue or keyword">
+    </div>
+    <div class="pub-field">
+      <label for="pub-type">Type</label>
+      <select id="pub-type">
+        <option value="">All types</option>
+        {% for category in site.publication_category %}
+        <option value="{{ category[0] }}">{{ category[1].title }}</option>
+        {% endfor %}
+      </select>
+    </div>
+  </div>
+  <fieldset class="pub-topics">
+    <legend>Topic</legend>
+    <button type="button" class="pub-topic" data-topic="" aria-pressed="true">All topics</button>
+    {% for topic in site.data.publication_topics %}
+    <button type="button" class="pub-topic" data-topic="{{ topic.id }}" aria-pressed="false">{{ topic.title }}</button>
+    {% endfor %}
+  </fieldset>
+  <div class="pub-status">
+    <p id="pub-count" role="status"></p>
+    <button type="button" id="pub-clear" class="pub-clear" hidden>Clear filters</button>
+  </div>
+</form>
 
+<div id="pub-list" class="pub-list">
+{% assign current_year = "" %}
+{% for post in site.publications reversed %}
+  {% assign year = post.date | date: "%Y" %}
+  {% if year != current_year %}
+    {% if current_year != "" %}</ul></section>{% endif %}
+    <section class="pub-year"><h2 class="pub-year__title" id="y{{ year }}">{{ year }}</h2><ul class="pub-year__items">
+    {% assign current_year = year %}
+  {% endif %}
+  {% case post.category %}
+    {% when "manuscripts" %}{% assign type = "Journal article" %}
+    {% when "conferences" %}{% assign type = "Conference paper" %}
+    {% when "books" %}{% assign type = "Book or chapter" %}
+    {% when "preprints" %}{% assign type = "Preprint" %}
+    {% else %}{% assign type = "" %}
+  {% endcase %}
+  <li class="pub" data-type="{{ post.category }}" data-topics="{{ post.topics | join: ' ' }}">
+    <h3 class="pub__title"><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></h3>
+    <p class="pub__meta">{% if post.venue and post.venue != "" %}<cite>{{ post.venue }}</cite><span aria-hidden="true"> · </span>{% endif %}{{ type }}{% if post.paperurl %}<span aria-hidden="true"> · </span><a href="{{ post.paperurl }}" aria-label="Paper: {{ post.title | escape }}">Paper</a>{% endif %}</p>
+    <details class="pub__more">
+      <summary>Summary and citation</summary>
+      <div class="pub__detail">
+        {% if post.excerpt %}<p>{{ post.excerpt | markdownify | remove: "<p>" | remove: "</p>" }}</p>{% endif %}
+        {% if post.citation %}<p class="pub__citation">{{ post.citation }}</p>{% endif %}
+      </div>
+    </details>
+  </li>
+{% endfor %}
+{% if current_year != "" %}</ul></section>{% endif %}
+</div>
 
+<p id="pub-empty" class="pub-empty" hidden>No publications match. Try a different word or clear the filters.</p>
+
+<script src="{{ base_path }}/assets/js/publications.js" defer></script>

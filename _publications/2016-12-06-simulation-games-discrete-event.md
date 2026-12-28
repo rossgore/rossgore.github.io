@@ -2,6 +2,7 @@
 title: "Using simulation games for teaching and learning discrete-event simulation"
 collection: publications
 category: conferences
+topics: [simulation]
 permalink: /publication/2016-simulation-games-discrete-event
 excerpt: 'This paper discusses the use of simulation games for teaching and learning discrete-event simulation concepts.'
 date: 2016-01-01

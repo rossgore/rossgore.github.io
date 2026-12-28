@@ -2,6 +2,7 @@
 title: "Short-range forecasting of COVID-19 during early onset at county, health district, and state geographic levels using seven methods: comparative forecasting study"
 collection: publications
 category: manuscripts
+topics: [health]
 permalink: /publication/2021-short-range-covid19-forecasting
 excerpt: 'This paper compares seven different methods for short-range forecasting of COVID-19 cases during the early onset of the pandemic, analyzing their performance at various geographic levels.'
 date: 2021-01-01

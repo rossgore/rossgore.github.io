@@ -2,6 +2,7 @@
 title: "Agent-based modelling of values: The case of value sensitive design for refugee logistics"
 collection: publications
 category: manuscripts
+topics: [social]
 permalink: /publication/2020-agent-based-modelling-values-refugee-logistics
 excerpt: 'This paper presents an agent-based model using value sensitive design to explore humanitarian logistics for refugees.'
 date: 2020-01-01

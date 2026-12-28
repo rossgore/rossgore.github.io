@@ -2,6 +2,7 @@
 title: "Aging out of crime: Exploring the relationship between age and crime with agent based modeling"
 collection: publications
 category: conferences
+topics: [social]
 permalink: /publication/2017-aging-out-crime
 excerpt: 'This paper uses agent-based modeling to explore the relationship between age and crime, particularly focusing on the phenomenon of aging out of criminal behavior.'
 date: 2017-04-01

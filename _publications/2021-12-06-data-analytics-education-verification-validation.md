@@ -2,6 +2,7 @@
 title: "Increased need for data analytics education in support of verification and validation"
 collection: publications
 category: conferences
+topics: [simulation, verification]
 permalink: /publication/2021-data-analytics-education-verification-validation
 excerpt: 'This paper discusses the growing need for data analytics education to support verification and validation processes in modeling and simulation.'
 date: 2021-01-01

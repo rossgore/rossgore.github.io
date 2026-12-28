@@ -2,6 +2,7 @@
 title: "Assessing cyber-incidents using machine learning"
 collection: publications
 category: manuscripts
+topics: [cybersecurity, ai]
 permalink: /publication/2018-assessing-cyber-incidents
 excerpt: 'This paper applies machine learning techniques to assess and analyze cyber-incidents, enhancing cybersecurity measures.'
 date: 2018-01-01

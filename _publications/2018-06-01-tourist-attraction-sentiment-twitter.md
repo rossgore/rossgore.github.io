@@ -2,6 +2,7 @@
 title: "Temporal and spatiotemporal investigation of tourist attraction visit sentiment on Twitter"
 collection: publications
 category: manuscripts
+topics: [communication]
 permalink: /publication/2018-tourist-attraction-sentiment-twitter
 excerpt: 'This paper investigates the temporal and spatiotemporal patterns of tourist attraction visit sentiment using Twitter data.'
 date: 2018-01-01

@@ -2,6 +2,7 @@
 title: "A value sensitive ABM of the refugee crisis in the Netherlands"
 collection: publications
 category: conferences
+topics: [social]
 permalink: /publication/2019-value-sensitive-abm-refugee-crisis
 excerpt: 'This paper presents a value-sensitive agent-based model of the refugee crisis in the Netherlands, exploring ethical considerations in policy decisions.'
 date: 2019-01-01

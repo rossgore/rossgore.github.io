@@ -13,6 +13,13 @@ author_profile: true
 
 | Project Title | Year | Funding Source | Amount | Credit |
 |---------------|------|----------------|--------|--------|
+| Distributed Virtual Readiness Testing for Autonomies (25-11 MEAT) | 2026-2027 | National Security Technology Accelerator (NSTXL) | $974,999 | 40% |
+| Support for CRANE / ONR for UxV LVC | 2026-2027 | CACI | $128,754 | 55% |
+| IRAD: Quantum-Enabled Prediction for Extreme Weather Resilience in Hampton Roads Coastal Communities | 2026-2027 | Old Dominion University | $31,000 | 60% |
+| Distributed Energy Systems (DES) Business Planning through Digital Twin | 2025-2026 | Commonwealth Cyber Initiative | $75,000 | 40% |
+| Ensuring System Integrity in Smart Grids | 2025-2026 | Commonwealth Cyber Initiative | $18,403.89 | 50% |
+| Support CRANE for Robust Artificial Intelligence Test Event (RAITE) 2025 | 2025-2026 | | $20,000 | 67% |
+| IRAD: Digital Twin for Resilience: Enhancing Coastal Health and Adaptation in Hampton Roads | 2024 | Old Dominion University | $31,000 | 55% |
 | Individualized and Effective Cyber Risk Training Using Large Language Models | 2024 | Commonwealth Cyber Initiative | $50,000 | 50% |
 | Effective and Individualized Risk Communication | 2023-2024 | Old Dominion University | $75,557 | 40% |
 | IRAD: Data Fusion & Intelligence Lab | 2022-2023 | Old Dominion University | $135,305 | 25% |
@@ -31,7 +38,11 @@ author_profile: true
 
 | Project Title | Year | Funding Source | Amount | Credit |
 |---------------|------|----------------|--------|--------|
-| The Federal Systems Integration and Management Center (FEDSIM) | 2021-2024 | Frontier Technology Inc. | $1,463,052 | 20% |
+| WRT-2614: Eastern Regional Range Complex (ERRC) at Camp Shelby | 2026-2028 | Systems Engineering Research Center (SERC) | $9,376,316 | 25% |
+| WRT-2512: Enhancing Joint LVC Training Environments for EMS Operations and Multi-Domain UAS | 2025-2026 | Systems Engineering Research Center (SERC) | $2,319,948.34 | 10% |
+| Applying AI/ML to Forecast Community Health Needs | 2025-2026 | | $612,499.44 | 33% |
+| Adaptive Intrusion Detection in IoT Networks Using LLM-Driven Behavioral Analysis and Deep Reinforcement Learning | 2025 | Commonwealth Cyber Initiative | $100,000 | 40% |
+| The Federal Systems Integration and Management Center (FEDSIM) | 2021-2024 | Frontier Technology Inc. | $1,727,908.99 | 20% |
 | UNOS Year 5 | 2023 | United Network for Organ Sharing (UNOS) | $140,171 | 10% |
 | UNOS Year 4 | 2022 | United Network for Organ Sharing (UNOS) | $71,226 | 10% |
 | Cyber Tool Suite and Modernization | 2021 | Frontier Technology Inc. | $71,123.89 | 10% |

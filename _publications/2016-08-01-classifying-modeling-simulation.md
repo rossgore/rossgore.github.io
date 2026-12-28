@@ -2,6 +2,7 @@
 title: "Classifying modeling and simulation as a scientific discipline"
 collection: publications
 category: manuscripts
+topics: [simulation]
 permalink: /publication/2016-classifying-modeling-simulation
 excerpt: 'This paper proposes a classification of modeling and simulation as a scientific discipline.'
 date: 2016-01-01

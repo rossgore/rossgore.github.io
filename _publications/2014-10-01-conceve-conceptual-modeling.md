@@ -2,6 +2,7 @@
 title: "Conceve: Conceptual modeling and formal validation for everyone"
 collection: publications
 category: manuscripts
+topics: [simulation, verification]
 permalink: /publication/2014-conceve-conceptual-modeling
 excerpt: 'This paper introduces Conceve, a tool for conceptual modeling and formal validation designed to be accessible to a wide range of users in the modeling and simulation community.'
 date: 2014-10-01

@@ -2,6 +2,7 @@
 title: "Identifying unexpected behaviors of agent-based models through spatial plots and heat maps"
 collection: publications
 category: manuscripts
+topics: [verification]
 permalink: /publication/2019-identifying-unexpected-behaviors
 excerpt: 'This paper presents methods for identifying unexpected behaviors in agent-based models using spatial plots and heat maps.'
 date: 2019-01-01

@@ -2,6 +2,7 @@
 title: "Post-supernatural cultures: There and back again"
 collection: publications
 category: manuscripts
+topics: [social]
 permalink: /publication/2020-post-supernatural-cultures
 excerpt: 'This paper explores the concept of post-supernatural cultures, examining the transition away from and potential return to supernatural beliefs in societies.'
 date: 2020-01-01

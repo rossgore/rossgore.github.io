@@ -2,6 +2,7 @@
 title: "Validating evolving simulations in COERCE"
 collection: publications
 category: conferences
+topics: [simulation, verification]
 permalink: /publication/2007-validating-evolving-simulations
 excerpt: 'This paper presents COERCE, a framework for validating evolving simulations. It addresses the challenges of maintaining simulation validity as models evolve over time and become more complex.'
 date: 2007-05-30

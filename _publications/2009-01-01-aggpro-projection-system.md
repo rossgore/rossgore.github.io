@@ -2,6 +2,7 @@
 title: "AggPro: the aggregate projection system"
 collection: publications
 category: manuscripts
+topics: [simulation]
 permalink: /publication/2009-aggpro-projection-system
 excerpt: 'This paper introduces AggPro, an aggregate projection system for baseball analytics. It discusses methods for projecting player performance using aggregated statistical data.'
 date: 2009-01-01

@@ -2,6 +2,7 @@
 title: "Applying statistical debugging for enhanced trace validation of agent-based models"
 collection: publications
 category: manuscripts
+topics: [verification]
 permalink: /publication/2017-statistical-debugging-agent-models
 excerpt: 'This paper presents the application of statistical debugging techniques to improve trace validation in agent-based models, enhancing the reliability and accuracy of simulation results.'
 date: 2017-01-01

@@ -2,6 +2,7 @@
 title: "Modeling the effects of religious belief and affiliation on prosociality"
 collection: publications
 category: manuscripts
+topics: [social]
 permalink: /publication/2021-modeling-religious-belief-prosociality
 excerpt: 'This paper presents a model examining the effects of religious belief and affiliation on prosocial behavior.'
 date: 2021-01-01

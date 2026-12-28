@@ -2,6 +2,7 @@
 title: "Practical Considerations for Transitioning a Professional Short Course Online"
 collection: publications
 category: manuscripts
+topics: [simulation]
 permalink: /publication/2024-transitioning-short-course-online
 excerpt: 'This paper discusses practical considerations for transitioning a professional short course to an online format.'
 date: 2024-01-01

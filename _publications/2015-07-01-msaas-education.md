@@ -2,6 +2,7 @@
 title: "Modeling and simulation as a service (MSaaS) for education: Learning STEM concepts through simulation use and building"
 collection: publications
 category: conferences
+topics: [simulation]
 permalink: /publication/2015-msaas-education
 excerpt: 'This paper discusses the concept of Modeling and Simulation as a Service (MSaaS) in education, focusing on learning STEM concepts through both using and building simulations.'
 date: 2015-01-01

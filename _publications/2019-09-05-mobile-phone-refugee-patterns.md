@@ -2,6 +2,7 @@
 title: "Characterizing the mobile phone use patterns of refugee-hosting provinces in turkey"
 collection: publications
 category: manuscripts
+topics: [social]
 permalink: /publication/2019-mobile-phone-refugee-patterns
 excerpt: 'This paper analyzes mobile phone use patterns in refugee-hosting provinces in Turkey, providing insights into refugee behavior and integration.'
 date: 2019-01-01

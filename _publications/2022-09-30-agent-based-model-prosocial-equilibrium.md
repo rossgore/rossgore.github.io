@@ -2,6 +2,7 @@
 title: "An Agent-Based Model of Prosocial Equilibrium: The Role of Religiously Motivated Behaviour in the Formation and Maintenance of Large-Scale Societies"
 collection: publications
 category: conferences
+topics: [social]
 permalink: /publication/2022-agent-based-model-prosocial-equilibrium
 excerpt: 'This paper presents an agent-based model exploring the role of religiously motivated behavior in the formation and maintenance of large-scale societies.'
 date: 2022-01-01
