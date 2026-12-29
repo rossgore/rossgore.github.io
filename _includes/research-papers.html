@@ -1,0 +1,10 @@
+{% comment %}
+  Lists papers from _publications, newest first.
+  Use: {% raw %}{% include research-papers.html papers="/publication/one,/publication/two" %}{% endraw %}
+{% endcomment %}
+{% assign wanted = include.papers | split: "," %}
+<ul class="paper-list">
+{% for paper in site.publications reversed %}{% if wanted contains paper.permalink %}
+<li><a href="{{ paper.permalink }}">{{ paper.title }}</a><span class="paper-list__meta">{% if paper.venue and paper.venue != "" %}<cite>{{ paper.venue }}</cite>, {% endif %}{{ paper.date | date: "%Y" }}</span></li>
+{% endif %}{% endfor %}
+</ul>

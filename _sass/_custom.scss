@@ -297,3 +297,63 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 /* Let long profile lines wrap in the narrow sidebar */
 
 @media (min-width: 925px) { .sidebar .author__urls li { white-space: normal; } }
+
+/* CV work experience */
+
+.job { padding: 1.25rem 0 0.5rem; border-top: 1px solid $border-color; }
+.jobs .job:first-child { border-top: 0; padding-top: 0.5rem; }
+.job__role {
+  margin: 0 0 1rem;
+  @media (min-width: 600px) { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1.5rem; align-items: baseline; }
+}
+.archive .job__role h3 { margin: 0; }
+.archive .job__date { margin: 0; color: $muted; font-size: 0.9375rem; }
+.archive .job__org { grid-column: 1 / -1; margin: 0.15rem 0 0; font-size: 0.9375rem; }
+.job ul { margin: 0 0 0.75rem; padding-left: 1.25rem; }
+.job li { margin-bottom: 0.6rem; }
+
+/* Research page */
+
+.research {
+  .page__content h2 { margin-top: 2.5rem; padding-top: 1.75rem; border-top: 1px solid $border-color; font-size: 1.875rem; }
+  .page__content h3 { margin: 1.75rem 0 0.5rem; }
+  h2, h3 { scroll-margin-top: 90px; }
+}
+
+.research-nav {
+  margin: 1.5rem 0 0;
+  padding: 1.25rem;
+  border-radius: 6px;
+  background: $tint;
+  ul { display: grid; gap: 1rem 1.5rem; margin: 0; padding: 0; list-style: none; @media (min-width: 600px) { grid-template-columns: 1fr 1fr; } }
+  li { margin: 0; }
+  a { font-weight: 600; }
+  span { display: block; margin-top: 0.15rem; color: $muted; font-size: 0.875rem; line-height: 1.45; }
+}
+
+.page__content .paper-list {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  list-style: none;
+  li { margin: 0 0 0.6rem; font-size: 0.9375rem; line-height: 1.45; }
+}
+.paper-list__meta { display: block; color: $muted; font-size: 0.875rem; }
+
+.more {
+  margin: 0 0 1.25rem;
+  summary { display: inline-block; padding: 0.6rem 0; color: $accent; font-size: 0.9375rem; font-weight: 600; cursor: pointer; }
+  summary:before { content: "+"; display: inline-block; width: 1em; }
+  &[open] summary:before { content: "\2212"; }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover { text-decoration: underline; }
+  h4 { margin: 0.75rem 0 0.4rem; font-family: $sans-serif; font-size: 0.9375rem; }
+  li { font-size: 0.9375rem; }
+}
+.page__content .area-link { margin: 1.5rem 0 0; font-weight: 600; }
+
+/* IMDb profile link */
+
+.author__urls .imdb-icon {
+  display: inline-block; width: 20px; height: 10px; margin: 0 3px 0 0; vertical-align: -1px;
+  @media (min-width: 925px) { margin-right: 6px; }
+}

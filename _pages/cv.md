@@ -19,31 +19,48 @@ Education
 
 Work experience
 ======
-* Spring 2022: Research Associate Professor
-  * Old Dominion University | Office of Enterprise Research and Innovation | Center for Secure and Intelligent Critical Systems
 
-* Summer 2014: Research Assistant Professor
-  * Old Dominion University | Virginia Modeling Analysis and Simulation Center | 
-
-- Lead research on data science and predictive analytics in areas including the obesity epidemic in the USA, improving risk communication, and religiosity and extremism in the Middle East. In total this work has yielded more than $7,000,000 ($5,000,000+ of Credit) in externally funded research with me serving as principal investigator.
-
-- Co-led research by extracting useful information from new and diverse data sources to help inform decision making in domains from cyber security (understanding Advanced Persistent Cyber Threats), medical (studying the efficacy of game-based training for critical care personnel in the armed forces), emergency services (providing risk analysis for bioterror threats) and Department of Defense (DoD) applications (developing algorithms to effectively search databases to facilitate the United States Navy establishing international partnering agreements with ally nations).
-
-- Conduct research on simulation validation and debugging. Support simulation platforms as testing grounds for these methods with partial funding from principal investigator and co-principal investigator efforts (20+ journal publications, 30+ peer-reviewed conference papers and 3 book chapters).
-
-* Summer 2013: Visiting Assistant Professor
-  * Gettysburg College | Department of Computer Science | 
-- Taught computer science courses and supervised research for undergraduate students (3 courses covering 6 sections taught, 2 undergraduate research projects supervised).
-
-* Summer 2012: Post Doctoral Research Associate
-  * Old Dominion University | Virginia Modeling Analysis and Simulation Center | 
-  
-- Researched composability, interoperability, debugging, verification and validation supporting ongoing funded projects. 
-
-- Developed software to facilitate simulation debugging verification and validation used extensively on funded projects.
-
-- Researched the epistemological nature of modeling and simulation.
-
+<div class="jobs">
+<section class="job">
+  <div class="job__role">
+    <h3>Research Associate Professor</h3>
+    <p class="job__date">Spring 2022</p>
+    <p class="job__org">Old Dominion University, Office of Enterprise Research and Innovation, Center for Secure and Intelligent Critical Systems</p>
+  </div>
+  <div class="job__role">
+    <h3>Research Assistant Professor</h3>
+    <p class="job__date">Summer 2014</p>
+    <p class="job__org">Old Dominion University, Virginia Modeling Analysis and Simulation Center</p>
+  </div>
+  <ul>
+    <li>Lead research on data science and predictive analytics in areas including the obesity epidemic in the USA, improving risk communication, and religiosity and extremism in the Middle East. In total this work has yielded more than $7,000,000 ($5,000,000+ of Credit) in externally funded research with me serving as principal investigator.</li>
+    <li>Co-led research by extracting useful information from new and diverse data sources to help inform decision making in domains from cyber security (understanding Advanced Persistent Cyber Threats), medical (studying the efficacy of game-based training for critical care personnel in the armed forces), emergency services (providing risk analysis for bioterror threats) and Department of Defense (DoD) applications (developing algorithms to effectively search databases to facilitate the United States Navy establishing international partnering agreements with ally nations).</li>
+    <li>Conduct research on simulation validation and debugging. Support simulation platforms as testing grounds for these methods with partial funding from principal investigator and co-principal investigator efforts (20+ journal publications, 30+ peer-reviewed conference papers and 3 book chapters).</li>
+  </ul>
+</section>
+<section class="job">
+  <div class="job__role">
+    <h3>Visiting Assistant Professor</h3>
+    <p class="job__date">Summer 2013</p>
+    <p class="job__org">Gettysburg College, Department of Computer Science</p>
+  </div>
+  <ul>
+    <li>Taught computer science courses and supervised research for undergraduate students (3 courses covering 6 sections taught, 2 undergraduate research projects supervised).</li>
+  </ul>
+</section>
+<section class="job">
+  <div class="job__role">
+    <h3>Post Doctoral Research Associate</h3>
+    <p class="job__date">Summer 2012</p>
+    <p class="job__org">Old Dominion University, Virginia Modeling Analysis and Simulation Center</p>
+  </div>
+  <ul>
+    <li>Researched composability, interoperability, debugging, verification and validation supporting ongoing funded projects.</li>
+    <li>Developed software to facilitate simulation debugging verification and validation used extensively on funded projects.</li>
+    <li>Researched the epistemological nature of modeling and simulation.</li>
+  </ul>
+</section>
+</div>
 
 Publications
 ======
