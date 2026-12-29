@@ -5,6 +5,14 @@ permalink: /news/
 author_profile: true
 ---
 
+## Documentaries
+
+### 2024
+- [Simulating Religious Violence](https://www.imdb.com/title/tt15834326/), feature documentary directed by Jenn Lindsay
+
+### 2021
+- [The M. R. P.](https://www.imdb.com/title/tt7189382/), documentary mini-series on the Modeling Religion Project by Jenn Lindsay
+
 ## Articles and Interviews
 
 ### 2026
