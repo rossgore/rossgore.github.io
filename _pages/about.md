@@ -27,9 +27,9 @@ redirect_from:
     <p class="project-card__link"><a href="/portfolio/">See funded research</a></p>
   </section>
   <section class="project-card">
-    <h3>AI for mild TBI</h3>
-    <p>Proof-of-TBI uses fine-tuned vision language models and a reasoning model to support the diagnosis of mild traumatic brain injury.</p>
-    <p class="project-card__link"><a href="/publication/2026-proof-of-tbi-fine-tuned-vision">Read the paper</a></p>
+    <h3>Quantum computing</h3>
+    <p>This work evaluates where quantum optimization and quantum-inspired algorithms can and cannot accelerate agent-based simulations.</p>
+    <p class="project-card__link"><a href="/publications/?topic=quantum">See quantum computing papers</a></p>
   </section>
   <section class="project-card">
     <h3>Cybersecurity</h3>
@@ -65,6 +65,3 @@ Service is an important component of our profession and an activity that grounds
 ## [Teaching](teaching/teaching/)
 
 A university encourages students to appreciate profound ideas from different cultures and disciplines and to use them in new, creative and interesting ways. As a professor I encourage every student I teach to embrace this appreciation and innovation. An overview of my teaching experience, awards, evaluations and student / colleague testimonials is available [here](teaching/teaching/). [This document](teaching/TeachingStatement_RossJGore.pdf) provides a description of my teaching philosophy.
-
-## [Datathon](datathon/datathon/)
-I have participated on a team for the Office of Enterprise Research and Innovation in the 2024 Hampton Roads Datathon. Our project entry for the 2024 year is [here](/hr-datathon-2024/index.html).

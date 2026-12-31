@@ -241,3 +241,7 @@ To address this problem I have developed an approach to gaining insight about un
 
 [See all debugging and validation papers](/publications/?topic=verification)
 {: .area-link}
+
+## [Datathon](/datathon/datathon/)
+
+I have participated on a team for the Office of Enterprise Research and Innovation in the 2024 Hampton Roads Datathon. Our project entry for the 2024 year is [here](/hr-datathon-2024/index.html).

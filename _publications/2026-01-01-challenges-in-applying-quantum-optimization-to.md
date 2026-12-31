@@ -2,7 +2,7 @@
 title: "Challenges in applying quantum optimization to agent-based modeling: A Schelling segregation case study"
 collection: publications
 category: manuscripts
-topics: [simulation, social]
+topics: [quantum, simulation, social]
 permalink: /publication/2026-challenges-in-applying-quantum-optimization-to
 excerpt: 'This paper examines the challenges of applying quantum optimization to agent-based modeling through a Schelling segregation case study.'
 date: 2026-01-01
