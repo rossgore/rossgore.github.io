@@ -51,10 +51,10 @@ I serve on the Leadership Team of the ODU HEROES (Health Enhancement and Resilie
 
 ## [Service](service/service/)
 
-Service is an important component of our profession and an activity that grounds us in the local community, the university, and the academic community at large. [Here](service/service/) is a full description of service in the Hampton Roads community, within Old Dominion University and in academia. [This white paper](service/Service-Gore.pdf) provides a detailed description of my approach and experience with service.
+Service is an important component of our profession and an activity that grounds us in the local community, the university, and the academic community at large. Read a [full description of my service](service/service/) in the Hampton Roads community, within Old Dominion University and in academia. My [service white paper](service/Service-Gore.pdf) provides a detailed description of my approach and experience with service.
 
 
 
 ## [Teaching](/teaching/)
 
-A university encourages students to appreciate profound ideas from different cultures and disciplines and to use them in new, creative and interesting ways. As a professor I encourage every student I teach to embrace this appreciation and innovation. An overview of my teaching experience, awards, evaluations and student / colleague testimonials is available [here](/teaching/). [This document](teaching/TeachingStatement_RossJGore.pdf) provides a description of my teaching philosophy.
+A university encourages students to appreciate profound ideas from different cultures and disciplines and to use them in new, creative and interesting ways. As a professor I encourage every student I teach to embrace this appreciation and innovation. Read an [overview of my teaching experience, awards, and evaluations](/teaching/). My [teaching statement](teaching/TeachingStatement_RossJGore.pdf) provides a description of my teaching philosophy.

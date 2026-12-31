@@ -7,7 +7,7 @@ permalink: /publication/2025-spinal-lexicon
 excerpt: 'This paper explores the use of natural language processing and sentiment analysis on telehealth visit transcripts to develop a novel health-related quality of life (HRQOL) metric for adult spinal deformity patients. The study demonstrates significant correlations between this new sentiment analysis-based metric and conventional HRQOL measures, suggesting that NLP techniques applied to patient transcripts can produce effective HRQOL metrics.'
 date: 2025-01-06
 venue: 'Information'
-paperurl: 'http://rossgore.github.io/files/spinal_specific_lexicon.pdf'
+paperurl: '/files/spinal_specific_lexicon.pdf'
 citation: 'Gore, Ross, Safaee, Michael M, Lynch, Christopher J, Ames, Chris P. (2025). "Spinal Specific Lexicon for Sentiment Analysis of Adult Spinal Deformity Patient Interviews Correlate with SRS22, SF36, and Odi Scores: A Pilot Study of 25 Patients." <i>Information</i>.'
 
 ---

@@ -7,7 +7,7 @@ permalink: /publication/2025-out-of-order-and-causally-correct
 excerpt: 'This paper explores Data-dependence analysis for identifying causally-unordered events in simulations. Utilizing a novel event graph formalism is used for the identification of ready events and scheduling dependencies. Experimental testing on several discrete-event simulation models demonstrates the ability to locate and execute numerous events, dependent on model characteristics. This research provides a foundation for developing a parallel runtime framework, enabling dynamically identify and execute ready events in a multi-threaded environment.'
 date: 2025-07-01
 venue: '2025 ACM/IEEE/SCS 39th Workshop on Principles of Advanced and Distributed Simulation'
-paperurl: 'http://rossgore.github.io/files/out-of-order-and-causally-correct.pdf'
+paperurl: '/files/out-of-order-and-causally-correct.pdf'
 citation: 'Jensen E, Leathrum J, Lynch CJ, Smith K, and Gore R (2025). "Out of Order and Causally Correct: Ready Event Discovery through Data-Dependence Analysis." <i>2025 ACM/IEEE/SCS 39th Workshop on Principles of Advanced and Distributed Simulation</i>.'
 ---
 Data-dependence analysis can identify causally-unordered events in a pending event set. The execution of these events is independent from all other scheduled events, making them ready for execution. These events can be executed out of order or in parallel. This approach may find and utilize more parallelism than spatialdecomposition parallelization methods, which are limited by the number of subdomains and by synchronization methods. This work

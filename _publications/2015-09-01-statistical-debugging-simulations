@@ -6,7 +6,7 @@ permalink: /publication/2015-statistical-debugging-simulations
 excerpt: 'This paper discusses statistical debugging techniques specifically applied to simulations, addressing methods for identifying and resolving issues in simulation models.'
 date: 2015-01-01
 venue: 'ACM Transactions on Modeling and Computer Simulation (TOMACS)'
-paperurl: 'http://rossgore.github.io/files/statistical_debugging_simulations.pdf'
+paperurl: '/files/statistical_debugging_simulations.pdf'
 citation: 'Gore, Ross; Reynolds Jr, Paul F; Kamensky, David; Diallo, Saikou; Padilla, Jose. (2015). "Statistical debugging for simulations". <i>ACM Transactions on Modeling and Computer Simulation (TOMACS)</i>. 25(3), 1-26.'
 ---
 Predictions from simulations have entered the mainstream of public policy and decision-making practices. Unfortunately, methods for gaining insight into faulty simulations outputs have not kept pace. Ideally, an insight gathering method would automatically identify the cause of a faulty output and explain to the simulation developer how to correct it. In the field of software engineering, this challenge has been addressed for general-purpose software through statistical debuggers. We present two research contributions, elastic predicates and many-valued labeling functions, that enable debuggers designed for general-purpose software to become more effective for simulations employing random variates and continuous numbers. Elastic predicates address deficiencies of existing debuggers related to continuous numbers, whereas many-valued labeling functions support the use of random variates.

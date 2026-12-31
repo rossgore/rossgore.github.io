@@ -255,4 +255,4 @@ To address this problem I have developed an approach to gaining insight about un
 
 ## [Datathon](/datathon/datathon/)
 
-I have participated on a team for the Office of Enterprise Research and Innovation in the 2024 Hampton Roads Datathon. Our project entry for the 2024 year is [here](/hr-datathon-2024/index.html).
+I have participated on a team for the Office of Enterprise Research and Innovation in the 2024 Hampton Roads Datathon. You can view our [2024 Datathon project entry](/hr-datathon-2024/index.html).

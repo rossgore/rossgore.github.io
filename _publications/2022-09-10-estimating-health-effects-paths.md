@@ -7,7 +7,7 @@ permalink: /publication/2022-estimating-health-effects-paths
 excerpt: 'This paper compares multiple models to estimate the health effects of adding bicycle and pedestrian paths at the census tract level.'
 date: 2022-01-01
 venue: 'JMIR public health and surveillance'
-paperurl: 'http://rossgore.github.io/files/estimating_health_effects_paths.pdf'
+paperurl: '/files/estimating_health_effects_paths.pdf'
 citation: 'Gore, Ross; Lynch, Christopher J; Jordan, Craig A; Collins, Andrew; Robinson, R Michael; Fuller, Gabrielle; Ames, Pearson; Keerthi, Prateek; Kandukuri, Yash. (2022). "Estimating the health effects of adding bicycle and pedestrian paths at the census tract level: multiple model comparison." <i>JMIR public health and surveillance</i>. 8(8), e37379.'
 ---
 Adding additional bicycle and pedestrian paths to an area can lead to improved health outcomes for residents over time. However, quantitatively determining which areas benefit more from bicycle and pedestrian paths, how many miles of bicycle and pedestrian paths are needed, and the health outcomes that may be most improved remain open questions. Our work provides and evaluates a methodology that offers actionable insight for city-level planners, public health officials, and decision makers tasked with the question: To what extent will adding specified bicycle and pedestrian path mileage to a census tract improve residents health outcomes over time?
