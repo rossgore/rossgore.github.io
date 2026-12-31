@@ -10,11 +10,13 @@ The unifying theme across my work is the use of novel data sources to improve un
 <nav class="research-nav" aria-label="Research areas">
   <ul>
     <li><a href="#cybersecurity">Cybersecurity</a><span>Ranking vulnerabilities, modeling threats and detecting attacks</span></li>
+    <li><a href="#quantum-computing">Quantum Computing</a><span>Evaluating quantum optimization and speedup in simulations</span></li>
     <li><a href="#medical-research">Medical Research</a><span>Mild TBI, spine surgery, reflex analysis and falls</span></li>
     <li><a href="#public-health">Public Health</a><span>COVID-19 forecasting, obesity, emergency care and heat</span></li>
     <li><a href="#autonomy-testing">Autonomy Testing</a><span>Distributed virtual testing of autonomous systems</span></li>
     <li><a href="#leveraging-data-to-better-understand-humanity">Human Behavior</a><span>Social media, mobile phone data and agent-based models</span></li>
     <li><a href="#simulation-debugging-validation-and-verification">Simulation Debugging</a><span>Finding the causes of unexpected simulation output</span></li>
+    <li><a href="#datathon">Datathon</a><span>Hampton Roads hurricane evacuation route resilience</span></li>
   </ul>
 </nav>
 
@@ -41,6 +43,15 @@ Advanced persistent threats are stealthy and rare in network data, which makes t
 {% include research-papers.html papers="/publication/2026-neurosymbolic-learning-for-advanced-persistent-threat,/publication/2025-bassa-llama-fine-tuned-meta-s,/publication/2025-llm-wind-energy-pbom" %}
 
 [See all cybersecurity papers](/publications/?topic=cybersecurity)
+{: .area-link}
+
+## Quantum Computing
+
+My quantum computing work tests where quantum optimization and quantum-inspired algorithms can and cannot accelerate agent-based simulations. Rather than forcing classical models into quantum formulations, we examine problem structure and benchmark against strong classical baselines.
+
+{% include research-papers.html papers="/publication/2026-limits-of-quantum-speedup-boltzmann-abm,/publication/2026-challenges-in-applying-quantum-optimization-to" %}
+
+[See all quantum computing papers](/publications/?topic=quantum)
 {: .area-link}
 
 ## Medical Research
@@ -78,13 +89,13 @@ A falls assessment covers strength, balance, walking, thinking and fear of falli
 
 ### COVID-19 Case and Vaccine Forecasting
 
-Developed a model at the city and county level of Virginia that gives a short-term forecast for the total number of COVID-19 cases, COVID-19 vaccines administered and supplied. Available at: [https://vmasc.shinyapps.io/va-county-covid-forecast/](https://vmasc.shinyapps.io/va-county-covid-forecast/).
+Developed a model at the city and county level of Virginia that gave a short-term forecast for the total number of COVID-19 cases, COVID-19 vaccines administered and supplied. Available at: [https://vmasc.shinyapps.io/va-county-covid-forecast/](https://vmasc.shinyapps.io/va-county-covid-forecast/).
 
-- Provides a 7-day forecast for the number of COVID-19 cases and a 21-day forecast for the COVID-19 vaccines administered and supplied.
-- Case forecast for the city/county estimates the age range of individuals with COVID-19 and what their case outcomes are expected to be.
-- Attempts to identify tweets from individuals within the city/county that are reporting having COVID-19.
-- Designed to be as transparent as possible: for each forecast or piece of insight it provides it tries to describe the methodology behind how it came to that prediction in a straightforward way.
-- Has been used by the Virginia Department of Health, the Virginia Department of Emergency Management and has over 1,000 different unique users from the public across 75 different cities or counties within Virginia.
+- Provided a 7-day forecast for the number of COVID-19 cases and a 21-day forecast for the COVID-19 vaccines administered and supplied.
+- Case forecast for the city/county estimated the age range of individuals with COVID-19 and what their case outcomes were expected to be.
+- Attempted to identify tweets from individuals within the city/county that were reporting having COVID-19.
+- Designed to be as transparent as possible: for each forecast or piece of insight it provided, it described the methodology behind how it came to that prediction in a straightforward way.
+- Was used by the Virginia Department of Health and the Virginia Department of Emergency Management, and reached over 1,000 unique users from the public across 75 cities and counties within Virginia.
 
 <details class="more" markdown="1">
 <summary>Show publications and media coverage</summary>

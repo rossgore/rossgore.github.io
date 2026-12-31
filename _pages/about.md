@@ -43,14 +43,7 @@ redirect_from:
   </section>
 </div>
 
-## Research Interests
-
-Simulation Validation, Data Science & Predictive Analytics, Agent-based Simulation, Software Debugging
-
-## [Selected Research Projects](research/research/)
- The unifying theme across my work is the use of novel data sources to improve understanding of the problem at hand. [Here](research/research/) are descriptions and publications from some of my projects that highlight my different interests and the themes of my research. A full list of my publications is available at my [Google Scholar profile](https://scholar.google.com/citations?user=Sp4pikIAAAAJ&hl=en).
-
-
+<p class="area-link"><a href="/research/research/">Explore all research projects</a></p>
 
 ## [HEROES Initiative](https://www.odu.edu/heroes-initiative)
 
@@ -62,6 +55,6 @@ Service is an important component of our profession and an activity that grounds
 
 
 
-## [Teaching](teaching/teaching/)
+## [Teaching](/teaching/)
 
-A university encourages students to appreciate profound ideas from different cultures and disciplines and to use them in new, creative and interesting ways. As a professor I encourage every student I teach to embrace this appreciation and innovation. An overview of my teaching experience, awards, evaluations and student / colleague testimonials is available [here](teaching/teaching/). [This document](teaching/TeachingStatement_RossJGore.pdf) provides a description of my teaching philosophy.
+A university encourages students to appreciate profound ideas from different cultures and disciplines and to use them in new, creative and interesting ways. As a professor I encourage every student I teach to embrace this appreciation and innovation. An overview of my teaching experience, awards, evaluations and student / colleague testimonials is available [here](/teaching/). [This document](teaching/TeachingStatement_RossJGore.pdf) provides a description of my teaching philosophy.

@@ -43,7 +43,7 @@ author_profile: true
 | IRAD: Quantum-Enabled Prediction for Extreme Weather Resilience in Hampton Roads Coastal Communities | 2026-2027 | Old Dominion University | $31,000 | 60% |
 | Distributed Energy Systems (DES) Business Planning through Digital Twin | 2025-2026 | Commonwealth Cyber Initiative | $75,000 | 40% |
 | Ensuring System Integrity in Smart Grids | 2025-2026 | Commonwealth Cyber Initiative | $18,403.89 | 50% |
-| Support CRANE for Robust Artificial Intelligence Test Event (RAITE) 2025 | 2025-2026 | | $20,000 | 67% |
+| Support CRANE for Robust Artificial Intelligence Testing and Evaluation (RAITE) 2025 | 2025-2026 | CACI | $20,000 | 67% |
 | IRAD: Digital Twin for Resilience: Enhancing Coastal Health and Adaptation in Hampton Roads | 2024 | Old Dominion University | $31,000 | 55% |
 | Individualized and Effective Cyber Risk Training Using Large Language Models | 2024 | Commonwealth Cyber Initiative | $50,000 | 50% |
 | Effective and Individualized Risk Communication | 2023-2024 | Old Dominion University | $75,557 | 40% |
@@ -65,7 +65,7 @@ author_profile: true
 |---------------|------|----------------|--------|--------|
 | WRT-2614: Eastern Regional Range Complex (ERRC) at Camp Shelby | 2026-2028 | Systems Engineering Research Center (SERC) | $9,376,316 | 25% |
 | WRT-2512: Enhancing Joint LVC Training Environments for EMS Operations and Multi-Domain UAS | 2025-2026 | Systems Engineering Research Center (SERC) | $2,319,948.34 | 10% |
-| Applying AI/ML to Forecast Community Health Needs | 2025-2026 | | $612,499.44 | 33% |
+| Applying AI/ML to Forecast Community Health Needs | 2025-2026 | NIH (AIM-AHEAD) | $612,499.44 | 33% |
 | Adaptive Intrusion Detection in IoT Networks Using LLM-Driven Behavioral Analysis and Deep Reinforcement Learning | 2025 | Commonwealth Cyber Initiative | $100,000 | 40% |
 | The Federal Systems Integration and Management Center (FEDSIM) | 2021-2024 | Frontier Technology Inc. | $1,727,908.99 | 20% |
 | UNOS Year 5 | 2023 | United Network for Organ Sharing (UNOS) | $140,171 | 10% |
