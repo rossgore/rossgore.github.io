@@ -2869,6 +2869,12 @@
   "members": []
  },
  {
+  "id": "margaret-baker",
+  "name": "Margaret Baker",
+  "kind": "person",
+  "members": []
+ },
+ {
   "id": "margaret-duckhorn",
   "name": "Margaret Duckhorn",
   "kind": "person",
@@ -3915,6 +3921,21 @@
  {
   "id": "ryan-zepaltas",
   "name": "Ryan Zepaltas",
+  "kind": "person",
+  "members": []
+ },
+ {
+  "id": "sam-and-margaret-baker",
+  "name": "Sam and Margaret Baker",
+  "kind": "family",
+  "members": [
+   "sam-baker",
+   "margaret-baker"
+  ]
+ },
+ {
+  "id": "sam-baker",
+  "name": "Sam Baker",
   "kind": "person",
   "members": []
  },
