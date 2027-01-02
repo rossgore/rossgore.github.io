@@ -261,6 +261,16 @@ defaults:
       layout: talk
       author_profile: true
       share: true
+  # Vineyard history sites. They are served as plain files and kept out of sitemap.xml,
+  # so they are reached only by typing the full address.
+  - scope:
+      path: "sonoma-vineyard-history"
+    values:
+      sitemap: false
+  - scope:
+      path: "mendocino-vineyard-history"
+    values:
+      sitemap: false
 
 
 # Sass/SCSS

@@ -1,0 +1,1830 @@
+[
+ {
+  "id": "abel",
+  "name": "Abel Vineyard",
+  "aka": [
+   "Abel"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley, Anderson Valley AVA",
+  "planted_year": 1997,
+  "acres": 11,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay",
+   "Aligoté"
+  ],
+  "summary": "Abel Vineyard is in the Deep End of Anderson Valley, about 10.5 to 11 miles from the Pacific Ocean. It has 11 planted acres of Pinot Noir, and Chardonnay and Aligoté are planned.",
+  "open_questions": [],
+  "sources": [
+   "s1345",
+   "s1287",
+   "s1346",
+   "s1347",
+   "s1348",
+   "s0268",
+   "s0901",
+   "s0387"
+  ]
+ },
+ {
+  "id": "alder-springs",
+  "name": "Alder Springs Vineyard",
+  "aka": [
+   "Alder Springs"
+  ],
+  "ava": "mendocino",
+  "ava_text": "Mendocino County",
+  "planted_year": 1993,
+  "acres": 140,
+  "varieties": [
+   "Cabernet Franc",
+   "Chardonnay",
+   "Malbec",
+   "Marsanne",
+   "Mourvèdre",
+   "Pinot Noir",
+   "Roussanne",
+   "Viognier",
+   "Petite Arvine",
+   "Mencía",
+   "Counoise",
+   "Pelaverga"
+  ],
+  "summary": "The 140-acre vineyard lies near Laytonville, about 12 miles inland from the Pacific Ocean. Its 31 blocks have varied aspects, microclimates, soils, and drainage.",
+  "open_questions": [],
+  "sources": [
+   "s1349",
+   "s1350",
+   "s1242",
+   "s1351",
+   "s1352",
+   "s1353",
+   "s1354"
+  ]
+ },
+ {
+  "id": "angel-camp",
+  "name": "Angel Camp Vineyard",
+  "aka": [
+   "Angel Camp"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley AVA",
+  "planted_year": 2006,
+  "acres": 10,
+  "varieties": [
+   "Pinot Noir"
+  ],
+  "summary": "Angel Camp Vineyard is a Pinot Noir vineyard near Philo in Anderson Valley, Mendocino County. It was planted in 2006, and reports describe it as ranging from 10 to 12 acres.",
+  "open_questions": [],
+  "sources": [
+   "s1357",
+   "s1358",
+   "s1359",
+   "s1360",
+   "s0018",
+   "s1361",
+   "s0019",
+   "s1362",
+   "s1363"
+  ]
+ },
+ {
+  "id": "bearwallow",
+  "name": "Bearwallow Vineyard",
+  "aka": [],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 2000,
+  "acres": 31,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay"
+  ],
+  "summary": "Bearwallow Vineyard is a steep Anderson Valley site planted with Pinot Noir and Chardonnay. Its soils include fractured shale, quartz, and sandstone.",
+  "open_questions": [],
+  "sources": [
+   "s1364",
+   "s1365",
+   "s1366",
+   "s1367",
+   "s0971",
+   "s1368",
+   "s1369",
+   "s1370",
+   "s1371"
+  ]
+ },
+ {
+  "id": "cerise",
+  "name": "Cerise Vineyard",
+  "aka": [
+   "Cerise Vineyards",
+   "Cerise"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": null,
+  "acres": 60,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay"
+  ],
+  "summary": "Cerise is a hillside vineyard above Boonville in Anderson Valley. Reported acreage varies, and some references include the Demuth and Knez vineyards in a larger site.",
+  "open_questions": [],
+  "sources": [
+   "s1372",
+   "s0268",
+   "s1373",
+   "s1374",
+   "s0664",
+   "s1375",
+   "s1376",
+   "s1377",
+   "s1378",
+   "s1379"
+  ]
+ },
+ {
+  "id": "charles",
+  "name": "Charles Vineyard",
+  "aka": [],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 2001,
+  "acres": 14.5,
+  "varieties": [
+   "Pinot Noir",
+   "Sauvignon Blanc",
+   "Semillon"
+  ],
+  "summary": "Charles Vineyard is a family vineyard near Boonville in Anderson Valley, planted in 2001. It grows Pinot Noir, Sauvignon Blanc, and Semillon, with fruit used by Foursight Wines and other producers.",
+  "open_questions": [],
+  "sources": [
+   "s0516",
+   "s1380",
+   "s1381",
+   "s1382",
+   "s0517",
+   "s0268",
+   "s1383",
+   "s1384",
+   "s1385",
+   "s1386"
+  ]
+ },
+ {
+  "id": "ciapusci",
+  "name": "Ciapusci Vineyard",
+  "aka": [
+   "Ciapusci"
+  ],
+  "ava": "mendocino-ridge",
+  "ava_text": "Mendocino Ridge",
+  "planted_year": null,
+  "acres": 8,
+  "varieties": [
+   "Zinfandel"
+  ],
+  "summary": "Ciapusci Vineyard is an old-vine Zinfandel site in Mendocino Ridge. The record gives conflicting planting years, 1878 and 1870.",
+  "open_questions": [],
+  "sources": [
+   "s1387",
+   "s1388",
+   "s1389",
+   "s1390",
+   "s1391",
+   "s1392",
+   "s1393",
+   "s1394",
+   "s1395",
+   "s1396",
+   "s1397",
+   "s1398",
+   "s1399"
+  ]
+ },
+ {
+  "id": "cole-ranch",
+  "name": "Cole Ranch",
+  "aka": [
+   "Cole Ranch Vineyard"
+  ],
+  "ava": "cole-ranch",
+  "ava_text": "Cole Ranch",
+  "planted_year": 1973,
+  "acres": 55,
+  "varieties": [
+   "Cabernet Sauvignon",
+   "Chardonnay",
+   "Merlot",
+   "Riesling",
+   "Savagnin",
+   "Mondeuse",
+   "Pinot Noir",
+   "Jacquere",
+   "Trousseau",
+   "Poulsard"
+  ],
+  "summary": "Cole Ranch is a small Mendocino County vineyard and its own AVA, described as the nation’s smallest. The record reports 55 acres and old-vine Riesling, along with newer plantings of alpine varieties.",
+  "open_questions": [],
+  "sources": [
+   "s1400",
+   "s1401",
+   "s0434",
+   "s1402",
+   "s1403",
+   "s1404",
+   "s1405",
+   "s1406",
+   "s1407"
+  ]
+ },
+ {
+  "id": "confluence",
+  "name": "Confluence Vineyard",
+  "aka": [
+   "Confluence"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley, Anderson Valley AVA",
+  "planted_year": 1997,
+  "acres": 53.24,
+  "varieties": [
+   "Pinot Noir",
+   "Gewürztraminer"
+  ],
+  "summary": "Confluence Vineyard is an estate vineyard in Anderson Valley near the headwaters of the Navarro River. Sources report differing acreage figures.",
+  "open_questions": [
+   "The vineyard acreage is reported as 12 acres, 53.24 acres, and 57 acres. The 12-acre figure is also described as the initial Pinot Noir planting."
+  ],
+  "sources": [
+   "s1408",
+   "s0564",
+   "s1409",
+   "s1410",
+   "s1411",
+   "s0567",
+   "s1412",
+   "s1413",
+   "s1414",
+   "s1415"
+  ]
+ },
+ {
+  "id": "deer-meadows",
+  "name": "Deer Meadows Vineyard",
+  "aka": [
+   "Deer Meadows"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1986,
+  "acres": 8.5,
+  "varieties": [
+   "Pinot Noir"
+  ],
+  "summary": "Deer Meadows is an 8.5-acre Pinot Noir vineyard above Boonville in Anderson Valley. It is described as organically farmed, with one source also citing biodynamic management.",
+  "open_questions": [],
+  "sources": [
+   "s1416",
+   "s0268",
+   "s1417",
+   "s1418",
+   "s1195",
+   "s1419",
+   "s1420",
+   "s1421"
+  ]
+ },
+ {
+  "id": "demuth",
+  "name": "Demuth Vineyard",
+  "aka": [
+   "Demuth"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1982,
+  "acres": 15,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay"
+  ],
+  "summary": "Demuth Vineyard is a dry-farmed ridge vineyard above Boonville. It sits at elevations of roughly 1,400 to 1,700 feet.",
+  "open_questions": [
+   "Ryan McAllister is identified as vineyard manager, while Anthony Filiberti is also described as managing Knez's property."
+  ],
+  "sources": [
+   "s1422",
+   "s1423",
+   "s1424",
+   "s0664",
+   "s1425",
+   "s1426",
+   "s0329",
+   "s0072",
+   "s0247",
+   "s1427"
+  ]
+ },
+ {
+  "id": "donnelly-creek",
+  "name": "Donnelly Creek Vineyard",
+  "aka": [
+   "Donnelly Creek"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1991,
+  "acres": 50,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Gris",
+   "Pinot Noir"
+  ],
+  "summary": "Donnelly Creek Vineyard is west of Boonville in Anderson Valley, Mendocino County. Mary Elke planted the vineyard in 1991.",
+  "open_questions": [
+   "The first planting is given as 1991, while another account says the vineyard was planted in 1990.",
+   "The vineyard is described as 50 acres, while another account describes the property as 80 acres."
+  ],
+  "sources": [
+   "s1428",
+   "s1429",
+   "s1430",
+   "s1431",
+   "s1432",
+   "s1433",
+   "s1434",
+   "s1435",
+   "s0247"
+  ]
+ },
+ {
+  "id": "dupratt",
+  "name": "DuPratt Vineyard",
+  "aka": [
+   "Dupratt Vineyard"
+  ],
+  "ava": "mendocino-ridge",
+  "ava_text": "Mendocino Ridge",
+  "planted_year": 1916,
+  "acres": null,
+  "varieties": [
+   "Zinfandel",
+   "Schiava Grossa",
+   "Chardonnay"
+  ],
+  "summary": "DuPratt Vineyard is on Greenwood Ridge in Mendocino Ridge. Its Zinfandel vines are described as growing on their own roots, and the vineyard is also associated with Schiava Grossa and Chardonnay.",
+  "open_questions": [],
+  "sources": [
+   "s1436",
+   "s1437",
+   "s1438",
+   "s0106",
+   "s1396",
+   "s1439",
+   "s1440",
+   "s1388",
+   "s1441",
+   "s1393",
+   "s1442",
+   "s1443",
+   "s1444",
+   "s1445"
+  ]
+ },
+ {
+  "id": "eaglepoint-ranch",
+  "name": "Eaglepoint Ranch",
+  "aka": [
+   "Eaglepoint Ranch Vineyard"
+  ],
+  "ava": "mendocino",
+  "ava_text": "Mendocino County",
+  "planted_year": null,
+  "acres": 82,
+  "varieties": [
+   "Zinfandel",
+   "Petite Sirah",
+   "Counoise",
+   "Syrah",
+   "Grenache",
+   "Sangiovese",
+   "Cabernet Sauvignon"
+  ],
+  "summary": "Eaglepoint Ranch lies above Ukiah Valley and has decomposed sandstone and loam soils. Sources report about 82 planted acres, with one source reporting 84.",
+  "open_questions": [
+   "The planted acreage is reported as about 82 acres and as 84 planted acres."
+  ],
+  "sources": [
+   "s1446",
+   "s1447",
+   "s1448",
+   "s1449",
+   "s1450",
+   "s1212",
+   "s1451",
+   "s1452",
+   "s0402"
+  ]
+ },
+ {
+  "id": "edmeades",
+  "name": "Edmeades Vineyard",
+  "aka": [
+   "Edmeades",
+   "Edmeades property",
+   "Edmeades Estate"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1963,
+  "acres": 24,
+  "varieties": [
+   "French Colombard",
+   "Chardonnay",
+   "Gewürztraminer",
+   "Cabernet Sauvignon",
+   "Pinot Noir",
+   "Zinfandel",
+   "Merlot"
+  ],
+  "summary": "North of Philo in Anderson Valley, the vineyard was planted by Donald Edmeades. It has 24 planted acres and several varieties, though the original plantings excluded Pinot Noir.",
+  "open_questions": [],
+  "sources": [
+   "s0404",
+   "s0405",
+   "s1453",
+   "s1454",
+   "s0407",
+   "s1455",
+   "s1456",
+   "s1457",
+   "s1458",
+   "s1459",
+   "s1460",
+   "s1461"
+  ]
+ },
+ {
+  "id": "ferrington",
+  "name": "Ferrington Vineyard",
+  "aka": [
+   "Ferrington",
+   "Ferrington Vineyards"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1969,
+  "acres": 74,
+  "varieties": [
+   "Sauvignon Blanc",
+   "Pinot Noir",
+   "Chardonnay",
+   "Gewürztraminer",
+   "Riesling",
+   "Cabernet Sauvignon",
+   "Merlot"
+  ],
+  "summary": "Ferrington Vineyard is near Boonville in Anderson Valley, Mendocino County. Its first planting is reported as 1969, while reported acreage figures vary.",
+  "open_questions": [
+   "The first planting is given as 1969 in several accounts, while another account says Dr. Ferrington originally planted the vineyard in the 1970s."
+  ],
+  "sources": [
+   "s1462",
+   "s1463",
+   "s0734",
+   "s1464",
+   "s1465",
+   "s1466",
+   "s1467",
+   "s1468",
+   "s1382",
+   "s0735"
+  ]
+ },
+ {
+  "id": "gibson-ranch",
+  "name": "Gibson Ranch",
+  "aka": [
+   "Gibson Block"
+  ],
+  "ava": "mcdowell-valley",
+  "ava_text": "McDowell Valley AVA, Mendocino",
+  "planted_year": null,
+  "acres": null,
+  "varieties": [
+   "Syrah",
+   "Trousseau",
+   "Petite Sirah",
+   "Grenache",
+   "Grenache Gris",
+   "Carignan",
+   "Peloursin",
+   "Aubun",
+   "Alicante Bouschet",
+   "Négrette",
+   "Mission"
+  ],
+  "summary": "Gibson Ranch is an old-vine site in McDowell Valley with Syrah and interplanted Rhône and other grape varieties. Sources give differing planting dates, so the first planting year is uncertain.",
+  "open_questions": [],
+  "sources": [
+   "s1469",
+   "s1470",
+   "s1471",
+   "s1472",
+   "s1473",
+   "s1474",
+   "s1475",
+   "s1476",
+   "s0797",
+   "s1477",
+   "s1478",
+   "s1232"
+  ]
+ },
+ {
+  "id": "gowan-creek",
+  "name": "Gowan Creek Vineyard",
+  "aka": [
+   "Gowan Creek"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 2000,
+  "acres": 33.19,
+  "varieties": [
+   "Pinot Noir"
+  ],
+  "summary": "Gowan Creek is an Anderson Valley Pinot Noir vineyard planted in 2000 with eight Pinot Noir clones. The record gives acreage as 33.19 acres and 70 acres.",
+  "open_questions": [],
+  "sources": [
+   "s1412",
+   "s1479",
+   "s1480",
+   "s0564",
+   "s1481",
+   "s1411",
+   "s1482",
+   "s1415",
+   "s1483",
+   "s1414"
+  ]
+ },
+ {
+  "id": "greenwood-ridge",
+  "name": "Greenwood Ridge Vineyards",
+  "aka": [
+   "Greenwood Ridge",
+   "Green Ranch vineyard"
+  ],
+  "ava": "mendocino-ridge",
+  "ava_text": "Mendocino Ridge AVA",
+  "planted_year": 1972,
+  "acres": 8,
+  "varieties": [
+   "Cabernet Sauvignon",
+   "Merlot",
+   "Riesling",
+   "Pinot Noir",
+   "Syrah"
+  ],
+  "summary": "Greenwood Ridge Vineyards is on a forested ridge overlooking Anderson Valley in Mendocino County. The original plantings included Cabernet Sauvignon, Merlot, and Riesling, and Pinot Noir and Syrah are also grown there.",
+  "open_questions": [
+   "The original planting is dated to 1972 in some accounts and to the late 1960s in another.",
+   "The vineyard acreage is given as 8 acres in some accounts and 200 planted acres in another.",
+   "One account cites a 1979 Riesling, while another says the winery released its first Riesling in 1980."
+  ],
+  "sources": [
+   "s0574",
+   "s1484",
+   "s1485",
+   "s1397",
+   "s1486",
+   "s1487",
+   "s1488",
+   "s1489",
+   "s1490"
+  ]
+ },
+ {
+  "id": "hacienda-secoya",
+  "name": "Hacienda Secoya Vineyard",
+  "aka": [
+   "Hacienda Secoya"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1995,
+  "acres": null,
+  "varieties": [
+   "Pinot Noir"
+  ],
+  "summary": "Hacienda Secoya is in Anderson Valley’s Deep End, near Navarro. It was planted in 1995 to Pommard clone Pinot Noir.",
+  "open_questions": [],
+  "sources": [
+   "s1492",
+   "s0241",
+   "s1011",
+   "s1493",
+   "s1494",
+   "s1495",
+   "s1496",
+   "s1497"
+  ]
+ },
+ {
+  "id": "handley",
+  "name": "Handley Estate Vineyard",
+  "aka": [
+   "Handley Cellars Estate Vineyard",
+   "Handley"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": null,
+  "acres": 29,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay",
+   "Gewürztraminer"
+  ],
+  "summary": "Handley Estate Vineyard is a certified organic vineyard in Anderson Valley’s Deep End, on the historic Guntly Ranch. It is planted with Pinot Noir, Chardonnay, and Gewürztraminer.",
+  "open_questions": [
+   "The vineyard’s acreage is reported as 20 acres, 29 acres, 30 acres, and 11.7 hectares."
+  ],
+  "sources": [
+   "s1498",
+   "s0582",
+   "s0583",
+   "s1499",
+   "s1500",
+   "s1501",
+   "s1502",
+   "s1503",
+   "s1504",
+   "s1505",
+   "s0580",
+   "s1506",
+   "s1507"
+  ]
+ },
+ {
+  "id": "hawkeye-ranch",
+  "name": "Hawkeye Ranch",
+  "aka": [
+   "Johnson Hawkeye Ranch"
+  ],
+  "ava": "redwood-valley",
+  "ava_text": "Redwood Valley AVA",
+  "planted_year": null,
+  "acres": null,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Carignan",
+   "Zinfandel"
+  ],
+  "summary": "Hawkeye Ranch is a dry-farmed vineyard in Redwood Valley, Mendocino County. It is described as organically farmed, certified organic, and Fish Friendly Certified, with Chardonnay and Pinot Noir planted in the 1970s and a historic Carignan and Zinfandel field blend planted in the early 1900s.",
+  "open_questions": [],
+  "sources": [
+   "s1509",
+   "s1510",
+   "s1511",
+   "s1512",
+   "s1513",
+   "s1514",
+   "s1515",
+   "s1516",
+   "s1517",
+   "s1518",
+   "s1519",
+   "s1520",
+   "s1521",
+   "s1522",
+   "s1523",
+   "s1524",
+   "s1525"
+  ]
+ },
+ {
+  "id": "husch",
+  "name": "Husch Vineyards Estate",
+  "aka": [
+   "Husch Vineyards",
+   "Husch Estate",
+   "Nunn Ranch"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1968,
+  "acres": 8,
+  "varieties": [
+   "Chardonnay",
+   "Gewürztraminer",
+   "Pinot Noir",
+   "Sauvignon Blanc",
+   "Chenin Blanc",
+   "Cabernet Sauvignon"
+  ],
+  "summary": "Husch Vineyards Estate is on the former Nunn Ranch in Anderson Valley. Its plantings include Chardonnay, Gewürztraminer, and Pinot Noir, with the Knoll block planted to Pinot Noir.",
+  "open_questions": [],
+  "sources": [
+   "s0623",
+   "s0624",
+   "s1526",
+   "s0627",
+   "s1527",
+   "s1528",
+   "s0629",
+   "s1529",
+   "s0630",
+   "s0631",
+   "s1530",
+   "s1531",
+   "s1532",
+   "s1533",
+   "s1534"
+  ]
+ },
+ {
+  "id": "kiser",
+  "name": "Kiser Vineyard",
+  "aka": [
+   "Kiser"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": null,
+  "acres": 8,
+  "varieties": [
+   "Pinot Noir"
+  ],
+  "summary": "Kiser Vineyard is an 8-acre Pinot Noir vineyard in the Deep End of Anderson Valley near Philo and Navarro. The vineyard includes upper and lower blocks and several Pinot Noir clones.",
+  "open_questions": [],
+  "sources": [
+   "s1535",
+   "s1536",
+   "s1537",
+   "s1538",
+   "s1539",
+   "s1540",
+   "s1541",
+   "s1460",
+   "s0664",
+   "s1542",
+   "s1427",
+   "s0247",
+   "s0019",
+   "s1543"
+  ]
+ },
+ {
+  "id": "klindt",
+  "name": "Klindt Vineyard",
+  "aka": [
+   "THG Vineyard",
+   "Harris Gallery Vineyard"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1998,
+  "acres": 10.22,
+  "varieties": [
+   "Pinot Noir",
+   "Pinot Gris",
+   "Gewürztraminer"
+  ],
+  "summary": "Klindt Vineyard is in the deep end of Anderson Valley near Navarro. It is also known as THG Vineyard and Harris Gallery Vineyard.",
+  "open_questions": [
+   "Reported vineyard acreage differs: 8 acres, 8.25 acres, 10 acres, 10.22 acres, and 10.5 acres."
+  ],
+  "sources": [
+   "s1544",
+   "s0268",
+   "s1545",
+   "s0271",
+   "s0266",
+   "s0593",
+   "s1546",
+   "s1547"
+  ]
+ },
+ {
+  "id": "lazy-creek",
+  "name": "Lazy Creek Vineyards",
+  "aka": [
+   "Lazy Creek"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1972,
+  "acres": 40,
+  "varieties": [
+   "Pinot Noir",
+   "Gewürztraminer",
+   "Riesling",
+   "Chardonnay",
+   "Syrah"
+  ],
+  "summary": "Lazy Creek Vineyards is in Anderson Valley, Mendocino County. Its reported plantings include Pinot Noir, Gewürztraminer, Riesling, Chardonnay, and Syrah.",
+  "open_questions": [],
+  "sources": [
+   "s1548",
+   "s0703",
+   "s0704",
+   "s1549",
+   "s1550",
+   "s0705",
+   "s1551",
+   "s1552",
+   "s1553",
+   "s0709"
+  ]
+ },
+ {
+  "id": "lolonis",
+  "name": "Lolonis Vineyard",
+  "aka": [
+   "Lolonis"
+  ],
+  "ava": "redwood-valley",
+  "ava_text": "Redwood Valley AVA",
+  "planted_year": 1920,
+  "acres": 106,
+  "varieties": [
+   "Carignan",
+   "Valdiguié",
+   "Sauvignon Blanc",
+   "Semillon",
+   "Chardonnay"
+  ],
+  "summary": "The 106-acre vineyard is dry-farmed and organically farmed. It includes Sauvignon Blanc planted in 1942 and a two-acre old-vine Valdiguié block.",
+  "open_questions": [],
+  "sources": [
+   "s1554",
+   "s1555",
+   "s1556",
+   "s1557",
+   "s1558",
+   "s1559",
+   "s1560",
+   "s1561",
+   "s1562",
+   "s1563"
+  ]
+ },
+ {
+  "id": "londer",
+  "name": "Londer Vineyards",
+  "aka": [
+   "Londer",
+   "Londer Vineyard"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 2001,
+  "acres": null,
+  "varieties": [
+   "Pinot Noir",
+   "Gewürztraminer"
+  ],
+  "summary": "Larry and Shirlee Londer planted the vineyard in 2001. Sources give differing acreage figures.",
+  "open_questions": [],
+  "sources": [
+   "s0729",
+   "s1564",
+   "s1456",
+   "s0732"
+  ]
+ },
+ {
+  "id": "manchester-ridge",
+  "name": "Manchester Ridge Vineyard",
+  "aka": [
+   "Manchester Ridge"
+  ],
+  "ava": "mendocino-ridge",
+  "ava_text": "Mendocino Ridge",
+  "planted_year": 2002,
+  "acres": 30.25,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay"
+  ],
+  "summary": "Manchester Ridge Vineyard is a high elevation vineyard about four miles from the Pacific Ocean. Its soils are sandstone, and it is planted to Pinot Noir and Chardonnay.",
+  "open_questions": [
+   "The first planting is given as 2003 (with plantings in 2003 and 2004) and as 2002 (with plantings from 2002 to 2004).",
+   "The vineyard acreage is reported as 19 acres, 30 acres, and approximately 30.25 planted acres."
+  ],
+  "sources": [
+   "s1566",
+   "s1567",
+   "s1568",
+   "s1569",
+   "s0811",
+   "s1570",
+   "s0606"
+  ]
+ },
+ {
+  "id": "mariah",
+  "name": "Mariah Vineyards",
+  "aka": [
+   "Mariah",
+   "Mariah Vineyard"
+  ],
+  "ava": "mendocino-ridge",
+  "ava_text": "Mendocino Ridge",
+  "planted_year": 1979,
+  "acres": 30,
+  "varieties": [
+   "Sauvignon Blanc",
+   "Pinot Noir",
+   "Primitivo",
+   "Zinfandel",
+   "Syrah",
+   "Chardonnay",
+   "Petite Sirah"
+  ],
+  "summary": "Mariah Vineyards is a high-elevation, dry-farmed vineyard in the Mendocino Ridge AVA, about 2,400 feet above the Pacific Ocean. The vineyard has 30 acres under vine.",
+  "open_questions": [],
+  "sources": [
+   "s0775",
+   "s1571",
+   "s0347",
+   "s1572",
+   "s1573",
+   "s0748",
+   "s1574",
+   "s1575"
+  ]
+ },
+ {
+  "id": "mcfadden",
+  "name": "McFadden Farm",
+  "aka": [
+   "McFadden Family Vineyard & Farm",
+   "McFadden Family Vineyard",
+   "McFadden Vineyard",
+   "McFadden Vineyards"
+  ],
+  "ava": "potter-valley",
+  "ava_text": "Potter Valley",
+  "planted_year": 1970,
+  "acres": null,
+  "varieties": [
+   "Sauvignon Blanc",
+   "Chardonnay",
+   "Pinot Gris",
+   "Riesling",
+   "Gewürztraminer",
+   "Pinot Noir",
+   "Zinfandel",
+   "Syrah",
+   "Petite Sirah"
+  ],
+  "summary": "McFadden Farm is an organically farmed vineyard in Potter Valley, Mendocino County. Guinness McFadden planted its first vines in 1970, and its acreage is reported as either 150 or 160 acres.",
+  "open_questions": [
+   "The vineyard is reported as 160 acres and about 150 acres."
+  ],
+  "sources": [
+   "s0135",
+   "s0512",
+   "s0140",
+   "s1576",
+   "s1577",
+   "s1578",
+   "s1579",
+   "s1580",
+   "s1581",
+   "s1582"
+  ]
+ },
+ {
+  "id": "mcnab-ranch",
+  "name": "McNab Ranch",
+  "aka": [
+   "Ceago Vinegarden"
+  ],
+  "ava": "mendocino",
+  "ava_text": "Mendocino AVA",
+  "planted_year": null,
+  "acres": 127,
+  "varieties": [
+   "Cabernet Sauvignon",
+   "Merlot",
+   "Petite Sirah",
+   "Malbec",
+   "Cabernet Franc",
+   "Chardonnay",
+   "Viognier",
+   "Petit Verdot"
+  ],
+  "summary": "McNab Ranch is near Hopland in Mendocino County. It is described as biodynamically farmed and Demeter certified, and its grapes are used for Bonterra wines.",
+  "open_questions": [],
+  "sources": [
+   "s1583",
+   "s1584",
+   "s1585",
+   "s1586",
+   "s1587",
+   "s1588"
+  ]
+ },
+ {
+  "id": "monument-tree",
+  "name": "Monument Tree Vineyard",
+  "aka": [
+   "Monument Tree"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley AVA",
+  "planted_year": 1999,
+  "acres": 17,
+  "varieties": [
+   "Pinot Noir"
+  ],
+  "summary": "Monument Tree is a 17-acre Pinot Noir vineyard in the northwestern deep end of Anderson Valley. Its soils are described as sandy or decomposed sandstone loam.",
+  "open_questions": [],
+  "sources": [
+   "s1589",
+   "s1590",
+   "s1591",
+   "s0166",
+   "s1237",
+   "s1592",
+   "s1238"
+  ]
+ },
+ {
+  "id": "morning-dew-ranch",
+  "name": "Morning Dew Ranch",
+  "aka": [
+   "Morning Dew Ranch Vineyard"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1999,
+  "acres": 12,
+  "varieties": [
+   "Pinot Noir"
+  ],
+  "summary": "Morning Dew Ranch is a Pinot Noir vineyard on a hillside in the northern part of Anderson Valley. Burt Williams planted it, and several producers have made vineyard-designated wines from its grapes.",
+  "open_questions": [
+   "Burt Williams is reported to have sold the vineyard in 2015 and in 2016.",
+   "Castello di Amorosa is reported to have acquired the vineyard in 2015 and in 2016. Another account says it was sold to Dario Sattui for Castello di Amorosa in 2016.",
+   "Burt Williams is credited with planting the vineyard, while another account says the land was cleared and planted under vineyardist Steve Williams’s direction."
+  ],
+  "sources": [
+   "s1595",
+   "s1596",
+   "s1382",
+   "s0818",
+   "s1597",
+   "s1598",
+   "s1467",
+   "s1599",
+   "s0823",
+   "s1600"
+  ]
+ },
+ {
+  "id": "navarro",
+  "name": "Navarro Vineyards Estate",
+  "aka": [
+   "Navarro Vineyards",
+   "Navarro Vineyards Winery",
+   "Navarro Vineyards & Winery",
+   "Navarro (Philo/Mendocino)"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1974,
+  "acres": 91,
+  "varieties": [
+   "Gewürztraminer",
+   "Pinot Noir",
+   "Chardonnay",
+   "Riesling",
+   "Pinot Gris",
+   "Muscat",
+   "Pinot Blanc",
+   "Sauvignon Blanc"
+  ],
+  "summary": "Navarro Vineyards Estate is a family-owned vineyard in Anderson Valley on land acquired by Ted Bennett and Deborah Cahn. The estate farms about 91 acres and grows aromatic white grapes, Pinot Noir, and other varieties.",
+  "open_questions": [
+   "Reported planted acreage differs: approximately 91 acres, 90 acres, and 100 acres."
+  ],
+  "sources": [
+   "s1601",
+   "s1602",
+   "s1383",
+   "s1603",
+   "s1604",
+   "s1605",
+   "s1606",
+   "s1607"
+  ]
+ },
+ {
+  "id": "oppenlander",
+  "name": "Oppenlander Vineyard",
+  "aka": [
+   "Surprise Valley Ranch",
+   "Oppenlander Ranch"
+  ],
+  "ava": "comptche",
+  "ava_text": "Mendocino County",
+  "planted_year": 1998,
+  "acres": 20,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay",
+   "Gewürztraminer"
+  ],
+  "summary": "Oppenlander Vineyard is outside Comptche in Mendocino County, near the Pacific coast. It is primarily a Pinot Noir vineyard, with Chardonnay and a Gewurztraminer test plot also noted.",
+  "open_questions": [],
+  "sources": [
+   "s1092",
+   "s1040",
+   "s1093",
+   "s1608",
+   "s1609",
+   "s1610",
+   "s1094",
+   "s1611",
+   "s1612"
+  ]
+ },
+ {
+  "id": "pacini",
+  "name": "Pacini Vineyard",
+  "aka": [
+   "Pacini Vineyards"
+  ],
+  "ava": "mendocino",
+  "ava_text": "Mendocino",
+  "planted_year": 1940,
+  "acres": 28,
+  "varieties": [
+   "Zinfandel",
+   "Petite Sirah",
+   "Carignan"
+  ],
+  "summary": "Pacini Vineyard is a dry-farmed, terraced vineyard on a steep mountainside in Talmage. It was planted in 1940 with Zinfandel, Petite Sirah, and Carignane.",
+  "open_questions": [
+   "The vineyard is described as planted in 1940, while another account dates its vines to around the start of the 20th century.",
+   "Larry Pacini is said to have bought the property in 1965, while another account says Lorenzo (Larry) and Lillian Pacini purchased it in 1952."
+  ],
+  "sources": [
+   "s1613",
+   "s1614",
+   "s1615",
+   "s1616",
+   "s1617",
+   "s1618",
+   "s1619"
+  ]
+ },
+ {
+  "id": "parducci-home-ranch",
+  "name": "Parducci Home Ranch",
+  "aka": [
+   "Home Ranch",
+   "Parducci Home Estate"
+  ],
+  "ava": "mendocino",
+  "ava_text": null,
+  "planted_year": null,
+  "acres": 90,
+  "varieties": [
+   "Alicante Bouschet",
+   "Burger",
+   "Beclan",
+   "French Colombard",
+   "Sauvignon Blanc",
+   "Charbono"
+  ],
+  "summary": "The ranch had about 250 acres, including 40 acres of vines when Adolph Parducci purchased it in 1921. About 90 acres are under vine, and the home estate was certified organic in 2007.",
+  "open_questions": [],
+  "sources": [
+   "s1620",
+   "s1621",
+   "s1622",
+   "s1623"
+  ]
+ },
+ {
+  "id": "perli",
+  "name": "Perli Vineyards",
+  "aka": [
+   "Perli Vineyard",
+   "Alden Ranch"
+  ],
+  "ava": "mendocino-ridge",
+  "ava_text": "Mendocino Ridge",
+  "planted_year": 1994,
+  "acres": 30,
+  "varieties": [
+   "Zinfandel",
+   "Pinot Noir",
+   "Syrah",
+   "Chardonnay"
+  ],
+  "summary": "Perli Vineyards is a five-block, high-elevation vineyard on rugged terrain in the Mendocino Ridge AVA. It is dry-farmed and covers 30 acres.",
+  "open_questions": [
+   "The planting date is described as the late 1800s for the original vines, around 1990 for Alden's planting, 1994 for the first Zinfandel and development of the current vineyard, 1999 for Steve's planting of Perli Vineyard, and 2001 for the vineyard's planting.",
+   "Ownership is described both as Steve Alden owning Perli Vineyard and as Steve co-owning it with his brother John."
+  ],
+  "sources": [
+   "s1624",
+   "s1625",
+   "s1351",
+   "s1626",
+   "s1627",
+   "s1471",
+   "s1628",
+   "s0811",
+   "s0835",
+   "s1439"
+  ]
+ },
+ {
+  "id": "poor-ranch",
+  "name": "Poor Ranch",
+  "aka": [
+   "Poor Ranch Vineyard",
+   "Poor Ranch Vineyards",
+   "The Poor Ranch"
+  ],
+  "ava": "mendocino",
+  "ava_text": "Mendocino",
+  "planted_year": null,
+  "acres": 100,
+  "varieties": [
+   "Carignan",
+   "Zinfandel",
+   "Petite Sirah",
+   "Syrah",
+   "Grenache",
+   "Abouriou"
+  ],
+  "summary": "Poor Ranch is in the hills and foothills near Hopland in Mendocino County. Its vines are dry-farmed and organically farmed, and include Petite Sirah planted in the 1960s and Carignan planted in the 1950s.",
+  "open_questions": [
+   "The acreage is described as almost 100 acres of fruit in one account and 80 acres of vineyards in another."
+  ],
+  "sources": [
+   "s1629",
+   "s1630",
+   "s1631",
+   "s1632",
+   "s0012",
+   "s1633",
+   "s1634",
+   "s0889",
+   "s1635"
+  ]
+ },
+ {
+  "id": "redwood-valley-vineyards",
+  "name": "Redwood Valley Vineyards",
+  "aka": [],
+  "ava": "redwood-valley",
+  "ava_text": "Redwood Valley",
+  "planted_year": 1955,
+  "acres": 265,
+  "varieties": [
+   "Muscat",
+   "Chardonnay",
+   "Pinot Blanc",
+   "Pinot Noir",
+   "Sangiovese",
+   "Zinfandel",
+   "Cabernet Sauvignon",
+   "Petite Sirah",
+   "Riesling",
+   "Merlot"
+  ],
+  "summary": "Redwood Valley Vineyards is the Barra family’s home ranch in Mendocino County. The 265-acre vineyard was first planted in 1955.",
+  "open_questions": [],
+  "sources": [
+   "s1636",
+   "s1637",
+   "s0073",
+   "s1638",
+   "s0077",
+   "s0080",
+   "s1639",
+   "s1640",
+   "s1641",
+   "s1642",
+   "s0560",
+   "s1643",
+   "s0078",
+   "s1644",
+   "s1645",
+   "s1646",
+   "s1647"
+  ]
+ },
+ {
+  "id": "rennie",
+  "name": "Rennie Vineyard",
+  "aka": [
+   "Rennie Organic Vineyard",
+   "Rennie Estate Vineyard",
+   "Rennie Organic Estate Vineyard",
+   "Rennie Estate"
+  ],
+  "ava": "yorkville-highlands",
+  "ava_text": "Yorkville Highlands",
+  "planted_year": null,
+  "acres": null,
+  "varieties": [
+   "Cabernet Sauvignon",
+   "Merlot",
+   "Cabernet Franc",
+   "Malbec",
+   "Petit Verdot",
+   "Carmenère"
+  ],
+  "summary": "Rennie Vineyard is in Yorkville Highlands, Mendocino County, at an elevation of 1,000 feet. It is described as CCOF-certified organic and is associated with Yorkville wines made from several red grape varieties.",
+  "open_questions": [],
+  "sources": [
+   "s1338",
+   "s1340",
+   "s1648",
+   "s1649",
+   "s1650",
+   "s1651",
+   "s1652",
+   "s1653",
+   "s1654",
+   "s1655",
+   "s1656",
+   "s1657",
+   "s1658"
+  ]
+ },
+ {
+  "id": "ricetti",
+  "name": "Ricetti Vineyard",
+  "aka": [
+   "Ricetti Vineyards"
+  ],
+  "ava": "redwood-valley",
+  "ava_text": "Redwood Valley, Mendocino County",
+  "planted_year": 1948,
+  "acres": 10,
+  "varieties": [
+   "Carignan",
+   "Zinfandel",
+   "French Colombard",
+   "Valdiguié"
+  ],
+  "summary": "Ricetti Vineyard is a certified organic, dry-farmed vineyard in Redwood Valley with gravelly loam soils. Its mixed plantings include Carignane, Zinfandel, Colombard, and Valdiguié.",
+  "open_questions": [],
+  "sources": [
+   "s1659",
+   "s1660",
+   "s1661",
+   "s1662",
+   "s1663",
+   "s1664",
+   "s1665",
+   "s0421",
+   "s1666",
+   "s1667"
+  ]
+ },
+ {
+  "id": "roederer-estate",
+  "name": "Roederer Estate Vineyards",
+  "aka": [
+   "Anderson Vineyards dba Roederer Estate"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1984,
+  "acres": 620,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay"
+  ],
+  "summary": "Roederer Estate Vineyards is an estate property in Anderson Valley with eight vineyard sites. The vineyards were planted in 1984 and grow Pinot Noir and Chardonnay for sparkling wines.",
+  "open_questions": [
+   "The stated property acreage differs: 620 acres, 650 acres, 580 acres, and 60.24 acres."
+  ],
+  "sources": [
+   "s1668",
+   "s1000",
+   "s1008",
+   "s1669",
+   "s1670",
+   "s1671",
+   "s1672",
+   "s1004",
+   "s1673"
+  ]
+ },
+ {
+  "id": "romas",
+  "name": "Roma's Vineyard",
+  "aka": [],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley AVA",
+  "planted_year": 1993,
+  "acres": null,
+  "varieties": [
+   "Pinot Noir"
+  ],
+  "summary": "Roma's Vineyard is a high-elevation Pinot Noir vineyard on a ridge above Boonville in Anderson Valley. It is described as dry-farmed and organically or regeneratively farmed.",
+  "open_questions": [
+   "The vineyard's first planting is given as 1993, 1990, and 1992.",
+   "The vineyard acreage is given as 7 acres and 6 acres."
+  ],
+  "sources": [
+   "s1674",
+   "s1009",
+   "s1675",
+   "s1676",
+   "s1677",
+   "s1678"
+  ]
+ },
+ {
+  "id": "savoy",
+  "name": "Savoy Vineyard",
+  "aka": [
+   "Savory Vineyard"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1991,
+  "acres": 44,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay"
+  ],
+  "summary": "Savoy Vineyard is northwest of Philo in Anderson Valley. Richard Savoy planted it in 1991, mostly to Pinot Noir, with some Chardonnay.",
+  "open_questions": [],
+  "sources": [
+   "s1679",
+   "s0482",
+   "s1680",
+   "s0486",
+   "s1681",
+   "s1467",
+   "s1682",
+   "s1683",
+   "s1684",
+   "s1685"
+  ]
+ },
+ {
+  "id": "signal-ridge",
+  "name": "Signal Ridge Vineyard",
+  "aka": [
+   "Signal Ridge",
+   "Signal Ridge Vineyards"
+  ],
+  "ava": "mendocino-ridge",
+  "ava_text": "Mendocino Ridge",
+  "planted_year": 1999,
+  "acres": 18,
+  "varieties": [
+   "Pinot Noir",
+   "Zinfandel",
+   "Pinot Gris",
+   "Gewürztraminer",
+   "Chardonnay"
+  ],
+  "summary": "Signal Ridge Vineyard is a high-elevation vineyard on Cold Spring Mountain in the Mendocino Ridge AVA, overlooking Anderson Valley. It is described as organically grown and dry-farmed.",
+  "open_questions": [],
+  "sources": [
+   "s1686",
+   "s1687",
+   "s1104",
+   "s1688",
+   "s1689",
+   "s1690",
+   "s1691",
+   "s1106",
+   "s0835",
+   "s1107"
+  ]
+ },
+ {
+  "id": "skycrest",
+  "name": "Skycrest Vineyard",
+  "aka": [
+   "Skycrest"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 2006,
+  "acres": 36,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir"
+  ],
+  "summary": "Skycrest Vineyard is a 36-acre, high-elevation site in Anderson Valley. It is described as the valley’s highest-elevation vineyard.",
+  "open_questions": [],
+  "sources": [
+   "s1454",
+   "s1557",
+   "s1692",
+   "s0268",
+   "s1693",
+   "s1694",
+   "s1456",
+   "s1695",
+   "s1696",
+   "s1697"
+  ]
+ },
+ {
+  "id": "testa",
+  "name": "Testa Ranch",
+  "aka": [
+   "Testa Vineyards",
+   "Testa Vineyard",
+   "Testa Vineyards Home Ranch"
+  ],
+  "ava": "mendocino",
+  "ava_text": "Mendocino County, Redwood Valley",
+  "planted_year": 1912,
+  "acres": 12,
+  "varieties": [
+   "Carignan",
+   "Petite Sirah",
+   "Zinfandel",
+   "Barbera",
+   "Grenache",
+   "Charbono",
+   "Cabernet Sauvignon"
+  ],
+  "summary": "Testa Ranch is a multigenerational family vineyard in Calpella, Mendocino County. Its vines were first planted in 1912, and the ranch includes 12 acres of Charbono.",
+  "open_questions": [],
+  "sources": [
+   "s1185",
+   "s1698",
+   "s1353",
+   "s1699",
+   "s1186",
+   "s1403",
+   "s1700",
+   "s1701"
+  ]
+ },
+ {
+  "id": "toulouse",
+  "name": "Toulouse Vineyards",
+  "aka": [
+   "Toulouse"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1998,
+  "acres": 21,
+  "varieties": [
+   "Pinot Noir",
+   "Riesling",
+   "Gewürztraminer",
+   "Pinot Gris",
+   "Petite Sirah"
+  ],
+  "summary": "Toulouse Vineyards is near Philo in Anderson Valley, Mendocino County. The vineyard has 21 planted acres and grows Pinot Noir, Riesling, Gewürztraminer, Pinot Gris, and Petite Sirah.",
+  "open_questions": [],
+  "sources": [
+   "s1703",
+   "s1220",
+   "s1221",
+   "s1704",
+   "s1705",
+   "s1223",
+   "s0903"
+  ]
+ },
+ {
+  "id": "valenti",
+  "name": "Valenti",
+  "aka": [
+   "Valenti Vineyard",
+   "Valenti Ranch",
+   "Valenti Ranch Vineyard"
+  ],
+  "ava": "mendocino-ridge",
+  "ava_text": "Anderson Valley and Mendocino Ridge",
+  "planted_year": null,
+  "acres": 14.4,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Syrah",
+   "Zinfandel"
+  ],
+  "summary": "Valenti is a ridge-top vineyard on Greenwood Ridge in Mendocino Ridge, with maritime influence. The record says it was replanted in 1998 and lists Chardonnay, Pinot Noir, Syrah, and Zinfandel.",
+  "open_questions": [
+   "Jason Drew is said to have leased and managed the vineyard since 2013, while Norm Kobler says he took over management and was leasing it for five years."
+  ],
+  "sources": [
+   "s1708",
+   "s0811",
+   "s1382",
+   "s1709",
+   "s1710",
+   "s1711",
+   "s0084",
+   "s1712"
+  ]
+ },
+ {
+  "id": "valley-foothills",
+  "name": "Valley Foothills Vineyard",
+  "aka": [
+   "Ordway’s Valley Foothills",
+   "Ordway Valley Foothills",
+   "Ordway’s Valley Foothills Vineyard",
+   "Ordway Vineyard",
+   "Valley Foothill"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1974,
+  "acres": 165,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Gewürztraminer",
+   "Pinot Gris",
+   "Riesling",
+   "Grüner Veltliner"
+  ],
+  "summary": "Valley Foothills Vineyard is a heritage vineyard near Philo in Anderson Valley. The record reports first plantings in 1974 and gives differing acreage figures.",
+  "open_questions": [
+   "The vineyard is described as having 165 planted acres and also as a 90-acre vineyard."
+  ],
+  "sources": [
+   "s1714",
+   "s1487",
+   "s0268",
+   "s1715",
+   "s0403",
+   "s1716",
+   "s1717",
+   "s1718",
+   "s1719",
+   "s1720",
+   "s1721",
+   "s0247"
+  ]
+ },
+ {
+  "id": "valley-oaks",
+  "name": "Valley Oaks Ranch",
+  "aka": [
+   "Valley Oaks",
+   "Valley Oaks property",
+   "Valley Oaks ranch"
+  ],
+  "ava": "mendocino",
+  "ava_text": null,
+  "planted_year": null,
+  "acres": null,
+  "varieties": [],
+  "summary": "Valley Oaks Ranch is in Hopland and has vineyards. The record does not state its planting year, acreage, or grape varieties.",
+  "open_questions": [
+   "The Fetzer family’s purchase of Valley Oaks Ranch is dated to 1984 in some accounts and 1986 in another."
+  ],
+  "sources": [
+   "s1722",
+   "s1723",
+   "s1724"
+  ]
+ },
+ {
+  "id": "weir",
+  "name": "Weir Vineyard",
+  "aka": [
+   "Weir Family Ranch"
+  ],
+  "ava": "yorkville-highlands",
+  "ava_text": "Yorkville Highlands",
+  "planted_year": 1992,
+  "acres": 15,
+  "varieties": [
+   "Pinot Noir",
+   "Nebbiolo"
+  ],
+  "summary": "Weir Vineyard is a hillside vineyard in Mendocino County’s Yorkville Highlands, with East and West sections. It grows Pinot Noir and a small amount of Nebbiolo.",
+  "open_questions": [
+   "The stated first planting year differs: 1991 is given for the East Vineyard, while 1992 is given for the vineyard’s planting or first acres."
+  ],
+  "sources": [
+   "s1730",
+   "s1731",
+   "s1732",
+   "s1733",
+   "s1734",
+   "s1735",
+   "s1736",
+   "s1737",
+   "s1195",
+   "s1344"
+  ]
+ },
+ {
+  "id": "wendling",
+  "name": "Wendling Vineyard",
+  "aka": [
+   "Wendling"
+  ],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 2010,
+  "acres": null,
+  "varieties": [
+   "Pinot Noir"
+  ],
+  "summary": "Wendling Vineyard is in the Deep End of Anderson Valley near the Pacific coast. It is a Pinot Noir vineyard farmed using organic and biodynamic methods.",
+  "open_questions": [
+   "The planting year is given as 2010 in several accounts and as 2009 in another.",
+   "The vineyard acreage is reported as 20, 22, 23, and 25 acres."
+  ],
+  "sources": [
+   "s1738",
+   "s1597",
+   "s1739",
+   "s1740",
+   "s0198",
+   "s1741",
+   "s1742",
+   "s0268",
+   "s0664",
+   "s1743"
+  ]
+ },
+ {
+  "id": "wiley",
+  "name": "Wiley Vineyard",
+  "aka": [],
+  "ava": "anderson-valley",
+  "ava_text": "Anderson Valley",
+  "planted_year": 1972,
+  "acres": null,
+  "varieties": [
+   "Pinot Noir",
+   "Riesling",
+   "Pinot Gris",
+   "Chardonnay",
+   "Muscat"
+  ],
+  "summary": "Wiley Vineyard is a ridgetop vineyard in Anderson Valley. Planting began in 1972, and an own-rooted Riesling block was planted in 1976.",
+  "open_questions": [],
+  "sources": [
+   "s1744",
+   "s1405",
+   "s1462",
+   "s0268",
+   "s0157",
+   "s1745",
+   "s0954",
+   "s1746",
+   "s1747"
+  ]
+ },
+ {
+  "id": "zeni",
+  "name": "Zeni Ranch",
+  "aka": [
+   "Zeni Vineyard",
+   "Zeni"
+  ],
+  "ava": "mendocino-ridge",
+  "ava_text": "Mendocino Ridge",
+  "planted_year": null,
+  "acres": null,
+  "varieties": [
+   "Zinfandel"
+  ],
+  "summary": "Zeni Ranch, also called Zeni Vineyard or Zeni, is a Mendocino Ridge vineyard associated with Zinfandel. Sources give conflicting planting dates of 1896 and 1917, so the planting year is uncertain.",
+  "open_questions": [],
+  "sources": [
+   "s1388",
+   "s1391",
+   "s1393",
+   "s1748",
+   "s1396",
+   "s1392",
+   "s1749",
+   "s1750",
+   "s1751",
+   "s1752",
+   "s1397"
+  ]
+ }
+]

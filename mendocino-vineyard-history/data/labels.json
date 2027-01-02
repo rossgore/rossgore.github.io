@@ -1,0 +1,3859 @@
+[
+ {
+  "id": "abiouness-wines",
+  "name": "Abiouness Wines",
+  "founded_year": 2000,
+  "founders": [
+   "Nicole Abiouness"
+  ],
+  "location": "Napa, Napa Valley",
+  "summary": "Founded in 2000 by Nicole Abiouness, the label grew from old vine Pinot Noir rows she purchased that year. It focuses on Pinot Noir and Sangiovese, including Eaglepoint Sangiovese made from Eaglepoint Ranch fruit starting in 2006.",
+  "researched": true,
+  "sources": [
+   "s0001",
+   "s0002",
+   "s0003",
+   "s0004",
+   "s0005",
+   "s0006"
+  ]
+ },
+ {
+  "id": "absentee",
+  "name": "Absentee",
+  "founded_year": 2016,
+  "founders": [
+   "Avi Deixler"
+  ],
+  "location": "Point Reyes, California",
+  "summary": "Founded in 2016, Absentee makes natural wines from organically farmed grapes, including fruit from Poor Ranch. The wines are fermented with native yeasts and bottled unfined and unfiltered, with little to no added sulfites.",
+  "researched": true,
+  "sources": [
+   "s0009",
+   "s0010",
+   "s0011"
+  ]
+ },
+ {
+  "id": "alesia",
+  "name": "Alesia",
+  "founded_year": null,
+  "founders": [],
+  "location": "Sonoma Coast, California",
+  "summary": "Alesia is a Pinot Noir-focused second label or negociant project sourcing wines from the Sonoma Coast and Anderson Valley. It is one of Kevin Harvey’s two labels and is offered for purchase twice a year.",
+  "researched": true,
+  "sources": [
+   "s0014",
+   "s0015",
+   "s0016"
+  ]
+ },
+ {
+  "id": "angel-camp",
+  "name": "Angel Camp",
+  "founded_year": null,
+  "founders": [],
+  "location": "Philo, Anderson Valley",
+  "summary": "Angel Camp produces estate-grown Pinot Noir from Angel Camp Vineyard in Anderson Valley. The vineyard was planted in 2006, and 2011 was the label’s first vintage.",
+  "researched": true,
+  "sources": [
+   "s0017",
+   "s0018",
+   "s0019"
+  ]
+ },
+ {
+  "id": "anthill-farms",
+  "name": "Anthill Farms",
+  "founded_year": 2004,
+  "founders": [
+   "Anthony Filiberti",
+   "David Low",
+   "Webster Marquez"
+  ],
+  "location": "Healdsburg, California",
+  "summary": "Founded in 2004 by three friends, Anthill Farms focuses on Pinot Noir and also makes Syrah and Chardonnay. Its wines come from vineyards in California’s North Coast, including Sonoma and Mendocino Counties.",
+  "researched": true,
+  "sources": [
+   "s0020",
+   "s0021",
+   "s0022",
+   "s0023",
+   "s0024",
+   "s0025",
+   "s0026",
+   "s0027",
+   "s0028"
+  ]
+ },
+ {
+  "id": "arista",
+  "name": "Arista Winery",
+  "founded_year": 2002,
+  "founders": [
+   "Al McWilliams",
+   "Janis McWilliams"
+  ],
+  "location": "Healdsburg, Russian River Valley",
+  "summary": "Founded in 2002, Arista is a family-run producer of small-lot Pinot Noir and Chardonnay, including vineyard-designate wines. The family made 2024 its final vintage. The brothers retained the brand after the estate sale.",
+  "researched": true,
+  "sources": [
+   "s0029",
+   "s0030",
+   "s0031",
+   "s0032",
+   "s0033"
+  ]
+ },
+ {
+  "id": "au-bon-climat",
+  "name": "Au Bon Climat",
+  "founded_year": 1982,
+  "founders": [
+   "Jim Clendenen",
+   "Adam Tolmach"
+  ],
+  "location": "Los Alamos, Santa Barbara County",
+  "summary": "Founded in 1982, Au Bon Climat is a Santa Barbara County winery known for Burgundian-style Pinot Noir and Chardonnay. Its wines have been associated with the Santa Maria Valley and Bien Nacido Vineyard.",
+  "researched": true,
+  "sources": [
+   "s0037",
+   "s0038",
+   "s0039",
+   "s0040",
+   "s0041",
+   "s0042",
+   "s0043",
+   "s0044",
+   "s0045"
+  ]
+ },
+ {
+  "id": "auteur",
+  "name": "Auteur",
+  "founded_year": 2003,
+  "founders": [
+   "Kenneth Juhasz",
+   "Laura Juhasz"
+  ],
+  "location": "Healdsburg, Sonoma County",
+  "summary": "Founded in 2003, Auteur makes small-lot Pinot Noir and Chardonnay from coastal and site-specific vineyards. The label also has a Burgundy program.",
+  "researched": true,
+  "sources": [
+   "s0046",
+   "s0047",
+   "s0048",
+   "s0049",
+   "s0050",
+   "s0051",
+   "s0052",
+   "s0053"
+  ]
+ },
+ {
+  "id": "b-kosuge-wines",
+  "name": "B. Kosuge Wines",
+  "founded_year": 2004,
+  "founders": [
+   "Byron Kosuge"
+  ],
+  "location": "Sebastopol, Sonoma Coast and Carneros",
+  "summary": "Founded in 2004, B. Kosuge Wines makes Pinot Noir, Chardonnay, Syrah, and Gamay. Since 2017, its Chardonnay has been sourced exclusively from Barlow Homestead vineyard.",
+  "researched": true,
+  "sources": [
+   "s0054",
+   "s0055",
+   "s0056",
+   "s0057",
+   "s0058",
+   "s0059",
+   "s0060",
+   "s0061"
+  ]
+ },
+ {
+  "id": "bailiwick",
+  "name": "Bailiwick",
+  "founded_year": 2009,
+  "founders": [
+   "Paul Vais",
+   "Bryan Vais"
+  ],
+  "location": "Sonoma",
+  "summary": "Founded in 2009 by brothers Paul and Bryan Vais, Bailiwick sources grapes from selected vineyards across multiple appellations. Its wines are intended to complement food.",
+  "researched": true,
+  "sources": [
+   "s0062",
+   "s0063",
+   "s0064",
+   "s0065"
+  ]
+ },
+ {
+  "id": "balo-vineyards",
+  "name": "Balo Vineyards",
+  "founded_year": 2003,
+  "founders": [
+   "Tim Mullins",
+   "Michele Mullins"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 2003, Balo Vineyards is a Pinot Noir label using fruit from the Mullinses’ Philo vineyard. The Mullinses began making wine under the label with the 2009 vintage.",
+  "researched": true,
+  "sources": [
+   "s0066",
+   "s0067",
+   "s0068",
+   "s0069",
+   "s0070",
+   "s0071",
+   "s0072"
+  ]
+ },
+ {
+  "id": "barra-of-mendocino",
+  "name": "BARRA of Mendocino",
+  "founded_year": 1997,
+  "founders": [
+   "Charlie Barra",
+   "Martha Barra",
+   "John Parducci"
+  ],
+  "location": "Redwood Valley, Mendocino County",
+  "summary": "Founded in 1997, BARRA of Mendocino is a family-owned label making wines from organically farmed Mendocino County grapes. Its first release was the 1997 Petite Sirah.",
+  "researched": true,
+  "sources": [
+   "s0073",
+   "s0074",
+   "s0075",
+   "s0076",
+   "s0077",
+   "s0078",
+   "s0079",
+   "s0080"
+  ]
+ },
+ {
+  "id": "baxter",
+  "name": "Baxter",
+  "founded_year": 2002,
+  "founders": [
+   "Phil L Baxter",
+   "Phillip T.G. Baxter"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 2002, Baxter produces single-vineyard Pinot Noir and Chardonnay, along with Syrah and Carignane. It has a tasting room in Philo and an estate on Greenwood Ridge above Elk.",
+  "researched": true,
+  "sources": [
+   "s0081",
+   "s0082",
+   "s0083",
+   "s0084"
+  ]
+ },
+ {
+  "id": "bedrock",
+  "name": "Bedrock Wine Co.",
+  "founded_year": 2007,
+  "founders": [
+   "Morgan Twain-Peterson"
+  ],
+  "location": "Sonoma, California",
+  "summary": "Founded by Morgan Twain-Peterson in 2007, Bedrock Wine Co. makes California wines with a focus on old-vine vineyards and heritage wines.",
+  "researched": true,
+  "sources": [
+   "s0085",
+   "s0086",
+   "s0087",
+   "s0088",
+   "s0089",
+   "s0090"
+  ]
+ },
+ {
+  "id": "bee-hunter",
+  "name": "Bee Hunter",
+  "founded_year": 2013,
+  "founders": [
+   "Ali DuVigneaud",
+   "Andy DuVigneaud"
+  ],
+  "location": "Boonville and Philo, Anderson Valley",
+  "summary": "Founded in 2013, Bee Hunter is a small-batch label making wines from Mendocino County fruit. Its wines are made with organic, biodynamic, and sustainable farming practices and minimal intervention.",
+  "researched": true,
+  "sources": [
+   "s0093",
+   "s0082",
+   "s0094",
+   "s0095",
+   "s0096",
+   "s0097",
+   "s0098",
+   "s0099"
+  ]
+ },
+ {
+  "id": "bella-winery",
+  "name": "Bella Winery",
+  "founded_year": 1999,
+  "founders": [
+   "Scott Adams",
+   "Lynn Adams"
+  ],
+  "location": "Healdsburg, Dry Creek Valley",
+  "summary": "Founded in 1999, Bella Winery is a family-run producer of limited-production Zinfandel and Rhône-varietal wines, including wines from estate vineyards. It is known for its hillside wine caves and cave tasting room.",
+  "researched": true,
+  "sources": [
+   "s0100",
+   "s0101",
+   "s0102",
+   "s0103",
+   "s0104",
+   "s0105",
+   "s0106",
+   "s0107",
+   "s0108"
+  ]
+ },
+ {
+  "id": "beringer",
+  "name": "Beringer",
+  "founded_year": 1876,
+  "founders": [
+   "Jacob Beringer",
+   "Frederick Beringer"
+  ],
+  "location": "St. Helena, Napa Valley",
+  "summary": "Founded in 1876 by brothers Jacob and Frederick Beringer, Beringer is a winery in St. Helena, Napa Valley.",
+  "researched": true,
+  "sources": [
+   "s0110",
+   "s0111",
+   "s0112",
+   "s0113",
+   "s0114",
+   "s0115",
+   "s0116",
+   "s0117",
+   "s0118"
+  ]
+ },
+ {
+  "id": "birdhorse-wines",
+  "name": "Birdhorse Wines",
+  "founded_year": 2018,
+  "founders": [
+   "Corinne Rich",
+   "Katie Rouse"
+  ],
+  "location": "Santa Rosa, Sonoma County",
+  "summary": "Founded in 2018 by Corinne Rich and Katie Rouse, Birdhorse Wines focuses on lesser-known grape varieties and regions. Its wines include Carignan, Verdelho, Arneis, and Valdiguié.",
+  "researched": true,
+  "sources": [
+   "s0119",
+   "s0120",
+   "s0121",
+   "s0122",
+   "s0123",
+   "s0124",
+   "s0125",
+   "s0126"
+  ]
+ },
+ {
+  "id": "black-kite-cellars",
+  "name": "Black Kite Cellars",
+  "founded_year": 2003,
+  "founders": [
+   "Rebecca Birdsall",
+   "Tom Birdsall"
+  ],
+  "location": "Anderson Valley, Mendocino County",
+  "summary": "Founded in 2003, Black Kite Cellars is a family-owned winery producing site-specific Pinot Noir and Chardonnay. Its wines include Pinot Noir from Anderson Valley vineyard sites.",
+  "researched": true,
+  "sources": [
+   "s0128",
+   "s0129",
+   "s0130",
+   "s0131",
+   "s0132"
+  ]
+ },
+ {
+  "id": "blue-quail",
+  "name": "Blue Quail",
+  "founded_year": 1970,
+  "founders": [
+   "Jameson McFadden",
+   "Guinness McFadden"
+  ],
+  "location": "Potter Valley, Mendocino County",
+  "summary": "Founded in 1970, Blue Quail is a McFadden Farm label producing organic still and sparkling wines. Its still wines include Sauvignon Blanc, Chardonnay, Pinot Gris, Gewürztraminer, Riesling, Rosé, Pinot Noir, and Zinfandel.",
+  "researched": true,
+  "sources": [
+   "s0135",
+   "s0136",
+   "s0137",
+   "s0138",
+   "s0139",
+   "s0140",
+   "s0141"
+  ]
+ },
+ {
+  "id": "bonny-doon",
+  "name": "Bonny Doon",
+  "founded_year": 1983,
+  "founders": [
+   "Randall Grahm"
+  ],
+  "location": "Santa Cruz, Santa Cruz Mountains",
+  "summary": "Founded in 1983 by Randall Grahm, Bonny Doon is a California winery known for Rhône-style wines, including Le Cigare Volant. WarRoom Ventures acquired the brand in 2020, and production uses fruit from the Popelouchum estate in San Benito County.",
+  "researched": true,
+  "sources": [
+   "s0142",
+   "s0143",
+   "s0144",
+   "s0145",
+   "s0146",
+   "s0147"
+  ]
+ },
+ {
+  "id": "bonterra",
+  "name": "Bonterra",
+  "founded_year": null,
+  "founders": [],
+  "location": "Hopland, Mendocino County",
+  "summary": "Bonterra originated at Fetzer Vineyards in the late 1980s. Its wines made with organic grapes debuted in 1993, and the label is part of Bonterra Organic Estates.",
+  "researched": true,
+  "sources": [
+   "s0148",
+   "s0149",
+   "s0150",
+   "s0151",
+   "s0152",
+   "s0153",
+   "s0154",
+   "s0155",
+   "s0156"
+  ]
+ },
+ {
+  "id": "bravium",
+  "name": "Bravium",
+  "founded_year": 2007,
+  "founders": [
+   "Derek Rohlffs"
+  ],
+  "location": "St. Helena, California",
+  "summary": "Founded in 2007, Bravium produces small-lot Pinot Noir and Chardonnay from coastal California vineyards. It began on Treasure Island, and production later moved to St. Helena.",
+  "researched": true,
+  "sources": [
+   "s0157",
+   "s0158",
+   "s0159",
+   "s0160",
+   "s0063",
+   "s0161",
+   "s0162",
+   "s0163"
+  ]
+ },
+ {
+  "id": "breggo-cellars",
+  "name": "Breggo Cellars",
+  "founded_year": 2005,
+  "founders": [
+   "Douglas Stewart",
+   "Ana Lucia Benitez-Stewart"
+  ],
+  "location": "Anderson Valley, between Boonville and Philo",
+  "summary": "Founded in 2005 to make cool-climate Pinot Noir and aromatic white wines from Anderson Valley fruit, Breggo produced vineyard-designated Pinot Noir from Donnelly Creek and Ferrington. Douglas Stewart later reacquired the Breggo name and resumed production.",
+  "researched": true,
+  "sources": [
+   "s0164",
+   "s0165",
+   "s0166",
+   "s0167",
+   "s0168",
+   "s0169",
+   "s0170",
+   "s0171",
+   "s0172"
+  ]
+ },
+ {
+  "id": "brick-and-mortar",
+  "name": "Brick & Mortar",
+  "founded_year": 2011,
+  "founders": [
+   "Matt Iaconis",
+   "Alexis Iaconis"
+  ],
+  "location": "Healdsburg, Sonoma Coast, Anderson Valley, Napa Valley",
+  "summary": "Founded in 2011, Brick & Mortar makes Chardonnay, Pinot Noir, and other wines from Northern California vineyards. The label emphasizes minimal intervention and vineyard expression.",
+  "researched": true,
+  "sources": [
+   "s0173",
+   "s0174",
+   "s0175",
+   "s0176",
+   "s0177",
+   "s0178",
+   "s0179"
+  ]
+ },
+ {
+  "id": "broc-cellars",
+  "name": "Broc Cellars",
+  "founded_year": 2002,
+  "founders": [
+   "Chris Brockway"
+  ],
+  "location": "Berkeley, California",
+  "summary": "Founded in 2002, Broc Cellars is a Berkeley winery making wines from California grapes, including organically farmed fruit and heritage varieties. It uses native or spontaneous fermentations and low intervention winemaking.",
+  "researched": true,
+  "sources": [
+   "s0180",
+   "s0181",
+   "s0182",
+   "s0183",
+   "s0184",
+   "s0185",
+   "s0186",
+   "s0187",
+   "s0188"
+  ]
+ },
+ {
+  "id": "brogan",
+  "name": "Brogan Cellars",
+  "founded_year": 1998,
+  "founders": [
+   "Margaret Williams-Wierenga"
+  ],
+  "location": "Dry Creek Valley, Sonoma County",
+  "summary": "Founded in 1998 (some sources say 1997), this family-run label focused on Pinot Noir from Russian River Valley, Sonoma Coast, and Anderson Valley vineyards.",
+  "researched": true,
+  "sources": [
+   "s0189",
+   "s0190",
+   "s0191",
+   "s0192",
+   "s0193",
+   "s0194"
+  ]
+ },
+ {
+  "id": "brooks-note",
+  "name": "Brooks Note",
+  "founded_year": 2011,
+  "founders": [
+   "Garry Brooks",
+   "Joanne Brooks"
+  ],
+  "location": "Petaluma, California",
+  "summary": "Founded in 2011 by Garry and Joanne Brooks, Brooks Note is a family winery. Its operations moved from Novato to Petaluma, and its wines include Pinot Noir made with Weir Vineyard fruit.",
+  "researched": true,
+  "sources": [
+   "s0196",
+   "s0197",
+   "s0198",
+   "s0199",
+   "s0200",
+   "s0201",
+   "s0202"
+  ]
+ },
+ {
+  "id": "brue-skok-cellars",
+  "name": "Brue Skok Cellars",
+  "founded_year": 2012,
+  "founders": [
+   "Erik Brue",
+   "Timothy Skok"
+  ],
+  "location": "Sonoma County, California",
+  "summary": "Founded in 2012, Brue Skok Cellars makes small-batch, old-world style wines from Sonoma County vineyards. Its wines include Pinot Noir, Bordeaux blends, Chardonnay, and Zinfandel.",
+  "researched": true,
+  "sources": [
+   "s0205",
+   "s0206",
+   "s0207",
+   "s0208"
+  ]
+ },
+ {
+  "id": "bruliam",
+  "name": "Bruliam",
+  "founded_year": 2008,
+  "founders": [
+   "Kerith Overstreet"
+  ],
+  "location": "Windsor, Sonoma County",
+  "summary": "Founded in 2008, Bruliam makes mostly single-vineyard Pinot Noir, along with Chardonnay, Zinfandel, and rosé. It sources grapes from Sonoma County and the Santa Lucia Highlands.",
+  "researched": true,
+  "sources": [
+   "s0211",
+   "s0212",
+   "s0213",
+   "s0214",
+   "s0215",
+   "s0216",
+   "s0217",
+   "s0218"
+  ]
+ },
+ {
+  "id": "burt-street-cellars",
+  "name": "Burt Street Cellars",
+  "founded_year": 2008,
+  "founders": [
+   "Joshua Haberman",
+   "Jonathan Tyer",
+   "Timothy Skok"
+  ],
+  "location": "Santa Rosa, California",
+  "summary": "Founded in 2008, Burt Street Cellars began in a Santa Rosa garage and makes wines in Sonoma Valley. Its partners source grapes from older vineyard sites and focus on terroir, ripeness, acidity, and structure.",
+  "researched": true,
+  "sources": [
+   "s0219",
+   "s0220",
+   "s0221"
+  ]
+ },
+ {
+  "id": "carlisle",
+  "name": "Carlisle Winery & Vineyards",
+  "founded_year": 1998,
+  "founders": [
+   "Mike Officer",
+   "Kendall Carlisle"
+  ],
+  "location": "Santa Rosa, Sonoma County",
+  "summary": "Founded by Mike Officer and Kendall Carlisle, Carlisle produced small-lot, vineyard-designated Zinfandel and Rhône wines from California vineyards. Production ended after the 2024 vintage.",
+  "researched": true,
+  "sources": [
+   "s0222",
+   "s0223",
+   "s0224",
+   "s0225",
+   "s0226",
+   "s0227",
+   "s0228"
+  ]
+ },
+ {
+  "id": "castello-di-amorosa",
+  "name": "Castello di Amorosa",
+  "founded_year": null,
+  "founders": [
+   "Dario Sattui"
+  ],
+  "location": "Calistoga, Napa Valley",
+  "summary": "Castello di Amorosa is a Tuscan-style castle winery near Calistoga. It opened to the public in 2007.",
+  "researched": true,
+  "sources": [
+   "s0229",
+   "s0230",
+   "s0231",
+   "s0232",
+   "s0233",
+   "s0234",
+   "s0235",
+   "s0236",
+   "s0237"
+  ]
+ },
+ {
+  "id": "ceritas",
+  "name": "Ceritas Wines",
+  "founded_year": 2005,
+  "founders": [
+   "John Raytek",
+   "Phoebe Bass"
+  ],
+  "location": "Healdsburg, California",
+  "summary": "Ceritas makes coastal California Chardonnay and Pinot Noir focused on vineyard character and origins.",
+  "researched": true,
+  "sources": [
+   "s0238",
+   "s0239",
+   "s0240",
+   "s0241",
+   "s0242",
+   "s0243",
+   "s0244"
+  ]
+ },
+ {
+  "id": "chaname",
+  "name": "Chanamé",
+  "founded_year": null,
+  "founders": [
+   "James Hahn",
+   "Mila Chanamé"
+  ],
+  "location": "Anderson Valley, Sonoma, California",
+  "summary": "Chanamé is a Pinot Noir label associated with Anderson Valley and Sonoma. It makes wine from vineyards in Northern California.",
+  "researched": true,
+  "sources": [
+   "s0245",
+   "s0246",
+   "s0247",
+   "s0248"
+  ]
+ },
+ {
+  "id": "chateau-montelena",
+  "name": "Chateau Montelena",
+  "founded_year": 1882,
+  "founders": [
+   "Alfred Tubbs"
+  ],
+  "location": "Calistoga, California",
+  "summary": "Founded by Alfred Tubbs in 1882, Chateau Montelena’s 1973 Chardonnay, made by Miljenko Grgich, won the white-wine comparison at the 1976 Judgment of Paris.",
+  "researched": true,
+  "sources": [
+   "s0250",
+   "s0251",
+   "s0252",
+   "s0253"
+  ]
+ },
+ {
+  "id": "chateau-st-jean",
+  "name": "Chateau St. Jean",
+  "founded_year": 1973,
+  "founders": [
+   "Ken Sheffield",
+   "Bob Merzoian",
+   "Ed Merzoian"
+  ],
+  "location": "Kenwood, Sonoma Valley, California",
+  "summary": "Founded in 1973 by three San Joaquin Valley grape growers, Chateau St. Jean makes wines from Sonoma County vineyards, including its flagship Cinq Cépages.",
+  "researched": true,
+  "sources": [
+   "s0258",
+   "s0259",
+   "s0260",
+   "s0261",
+   "s0262",
+   "s0263"
+  ]
+ },
+ {
+  "id": "claudia-springs",
+  "name": "Claudia Springs",
+  "founded_year": 1989,
+  "founders": [
+   "Bob Klindt",
+   "Claudia Klindt",
+   "Claudia Hein",
+   "Warren Hein"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 1989, Claudia Springs was a small Mendocino County winery that made Pinot Noir, Zinfandel, and Chardonnay. The label was discontinued about 2014 after Bob Klindt retired.",
+  "researched": true,
+  "sources": [
+   "s0266",
+   "s0267",
+   "s0268",
+   "s0269",
+   "s0270",
+   "s0271",
+   "s0272"
+  ]
+ },
+ {
+  "id": "cobb",
+  "name": "Cobb Wines",
+  "founded_year": 2001,
+  "founders": [
+   "Ross Cobb",
+   "David Cobb",
+   "Diane Cobb"
+  ],
+  "location": "Sonoma Coast, California",
+  "summary": "Family-founded label focused on cool-climate, site-specific Pinot Noir, Chardonnay, and Riesling.",
+  "researched": true,
+  "sources": [
+   "s0273",
+   "s0274",
+   "s0275",
+   "s0276",
+   "s0277",
+   "s0278"
+  ]
+ },
+ {
+  "id": "coil",
+  "name": "COIL",
+  "founded_year": null,
+  "founders": [],
+  "location": null,
+  "summary": "COIL is a Pinot Noir label featuring Signal Ridge Vineyard Pinot Noir. Chris and Josh Phelps make its wines, focusing on Pinot Noir and Chardonnay.",
+  "researched": true,
+  "sources": [
+   "s0279",
+   "s0280"
+  ]
+ },
+ {
+  "id": "copain",
+  "name": "Copain",
+  "founded_year": 1999,
+  "founders": [
+   "Wells Guthrie",
+   "Kevin McQuown",
+   "Murano Group"
+  ],
+  "location": "Healdsburg, California",
+  "summary": "Founded in 1999, Copain makes cool-climate Pinot Noir, Syrah, and Chardonnay in an elegant, balanced style. Its wines come from vineyards in Anderson Valley, Mendocino, and Sonoma County.",
+  "researched": true,
+  "sources": [
+   "s0281",
+   "s0282",
+   "s0283",
+   "s0284",
+   "s0285",
+   "s0286",
+   "s0287",
+   "s0288"
+  ]
+ },
+ {
+  "id": "coturri-winery",
+  "name": "Coturri Winery",
+  "founded_year": 1979,
+  "founders": [
+   "Harry \"Red\" Coturri",
+   "Tony Coturri",
+   "Phil Coturri"
+  ],
+  "location": "Glen Ellen, Sonoma Mountain",
+  "summary": "Founded in 1979, Coturri Winery is a family-run winery on Sonoma Mountain above Glen Ellen. Its wines are described as naturally made, using indigenous yeasts and without added sulfites.",
+  "researched": true,
+  "sources": [
+   "s0290",
+   "s0291",
+   "s0292",
+   "s0293",
+   "s0294",
+   "s0295"
+  ]
+ },
+ {
+  "id": "couloir-wines",
+  "name": "Couloir Wines",
+  "founded_year": null,
+  "founders": [
+   "Jon Grant",
+   "Robert Smith"
+  ],
+  "location": "Santa Rosa, Tiburon, and Napa Valley, California",
+  "summary": "Couloir Wines focuses on Pinot Noir from single vineyards or appellations. Its listed wines include Londer Vineyard and Monument Tree Vineyard Pinot Noir.",
+  "researched": true,
+  "sources": [
+   "s0296",
+   "s0297",
+   "s0298",
+   "s0299",
+   "s0300",
+   "s0301",
+   "s0302",
+   "s0303"
+  ]
+ },
+ {
+  "id": "daniel",
+  "name": "Daniel",
+  "founded_year": 2008,
+  "founders": [
+   "Dan Fitzgerald"
+  ],
+  "location": "Healdsburg, California",
+  "summary": "Founded in 2008, Daniel is a family-run, small-production wine label focused on Pinot Noir. It makes vineyard-designated Pinot Noir, including a Ferrington Vineyard bottling from Anderson Valley.",
+  "researched": true,
+  "sources": [
+   "s0304",
+   "s0305",
+   "s0306",
+   "s0307",
+   "s0308",
+   "s0309",
+   "s0310"
+  ]
+ },
+ {
+  "id": "dashe-cellars",
+  "name": "Dashe Cellars",
+  "founded_year": 1996,
+  "founders": [
+   "Mike Dashe",
+   "Anne Dashe"
+  ],
+  "location": "Alameda, California",
+  "summary": "Founded in 1996, Dashe Cellars is a family-owned artisan winery making single-vineyard wines with traditional methods. The winery moved from Oakland to Alameda.",
+  "researched": true,
+  "sources": [
+   "s0311",
+   "s0312",
+   "s0313",
+   "s0314",
+   "s0315",
+   "s0316",
+   "s0317",
+   "s0318",
+   "s0319"
+  ]
+ },
+ {
+  "id": "davies-vineyards",
+  "name": "Davies Vineyards",
+  "founded_year": 2001,
+  "founders": [],
+  "location": "Saint Helena, California",
+  "summary": "Founded in 2001, Davies Vineyards produces Cabernet Sauvignon and vineyard and appellation designated Pinot Noir. Its wines include Ferrington Pinot Noir, first made in 2009, and Pinot Noir from Londer Vineyards.",
+  "researched": true,
+  "sources": [
+   "s0320",
+   "s0321",
+   "s0322",
+   "s0323"
+  ]
+ },
+ {
+  "id": "demuth-kemos",
+  "name": "Demuth Kemos",
+  "founded_year": 2004,
+  "founders": [
+   "Eric Demuth",
+   "Peter Kemos"
+  ],
+  "location": "Russian River Valley",
+  "summary": "Founded in 2004 by Eric Demuth and Peter Kemos, the label made Chardonnay, Syrah, and Cabernet Sauvignon. It was later described as becoming Eric Demuth Wines.",
+  "researched": true,
+  "sources": [
+   "s0327",
+   "s0328",
+   "s0329",
+   "s0072",
+   "s0330",
+   "s0331"
+  ]
+ },
+ {
+  "id": "demuth-winery",
+  "name": "Demuth Winery",
+  "founded_year": null,
+  "founders": [],
+  "location": "Boonville, Anderson Valley",
+  "summary": "Demuth Winery made small quantities of Pinot Noir and Chardonnay from Demuth Vineyard. Chris and Lyn Demuth farmed the vineyard, sold most of its grapes to boutique wineries, and kept small lots for their own label.",
+  "researched": true,
+  "sources": [
+   "s0332",
+   "s0329"
+  ]
+ },
+ {
+  "id": "desire-lines",
+  "name": "Desire Lines",
+  "founded_year": 2014,
+  "founders": [
+   "Cody Rasmussen",
+   "Emily Rasmussen"
+  ],
+  "location": "Sonoma, California",
+  "summary": "Founded in 2014, Desire Lines makes wines from vineyard sources across Northern California. Its wines include an Evangelho Vineyard field blend and single-vineyard dry Riesling.",
+  "researched": true,
+  "sources": [
+   "s0333",
+   "s0334",
+   "s0335",
+   "s0336",
+   "s0337",
+   "s0338",
+   "s0339",
+   "s0340"
+  ]
+ },
+ {
+  "id": "deweys",
+  "name": "Dewey’s",
+  "founded_year": 2017,
+  "founders": [
+   "Charlie Miller",
+   "Emma Miller"
+  ],
+  "location": "San Francisco, Northern California",
+  "summary": "Founded in 2017, Dewey’s is a small-lot wine label associated with San Francisco and Northern California. Its wines include Vermentino, Cabernet Franc, and Roussanne, made with a hands-off approach.",
+  "researched": true,
+  "sources": [
+   "s0341",
+   "s0342",
+   "s0343",
+   "s0344",
+   "s0345"
+  ]
+ },
+ {
+  "id": "dirt-wine",
+  "name": "DIRT Wine",
+  "founded_year": null,
+  "founders": [
+   "Michael Frey",
+   "Nicole Dooling"
+  ],
+  "location": "Mendocino Ridge, Mendocino County",
+  "summary": "DIRT Wine focuses on regenerative farming and transparency. Its wines include Pinot Noir, Sauvignon Blanc, and Chardonnay made with grapes from Mariah Vineyards.",
+  "researched": true,
+  "sources": [
+   "s0346",
+   "s0347",
+   "s0348",
+   "s0349",
+   "s0350"
+  ]
+ },
+ {
+  "id": "domaine-anderson",
+  "name": "Domaine Anderson",
+  "founded_year": 2010,
+  "founders": [],
+  "location": "Anderson Valley, Mendocino County",
+  "summary": "Founded in 2010, Domaine Anderson produced estate-grown Pinot Noir and Chardonnay in Anderson Valley. The label used organic, biodynamic, and sustainable farming practices, made no wine after the 2024 vintage, and closed in May.",
+  "researched": true,
+  "sources": [
+   "s0351",
+   "s0352",
+   "s0353",
+   "s0354",
+   "s0355"
+  ]
+ },
+ {
+  "id": "donelan",
+  "name": "Donelan",
+  "founded_year": 2009,
+  "founders": [
+   "Joe Donelan"
+  ],
+  "location": "Santa Rosa, Sonoma County",
+  "summary": "Founded in 2009, Donelan is a family-owned Sonoma County winery. It produces small-production wines, including Rhône varietals, Pinot Noir, and Chardonnay.",
+  "researched": true,
+  "sources": [
+   "s0359",
+   "s0360",
+   "s0361",
+   "s0362",
+   "s0363",
+   "s0364",
+   "s0365",
+   "s0366",
+   "s0367"
+  ]
+ },
+ {
+  "id": "donkey-and-goat",
+  "name": "Donkey and Goat",
+  "founded_year": 2004,
+  "founders": [
+   "Jared Brandt",
+   "Tracey Rogers Brandt"
+  ],
+  "location": "Berkeley, California",
+  "summary": "Founded in 2004, Donkey and Goat is a Berkeley winery known for minimal-intervention wines made from California grapes. The winery uses ecological practices in its vineyards and cellar.",
+  "researched": true,
+  "sources": [
+   "s0368",
+   "s0369",
+   "s0370",
+   "s0371",
+   "s0372",
+   "s0373",
+   "s0374",
+   "s0375",
+   "s0376"
+  ]
+ },
+ {
+  "id": "donum-estate",
+  "name": "Donum Estate",
+  "founded_year": 2001,
+  "founders": [
+   "Anne Moller-Racke"
+  ],
+  "location": "Sonoma, Carneros",
+  "summary": "Founded in 2001, Donum Estate is a Sonoma winery focused on estate-grown Pinot Noir and Chardonnay. The estate features contemporary sculpture.",
+  "researched": true,
+  "sources": [
+   "s0377",
+   "s0378",
+   "s0379",
+   "s0380",
+   "s0381"
+  ]
+ },
+ {
+  "id": "drew",
+  "name": "Drew",
+  "founded_year": 2000,
+  "founders": [
+   "Jason Drew",
+   "Molly Drew"
+  ],
+  "location": "Philo, Mendocino Ridge AVA, Anderson Valley",
+  "summary": "Founded in 2000, Drew makes small-lot, cool-climate wines that express site distinction and traditional varietal character. Its estate winery is in the Mendocino Ridge AVA.",
+  "researched": true,
+  "sources": [
+   "s0385",
+   "s0386"
+  ]
+ },
+ {
+  "id": "dupuis",
+  "name": "Dupuis",
+  "founded_year": 2018,
+  "founders": [
+   "Wells Guthrie"
+  ],
+  "location": "Boonville, Anderson Valley",
+  "summary": "Founded in 2018 by Wells Guthrie, Dupuis is a winery based in Boonville, Anderson Valley. It makes Pinot Noir, Syrah, and Chardonnay from estate and sourced fruit.",
+  "researched": true,
+  "sources": [
+   "s0387",
+   "s0388",
+   "s0389",
+   "s0390",
+   "s0391",
+   "s0392"
+  ]
+ },
+ {
+  "id": "dutton-goldfield",
+  "name": "Dutton-Goldfield Winery",
+  "founded_year": 1998,
+  "founders": [
+   "Steve Dutton",
+   "Dan Goldfield"
+  ],
+  "location": "Sebastopol, California",
+  "summary": "Founded by Steve Dutton and Dan Goldfield, the winery produces Pinot Noir and Chardonnay from cool-climate vineyards.",
+  "researched": true,
+  "sources": [
+   "s0393",
+   "s0394",
+   "s0395",
+   "s0396"
+  ]
+ },
+ {
+  "id": "eaglepoint-ranch-winery",
+  "name": "Eaglepoint Ranch Winery",
+  "founded_year": 1994,
+  "founders": [
+   "John Scharffenberger",
+   "Casey Hartlip"
+  ],
+  "location": "Ukiah, Mendocino County",
+  "summary": "Founded in 1994 by John Scharffenberger and Casey Hartlip, Eaglepoint began as a wine brand to help sell grapes. Production stopped in 1998, although other pages describe the winery making wine, including Coro Mendocino.",
+  "researched": true,
+  "sources": [
+   "s0400",
+   "s0401",
+   "s0402",
+   "s0403"
+  ]
+ },
+ {
+  "id": "edmeades",
+  "name": "Edmeades",
+  "founded_year": 1972,
+  "founders": [
+   "Donald Edmeades",
+   "Edmeades family"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 1972, Edmeades makes Anderson Valley wines, including Zinfandel. Its traditional, low-tech approach emphasizes handcrafting and minimal intervention.",
+  "researched": true,
+  "sources": [
+   "s0404",
+   "s0405",
+   "s0406",
+   "s0407",
+   "s0408",
+   "s0409",
+   "s0410"
+  ]
+ },
+ {
+  "id": "elke-vineyards",
+  "name": "Elke Vineyards",
+  "founded_year": 1979,
+  "founders": [
+   "Mary Elke",
+   "Tom Elke"
+  ],
+  "location": "Near Boonville, Anderson Valley, Mendocino County",
+  "summary": "Founded in 1979 by Mary and Tom Elke, Elke Vineyards farms Pinot Noir, Chardonnay, Pinot Gris, and Merlot. Since 1997, it has reserved some fruit for its own wines, including Blue Diamond Pinot Noir.",
+  "researched": true,
+  "sources": [
+   "s0412",
+   "s0413",
+   "s0414"
+  ]
+ },
+ {
+  "id": "emme-wines",
+  "name": "Emme Wines",
+  "founded_year": 2018,
+  "founders": [
+   "Rosalind Reynolds"
+  ],
+  "location": "Sebastopol, Northern California",
+  "summary": "Founded in 2018, Emme Wines is Rosalind Reynolds’s wine label. It makes California wines from traditional and less-common grape varieties, including fruit sourced from Ricetti Vineyards.",
+  "researched": true,
+  "sources": [
+   "s0415",
+   "s0416",
+   "s0417",
+   "s0418",
+   "s0419"
+  ]
+ },
+ {
+  "id": "en-garde-winery",
+  "name": "En Garde Winery",
+  "founded_year": 2007,
+  "founders": [
+   "Csaba Szakal",
+   "Sandra Scott"
+  ],
+  "location": "Kenwood, Sonoma County",
+  "summary": "Founded in 2007 by Csaba Szakal and Sandra Scott, En Garde Winery produces wines from Napa and Sonoma counties, including Cabernet Sauvignon and Pinot Noir. Its winemaking combines Hungarian traditions with New World innovation.",
+  "researched": true,
+  "sources": [
+   "s0424",
+   "s0425",
+   "s0426",
+   "s0427",
+   "s0428",
+   "s0429",
+   "s0430",
+   "s0431"
+  ]
+ },
+ {
+  "id": "esterlina",
+  "name": "Esterlina",
+  "founded_year": 2000,
+  "founders": [
+   "Sterling family",
+   "Eric Sterling",
+   "Murio",
+   "John Cole"
+  ],
+  "location": "Cole Ranch, Mendocino County, Philo and Healdsburg, Sonoma County",
+  "summary": "Founded in 2000, Esterlina is a wine label and winery associated with Cole Ranch and the Sterling family. The family retained the brand after losing the winery facility and vineyard acreage.",
+  "researched": true,
+  "sources": [
+   "s0432",
+   "s0433",
+   "s0434",
+   "s0435",
+   "s0436",
+   "s0437",
+   "s0438"
+  ]
+ },
+ {
+  "id": "expression",
+  "name": "Expression",
+  "founded_year": null,
+  "founders": [
+   "Bill Hill",
+   "Dick Wollack"
+  ],
+  "location": "Napa, CA",
+  "summary": "Expression produces Pinot Noir and Chardonnay, including wines from selected vineyards in cool climates and notable AVAs. Its label numbers indicate vineyard latitude.",
+  "researched": true,
+  "sources": [
+   "s0440",
+   "s0441",
+   "s0442"
+  ]
+ },
+ {
+  "id": "failla",
+  "name": "Failla Wines",
+  "founded_year": 1998,
+  "founders": [
+   "Ehren Jordan",
+   "Anne-Marie Failla"
+  ],
+  "location": "St. Helena, California",
+  "summary": "Founded as Failla Jordan in 1998 and shortened to Failla in 2002, the label makes cool-climate Pinot Noir, Chardonnay, and Syrah from California and Oregon vineyards.",
+  "researched": true,
+  "sources": [
+   "s0443",
+   "s0444",
+   "s0445",
+   "s0446",
+   "s0447",
+   "s0448",
+   "s0449"
+  ]
+ },
+ {
+  "id": "far-niente",
+  "name": "Far Niente",
+  "founded_year": 1885,
+  "founders": [
+   "John Benson",
+   "Robert Lieff",
+   "Doug Stelling"
+  ],
+  "location": "Oakville, Napa Valley",
+  "summary": "Founded in 1885, Far Niente is a Napa Valley winery in Oakville that produces Chardonnay and Cabernet Sauvignon, among other wines. Gil and Beth Nickel revived it in 1979.",
+  "researched": true,
+  "sources": [
+   "s0451",
+   "s0452",
+   "s0453",
+   "s0454",
+   "s0455",
+   "s0456"
+  ]
+ },
+ {
+  "id": "farmstrong",
+  "name": "Farmstrong",
+  "founded_year": null,
+  "founders": [
+   "Faith Armstrong-Foster"
+  ],
+  "location": null,
+  "summary": "Farmstrong is a can series from Onward + Farmstrong Wines launched by Faith Armstrong-Foster. Its Field Rosé blends old-vine Carignan and Zinfandel from Redwood Valley.",
+  "researched": true,
+  "sources": [
+   "s0460",
+   "s0461",
+   "s0462",
+   "s0463"
+  ]
+ },
+ {
+  "id": "father-john-wines",
+  "name": "Father John Wines",
+  "founded_year": 2010,
+  "founders": [
+   "Nicholas Maloney"
+  ],
+  "location": "Sebastopol, California",
+  "summary": "Founded in 2010 by Nicholas Maloney, Father John Wines was named in honor of his grandfather, Reverend John Weaver. The label aims to express the distinct character and provenance of each vineyard site.",
+  "researched": true,
+  "sources": [
+   "s0464",
+   "s0465",
+   "s0466",
+   "s0467",
+   "s0468",
+   "s0469",
+   "s0470",
+   "s0471"
+  ]
+ },
+ {
+  "id": "fathers-and-daughters-cellars",
+  "name": "Fathers & Daughters Cellars",
+  "founded_year": 2012,
+  "founders": [
+   "Guy Pacurar",
+   "Sarah Pacurar",
+   "Kurt Schoeneman",
+   "Taylor"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 2012, Fathers & Daughters Cellars is a family-owned, small-production wine label. It sources much of its fruit from Ferrington Vineyard and other small vineyards in the area.",
+  "researched": true,
+  "sources": [
+   "s0472",
+   "s0473",
+   "s0474",
+   "s0475",
+   "s0476",
+   "s0477",
+   "s0478",
+   "s0479"
+  ]
+ },
+ {
+  "id": "fel",
+  "name": "FEL",
+  "founded_year": 2014,
+  "founders": [
+   "Cliff Lede"
+  ],
+  "location": "Anderson Valley",
+  "summary": "Founded in 2014, FEL is an Anderson Valley label producing Pinot Noir, Chardonnay, and Pinot Gris. Its wines include fruit from Savoy, Ferrington, and Donnelly Creek vineyards.",
+  "researched": true,
+  "sources": [
+   "s0480",
+   "s0481",
+   "s0482",
+   "s0483",
+   "s0484"
+  ]
+ },
+ {
+  "id": "fetzer",
+  "name": "Fetzer",
+  "founded_year": 1968,
+  "founders": [],
+  "location": "Hopland, Mendocino County",
+  "summary": "Founded in 1968, Fetzer is the flagship brand of Fetzer Vineyards. Its winemaking is associated with sustainability and environmental practices.",
+  "researched": true,
+  "sources": [
+   "s0487",
+   "s0488",
+   "s0489",
+   "s0490",
+   "s0491"
+  ]
+ },
+ {
+  "id": "fisher-vineyards",
+  "name": "Fisher Vineyards",
+  "founded_year": 1973,
+  "founders": [
+   "Fred Fisher",
+   "Juelle Fisher"
+  ],
+  "location": "Calistoga, Napa Valley and Sonoma County",
+  "summary": "Founded in 1973 by Fred and Juelle Fisher, Fisher Vineyards produces estate-grown wines from properties in Napa and Sonoma. The winery is led by members of the Fisher family’s second generation.",
+  "researched": true,
+  "sources": [
+   "s0495",
+   "s0496",
+   "s0497",
+   "s0498",
+   "s0499"
+  ]
+ },
+ {
+  "id": "flowers",
+  "name": "Flowers Vineyards & Winery",
+  "founded_year": 1989,
+  "founders": [
+   "Walt Flowers",
+   "Joan Flowers"
+  ],
+  "location": "Cazadero, Sonoma Coast, California",
+  "summary": "Founded by Walt and Joan Flowers, the winery produces coastal Sonoma Coast Pinot Noir and Chardonnay from estate vineyards including Camp Meeting Ridge and Flowers Ranch.",
+  "researched": true,
+  "sources": [
+   "s0504",
+   "s0505",
+   "s0506",
+   "s0507",
+   "s0508",
+   "s0509",
+   "s0510"
+  ]
+ },
+ {
+  "id": "fontaine",
+  "name": "Fontaine",
+  "founded_year": null,
+  "founders": [],
+  "location": "Potter Valley, Mendocino County",
+  "summary": "Fontaine is a McFadden wine label for rosé, including rosé of Pinot Noir made from McFadden Farm Pinot Noir. It is produced alongside the McFadden and Blue Quail labels.",
+  "researched": true,
+  "sources": [
+   "s0512",
+   "s0513",
+   "s0514",
+   "s0515"
+  ]
+ },
+ {
+  "id": "foursight-wines",
+  "name": "Foursight Wines",
+  "founded_year": 2006,
+  "founders": [
+   "Bill Charles",
+   "Nancy Charles",
+   "Kristy Charles",
+   "Joseph Webb"
+  ],
+  "location": "Boonville, Anderson Valley",
+  "summary": "Founded in 2006, Foursight Wines is a family-owned winery in Anderson Valley. It makes small lots of estate-grown Pinot Noir, Semillon and Sauvignon Blanc.",
+  "researched": true,
+  "sources": [
+   "s0516",
+   "s0517",
+   "s0082",
+   "s0518",
+   "s0519",
+   "s0132",
+   "s0520",
+   "s0521"
+  ]
+ },
+ {
+  "id": "franciscan",
+  "name": "Franciscan",
+  "founded_year": 1972,
+  "founders": [
+   "Justin Meyer",
+   "Raymond Duncan"
+  ],
+  "location": "Napa Valley",
+  "summary": "Founded in 1972, Franciscan is a Napa Valley wine label known for traditionally crafted wines with a modern taste. Its wines include Chardonnay and Cabernet, made with a focus on fruit, structure, freshness, and age-worthiness.",
+  "researched": true,
+  "sources": [
+   "s0522",
+   "s0523",
+   "s0524",
+   "s0525"
+  ]
+ },
+ {
+  "id": "frey",
+  "name": "Frey",
+  "founded_year": 1980,
+  "founders": [
+   "Jonathan Frey",
+   "Katrina"
+  ],
+  "location": "Redwood Valley, Mendocino County",
+  "summary": "Founded in 1980, Frey is a family-owned organic and biodynamic winery in Mendocino County. It makes wines with minimal processing, including wines without added sulfites.",
+  "researched": true,
+  "sources": [
+   "s0529",
+   "s0530",
+   "s0531",
+   "s0532"
+  ]
+ },
+ {
+  "id": "frogs-leap-winery",
+  "name": "Frog’s Leap Winery",
+  "founded_year": 1981,
+  "founders": [
+   "John Williams",
+   "Larry Turley",
+   "Julie Williams"
+  ],
+  "location": "Rutherford, Napa Valley",
+  "summary": "Founded in 1981, Frog’s Leap is a family-owned and operated winery in Rutherford. It released its inaugural Sauvignon Blanc in 1982.",
+  "researched": true,
+  "sources": [
+   "s0533",
+   "s0534",
+   "s0535",
+   "s0536",
+   "s0537",
+   "s0538",
+   "s0539",
+   "s0540"
+  ]
+ },
+ {
+  "id": "fulcrum",
+  "name": "Fulcrum",
+  "founded_year": 2005,
+  "founders": [
+   "David Rossi"
+  ],
+  "location": "Sonoma, CA",
+  "summary": "Founded in 2005, Fulcrum focuses on balanced, complex Pinot Noir. David Rossi selects vineyards and oversees the winemaking.",
+  "researched": true,
+  "sources": [
+   "s0542",
+   "s0543",
+   "s0544",
+   "s0545",
+   "s0546",
+   "s0547"
+  ]
+ },
+ {
+  "id": "germain-robin",
+  "name": "Germain-Robin",
+  "founded_year": 1982,
+  "founders": [
+   "Ansley Coale",
+   "Hubert Germain-Robin"
+  ],
+  "location": "Ukiah, Mendocino County",
+  "summary": "Founded in 1982, Germain-Robin is a California brandy producer founded by Ansley Coale and Hubert Germain-Robin. It makes craft brandies from California grapes using traditional distillation methods.",
+  "researched": true,
+  "sources": [
+   "s0551",
+   "s0552",
+   "s0553",
+   "s0554",
+   "s0555",
+   "s0556",
+   "s0557",
+   "s0558"
+  ]
+ },
+ {
+  "id": "girasole",
+  "name": "Girasole",
+  "founded_year": 2003,
+  "founders": [],
+  "location": "Redwood Valley, Mendocino County",
+  "summary": "Founded in 2003, Girasole produces wines from estate-grown, certified organic grapes. Its wines follow organic and vegan-friendly guidelines.",
+  "researched": true,
+  "sources": [
+   "s0075",
+   "s0559",
+   "s0077",
+   "s0560",
+   "s0561",
+   "s0562",
+   "s0563"
+  ]
+ },
+ {
+  "id": "goldeneye",
+  "name": "Goldeneye",
+  "founded_year": 1996,
+  "founders": [
+   "Dan Duckhorn",
+   "Margaret Duckhorn"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 1996 by Dan and Margaret Duckhorn, Goldeneye is a Pinot Noir winery in Anderson Valley. It focuses on estate-grown, small-lot wines.",
+  "researched": true,
+  "sources": [
+   "s0564",
+   "s0565",
+   "s0566",
+   "s0567",
+   "s0568",
+   "s0569",
+   "s0570"
+  ]
+ },
+ {
+  "id": "greenwood-ridge-vineyards",
+  "name": "Greenwood Ridge Vineyards",
+  "founded_year": 1980,
+  "founders": [
+   "Allan Green"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 1980 in Philo, Greenwood Ridge Vineyards is known for Riesling and makes small-lot wines.",
+  "researched": true,
+  "sources": [
+   "s0571",
+   "s0572",
+   "s0573",
+   "s0574",
+   "s0575",
+   "s0576",
+   "s0577",
+   "s0578",
+   "s0579"
+  ]
+ },
+ {
+  "id": "handley-cellars",
+  "name": "Handley Cellars",
+  "founded_year": 1982,
+  "founders": [
+   "Milla Handley"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 1982 by Milla Handley, Handley Cellars is a winery in Anderson Valley. The business continued under the next generation of the Handley family.",
+  "researched": true,
+  "sources": [
+   "s0580",
+   "s0581",
+   "s0582",
+   "s0583",
+   "s0584",
+   "s0585",
+   "s0586",
+   "s0587",
+   "s0588"
+  ]
+ },
+ {
+  "id": "harmonique",
+  "name": "Harmonique",
+  "founded_year": null,
+  "founders": [
+   "Moira Conzelman",
+   "Bruce Conzelman",
+   "Bob Klindt"
+  ],
+  "location": "Anderson Valley, Mendocino County",
+  "summary": "Harmonique makes aged Pinot Noir and unoaked Chardonnay from Anderson Valley grapes. Its wines are released when they reach maturity.",
+  "researched": true,
+  "sources": [
+   "s0589",
+   "s0590",
+   "s0591",
+   "s0592",
+   "s0269",
+   "s0593",
+   "s0594",
+   "s0595"
+  ]
+ },
+ {
+  "id": "harrington-wines",
+  "name": "Harrington Wines",
+  "founded_year": 2002,
+  "founders": [
+   "Bryan Harrington"
+  ],
+  "location": "San Francisco, California",
+  "summary": "Founded in 2002 in San Francisco, Harrington Wines made restrained wines, Pinot Noir, and less common grape varieties. Bryan Harrington closed the winery after 17 years.",
+  "researched": true,
+  "sources": [
+   "s0596",
+   "s0597",
+   "s0598",
+   "s0599",
+   "s0600",
+   "s0601"
+  ]
+ },
+ {
+  "id": "hartford-court",
+  "name": "Hartford Court",
+  "founded_year": 1994,
+  "founders": [
+   "Don Hartford",
+   "Jennifer Hartford",
+   "Greg La Follette"
+  ],
+  "location": "Forestville, Russian River Valley",
+  "summary": "Founded in 1994, Hartford Court makes small-lot, often single-vineyard wines. Its wines include Pinot Noir, Chardonnay, Chenin Blanc, Syrah, and Zinfandel.",
+  "researched": true,
+  "sources": [
+   "s0602",
+   "s0603",
+   "s0604",
+   "s0605",
+   "s0393",
+   "s0606",
+   "s0607",
+   "s0608",
+   "s0609"
+  ]
+ },
+ {
+  "id": "highlawn",
+  "name": "Highlawn",
+  "founded_year": 2014,
+  "founders": [
+   "Philip Cuadra"
+  ],
+  "location": "San Francisco, California",
+  "summary": "Founded in 2014 by Philip Cuadra in San Francisco, Highlawn makes small-batch wines, including a 2017 Poor Ranch Zinfandel. Its wines are described as naturally fermented and made from organic California vineyards.",
+  "researched": true,
+  "sources": [
+   "s0610",
+   "s0611",
+   "s0612"
+  ]
+ },
+ {
+  "id": "horse-and-plow",
+  "name": "Horse & Plow",
+  "founded_year": 2008,
+  "founders": [
+   "Chris Condos",
+   "Suzanne Hagins"
+  ],
+  "location": "Sebastopol, Sonoma County",
+  "summary": "Founded in 2008, Horse & Plow makes wines and ciders from organic or biodynamic fruit using minimal-intervention, small-lot techniques.",
+  "researched": true,
+  "sources": [
+   "s0614",
+   "s0615",
+   "s0616",
+   "s0617",
+   "s0618",
+   "s0619",
+   "s0620"
+  ]
+ },
+ {
+  "id": "husch-vineyards",
+  "name": "Husch Vineyards",
+  "founded_year": 1971,
+  "founders": [
+   "Tony Husch",
+   "Gretchen Husch"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 1971, Husch Vineyards became Anderson Valley’s first licensed winery. It remains owned and operated by the Oswald family’s third generation.",
+  "researched": true,
+  "sources": [
+   "s0623",
+   "s0624",
+   "s0625",
+   "s0626",
+   "s0627",
+   "s0628",
+   "s0629",
+   "s0630",
+   "s0631"
+  ]
+ },
+ {
+  "id": "ici-la-bas",
+  "name": "ICI/La-Bas",
+  "founded_year": null,
+  "founders": [
+   "Jim Clendenen"
+  ],
+  "location": null,
+  "summary": "Jim Clendenen created the brand for Burgundian varietals from outside the Central Coast. Wines included Chardonnay and Pinot Noir made with Mel Knox, as well as wines Clendenen made in Oregon.",
+  "researched": true,
+  "sources": [
+   "s0045",
+   "s0632",
+   "s0633",
+   "s0634",
+   "s0635",
+   "s0636",
+   "s0637"
+  ]
+ },
+ {
+  "id": "idlewild",
+  "name": "Idlewild",
+  "founded_year": 2012,
+  "founders": [
+   "Sam Bilbro"
+  ],
+  "location": "Healdsburg, California",
+  "summary": "Founded in 2012, Idlewild makes wines from Piedmont-associated grape varieties grown in California. The label has a tasting room in downtown Healdsburg.",
+  "researched": true,
+  "sources": [
+   "s0638",
+   "s0639",
+   "s0640",
+   "s0641",
+   "s0642",
+   "s0643"
+  ]
+ },
+ {
+  "id": "journeyman",
+  "name": "Journeyman",
+  "founded_year": null,
+  "founders": [
+   "Peter Seghesio"
+  ],
+  "location": null,
+  "summary": "Peter Seghesio says he began Journeyman with his wife and sons. The label draws on his family’s California winemaking history and the guidance of mentors.",
+  "researched": true,
+  "sources": [
+   "s0646",
+   "s0647"
+  ]
+ },
+ {
+  "id": "kendall-jackson",
+  "name": "Kendall-Jackson",
+  "founded_year": 1982,
+  "founders": [
+   "Jess Jackson",
+   "Jane Kendall Wadlow Jackson"
+  ],
+  "location": "Santa Rosa, California",
+  "summary": "Founded in 1982, Kendall-Jackson is a family-owned California winery known for its Vintner’s Reserve wines, including Chardonnay.",
+  "researched": true,
+  "sources": [
+   "s0648",
+   "s0649",
+   "s0650",
+   "s0651",
+   "s0652",
+   "s0653"
+  ]
+ },
+ {
+  "id": "kitson-wines",
+  "name": "Kitson Wines",
+  "founded_year": null,
+  "founders": [
+   "Brad Kitson",
+   "Svetlana Kitson"
+  ],
+  "location": "Castro Valley and Napa, California",
+  "summary": "Kitson Wines is a family winery led by Brad and Svetlana Kitson. It makes small-batch wines, including Pinot Noir and red blends.",
+  "researched": true,
+  "sources": [
+   "s0655",
+   "s0656",
+   "s0657",
+   "s0658",
+   "s0659",
+   "s0660"
+  ]
+ },
+ {
+  "id": "knez-winery",
+  "name": "Knez Winery",
+  "founded_year": null,
+  "founders": [],
+  "location": "Philo, Anderson Valley",
+  "summary": "Knez Winery produces Pinot Noir, Syrah, and Chardonnay from Anderson Valley vineyards, including Demuth and Cerise. Its tasting room is in Philo.",
+  "researched": true,
+  "sources": [
+   "s0662",
+   "s0663",
+   "s0664",
+   "s0132",
+   "s0665",
+   "s0666"
+  ]
+ },
+ {
+  "id": "kosta-browne",
+  "name": "Kosta Browne Winery",
+  "founded_year": 1997,
+  "founders": [
+   "Dan Kosta",
+   "Michael Browne"
+  ],
+  "location": "Sebastopol, Sonoma County, California",
+  "summary": "Founded by Dan Kosta and Michael Browne, Kosta Browne produces Pinot Noir and Chardonnay from vineyard sources in California and beyond.",
+  "researched": true,
+  "sources": [
+   "s0667",
+   "s0668",
+   "s0669",
+   "s0670",
+   "s0671",
+   "s0672",
+   "s0673",
+   "s0674"
+  ]
+ },
+ {
+  "id": "kutch",
+  "name": "Kutch",
+  "founded_year": 2005,
+  "founders": [
+   "Jamie Kutch"
+  ],
+  "location": "Sebastopol, Sonoma County",
+  "summary": "Founded in 2005, Kutch produces small-lot Pinot Noir and Chardonnay from coastal California sites. Its approach is minimal-intervention.",
+  "researched": true,
+  "sources": [
+   "s0675",
+   "s0676",
+   "s0677",
+   "s0678",
+   "s0679"
+  ]
+ },
+ {
+  "id": "la-crema",
+  "name": "La Crema Winery",
+  "founded_year": 1979,
+  "founders": [
+   "Rod Berglund"
+  ],
+  "location": "Windsor, California",
+  "summary": "Founded as La Crema Viñera, the label makes cool-climate wines, especially Pinot Noir and Chardonnay, from coastal California and Oregon regions.",
+  "researched": true,
+  "sources": [
+   "s0684",
+   "s0685",
+   "s0686",
+   "s0687",
+   "s0688",
+   "s0689",
+   "s0690"
+  ]
+ },
+ {
+  "id": "la-follette",
+  "name": "La Follette",
+  "founded_year": null,
+  "founders": [
+   "Greg La Follette"
+  ],
+  "location": "Sebastopol",
+  "summary": "Greg La Follette started the brand as Tandem, which was later renamed La Follette and sold. La Follette Wines made wine at a Sebastopol location before production moved to Marchelle Wines.",
+  "researched": true,
+  "sources": [
+   "s0692",
+   "s0693",
+   "s0694",
+   "s0695"
+  ]
+ },
+ {
+  "id": "la-onda",
+  "name": "La Onda",
+  "founded_year": null,
+  "founders": [],
+  "location": "Yuba County, Sierra Foothills, Richmond, California",
+  "summary": "La Onda is Dani Rozman’s California wine project. It uses California fruit, including fruit from Yuba County, and Rozman also makes wine in Itata, Chile.",
+  "researched": true,
+  "sources": [
+   "s0696",
+   "s0697",
+   "s0698",
+   "s0699",
+   "s0700",
+   "s0701"
+  ]
+ },
+ {
+  "id": "lazy-creek-vineyards",
+  "name": "Lazy Creek Vineyards",
+  "founded_year": 1972,
+  "founders": [
+   "Hans and Theresia Kobler"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 1972, Lazy Creek Vineyards is an Anderson Valley winery known for Pinot Noir and Gewürztraminer. The pages differ on details of its early history.",
+  "researched": true,
+  "sources": [
+   "s0703",
+   "s0704",
+   "s0705",
+   "s0706",
+   "s0707",
+   "s0708",
+   "s0709"
+  ]
+ },
+ {
+  "id": "lioco",
+  "name": "LIOCO",
+  "founded_year": 2005,
+  "founders": [
+   "Kevin O’Connor",
+   "Matt Licklider"
+  ],
+  "location": "Healdsburg, California",
+  "summary": "Founded in 2005, LIOCO makes California wines including Chardonnay, Pinot Noir, and Carignan from grapes sourced from small vineyards and family-owned ranches. The label is based in Healdsburg, with production at a cooperative in Santa Rosa.",
+  "researched": true,
+  "sources": [
+   "s0712",
+   "s0713",
+   "s0714",
+   "s0715",
+   "s0716",
+   "s0717",
+   "s0718",
+   "s0719",
+   "s0720"
+  ]
+ },
+ {
+  "id": "littorai",
+  "name": "Littorai Wines",
+  "founded_year": 1993,
+  "founders": [
+   "Ted Lemon",
+   "Heidi Lemon"
+  ],
+  "location": "Sebastopol, California",
+  "summary": "A family-owned winery producing Pinot Noir and Chardonnay from estate and grower vineyards in Sonoma and Mendocino Counties.",
+  "researched": true,
+  "sources": [
+   "s0721",
+   "s0722",
+   "s0723",
+   "s0724",
+   "s0725",
+   "s0726",
+   "s0727",
+   "s0728"
+  ]
+ },
+ {
+  "id": "londer-vineyards",
+  "name": "Londer Vineyards",
+  "founded_year": null,
+  "founders": [
+   "Larry Londer",
+   "Shirlee Londer",
+   "Ofer Londer",
+   "Margit Londer"
+  ],
+  "location": "Philo and Boonville, Anderson Valley",
+  "summary": "Londer Vineyards made Pinot Noir and other wines, including Ferrington Vineyard-designate and Estate Pinot Noir. The winery closed, but Larry and Shirlee Londer retained the brand after selling the vineyards.",
+  "researched": true,
+  "sources": [
+   "s0729",
+   "s0730",
+   "s0731",
+   "s0732",
+   "s0733",
+   "s0734"
+  ]
+ },
+ {
+  "id": "lula-cellars",
+  "name": "Lula Cellars",
+  "founded_year": 2010,
+  "founders": [
+   "Jeff Hansen"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 2010, Lula Cellars is a boutique winery in Philo’s Deep End of Anderson Valley. It produces wines from Mendocino County.",
+  "researched": true,
+  "sources": [
+   "s0735",
+   "s0736",
+   "s0737",
+   "s0738",
+   "s0739",
+   "s0740",
+   "s0741"
+  ]
+ },
+ {
+  "id": "lussier",
+  "name": "Lussier",
+  "founded_year": 2019,
+  "founders": [
+   "G.W. Lussier",
+   "Arica"
+  ],
+  "location": "Anderson Valley and Mendocino Ridge AVAs, Solano County, Napa Valley",
+  "summary": "Founded in 2019, Lussier makes Pinot Noir, Chardonnay, Chenin Blanc, Napa Valley Cabernet Sauvignon, and occasional sparkling wine. Its wines include fruit from Anderson Valley and Mendocino Ridge vineyard sites.",
+  "researched": true,
+  "sources": [
+   "s0743",
+   "s0744",
+   "s0745",
+   "s0746",
+   "s0747",
+   "s0748",
+   "s0749"
+  ]
+ },
+ {
+  "id": "macphail-wines",
+  "name": "MacPhail Wines",
+  "founded_year": 2002,
+  "founders": [
+   "James MacPhail"
+  ],
+  "location": "Healdsburg, California",
+  "summary": "Founded in 2002, MacPhail Wines is James MacPhail’s label for small-production, vineyard-focused Pinot Noir and Chardonnay. After selling the brand in 2011, he reacquired it in 2024 and returned with a Toulouse Vineyard Anderson Valley Pinot Noir.",
+  "researched": true,
+  "sources": [
+   "s0750",
+   "s0751",
+   "s0752",
+   "s0753",
+   "s0754",
+   "s0755",
+   "s0756",
+   "s0757",
+   "s0758"
+  ]
+ },
+ {
+  "id": "madrigal-vineyards",
+  "name": "Madrigal Vineyards",
+  "founded_year": 1995,
+  "founders": [
+   "Chris Madrigal"
+  ],
+  "location": "Calistoga, Napa Valley",
+  "summary": "Founded in 1995 by Chris Madrigal, the label remains with Chris and his family. The 10-acre property includes vineyards, a production facility, and an appointment-only tasting room, and was acquired to support Fortunate Son Wines.",
+  "researched": true,
+  "sources": [
+   "s0759",
+   "s0760",
+   "s0761"
+  ]
+ },
+ {
+  "id": "maggy-hawk",
+  "name": "Maggy Hawk",
+  "founded_year": null,
+  "founders": [],
+  "location": "Philo, Anderson Valley",
+  "summary": "Maggy Hawk makes single-vineyard Pinot Noir and Chardonnay in Anderson Valley. Its wines include White Pinot Noir from Edmeades Vineyard and Skycrest Chardonnay from Skycrest Vineyard.",
+  "researched": true,
+  "sources": [
+   "s0762",
+   "s0763",
+   "s0764",
+   "s0765",
+   "s0766",
+   "s0767"
+  ]
+ },
+ {
+  "id": "manross-wines",
+  "name": "Manross Wines",
+  "founded_year": null,
+  "founders": [],
+  "location": null,
+  "summary": "Manross Wines is a boutique single vineyard Pinot Noir producer. Its inaugural vintage was the 2013 Donnelly Creek Pinot Noir, and it has also sourced wines from Lone Oak Vineyard.",
+  "researched": true,
+  "sources": [
+   "s0129",
+   "s0768",
+   "s0769",
+   "s0770"
+  ]
+ },
+ {
+  "id": "mariah-vineyards",
+  "name": "Mariah Vineyards",
+  "founded_year": null,
+  "founders": [
+   "Dan and Vicki Dooling"
+  ],
+  "location": "Manchester, Mendocino Ridge",
+  "summary": "Mariah Vineyards is a family-owned and operated vineyard and winery on Mendocino Ridge. The Doolings planted the high-elevation, dry-farmed vineyard in 1979, where they grow Zinfandel, Sauvignon Blanc, Chardonnay, Pinot Noir, and other varieties.",
+  "researched": true,
+  "sources": [
+   "s0771",
+   "s0772",
+   "s0773",
+   "s0774",
+   "s0775",
+   "s0776"
+  ]
+ },
+ {
+  "id": "marietta",
+  "name": "Marietta",
+  "founded_year": 1978,
+  "founders": [
+   "Chris Bilbro"
+  ],
+  "location": "Geyserville, Sonoma County",
+  "summary": "Founded in 1978 by Chris Bilbro, Marietta is known for Old Vine Red and wines from Sonoma and Mendocino. Scot Bilbro is identified as its current owner and winemaker.",
+  "researched": true,
+  "sources": [
+   "s0778",
+   "s0779",
+   "s0780",
+   "s0781",
+   "s0782",
+   "s0783",
+   "s0784",
+   "s0785",
+   "s0786"
+  ]
+ },
+ {
+  "id": "martha-stoumen-wines",
+  "name": "Martha Stoumen Wines",
+  "founded_year": 2014,
+  "founders": [
+   "Martha Stoumen"
+  ],
+  "location": "Healdsburg, California",
+  "summary": "Founded in 2014, Martha Stoumen Wines makes California wines from classic and less common grape varieties. The label focuses on natural or organic farming, terroir, and minimal intervention.",
+  "researched": true,
+  "sources": [
+   "s0787",
+   "s0788",
+   "s0789",
+   "s0790",
+   "s0791",
+   "s0792",
+   "s0793",
+   "s0794",
+   "s0795"
+  ]
+ },
+ {
+  "id": "mcdowell-valley-vineyards",
+  "name": "McDowell Valley Vineyards",
+  "founded_year": 1970,
+  "founders": [
+   "Richard Keehn",
+   "Bill Crawford",
+   "Karen Crawford"
+  ],
+  "location": "Hopland, Mendocino County",
+  "summary": "Founded in 1970, McDowell Valley Vineyards is a Hopland winery known for Rhône varietal wines. Marietta Cellars purchased the winery in 2012.",
+  "researched": true,
+  "sources": [
+   "s0796",
+   "s0797"
+  ]
+ },
+ {
+  "id": "mcfadden",
+  "name": "McFadden",
+  "founded_year": 2003,
+  "founders": [
+   "Guinness McFadden"
+  ],
+  "location": "Potter Valley, Mendocino County",
+  "summary": "Founded in 2003, McFadden began making wine under its own label with Pinot Gris. The label is also used for sparkling wines made with estate Pinot Noir.",
+  "researched": true,
+  "sources": [
+   "s0135",
+   "s0512",
+   "s0799"
+  ]
+ },
+ {
+  "id": "mendocino-wine-co",
+  "name": "Mendocino Wine Co.",
+  "founded_year": 2004,
+  "founders": [
+   "Paul Dolan",
+   "Tim Thornhill",
+   "Tom Thornhill"
+  ],
+  "location": "Ukiah, Mendocino County",
+  "summary": "Founded in 2004 by Paul Dolan and the Thornhill brothers, Mendocino Wine Co. acquired Parducci Wine Cellars. The company makes wines through its in-house brands and custom crush operations.",
+  "researched": true,
+  "sources": [
+   "s0800",
+   "s0801",
+   "s0802",
+   "s0803",
+   "s0804"
+  ]
+ },
+ {
+  "id": "meyer-family",
+  "name": "Meyer Family",
+  "founded_year": 1987,
+  "founders": [
+   "Justin Meyer",
+   "Bonny Meyer",
+   "Matt Meyer"
+  ],
+  "location": "Yorkville, Yorkville Highlands",
+  "summary": "Founded in 1987, Meyer Family is a family winery in Yorkville. It makes wines including Syrah and Zinfandel Port.",
+  "researched": true,
+  "sources": [
+   "s0805",
+   "s0806",
+   "s0807",
+   "s0808",
+   "s0809",
+   "s0810"
+  ]
+ },
+ {
+  "id": "minus-tide",
+  "name": "Minus Tide",
+  "founded_year": 2017,
+  "founders": [
+   "Brad Jonas",
+   "Miriam Jonas",
+   "Kyle Jeffrey"
+  ],
+  "location": "Mendocino County, California",
+  "summary": "Founded in 2017, Minus Tide makes cool-climate wines from Mendocino County vineyards. It uses small-lot, minimal-intervention practices.",
+  "researched": true,
+  "sources": [
+   "s0811",
+   "s0812",
+   "s0813",
+   "s0814",
+   "s0282",
+   "s0746",
+   "s0815",
+   "s0816",
+   "s0817"
+  ]
+ },
+ {
+  "id": "morning-dew-ranch",
+  "name": "Morning Dew Ranch",
+  "founded_year": null,
+  "founders": [],
+  "location": "Near Philo, Anderson Valley",
+  "summary": "Morning Dew Ranch was a vineyard and wine label where Burt Williams made Pinot Noir from the 2008 and 2009 vintages. Grapes from the vineyard were also sold to several wineries.",
+  "researched": true,
+  "sources": [
+   "s0818",
+   "s0819",
+   "s0820",
+   "s0821",
+   "s0822",
+   "s0823"
+  ]
+ },
+ {
+  "id": "mumm-napa",
+  "name": "Mumm Napa",
+  "founded_year": null,
+  "founders": [],
+  "location": "Rutherford, Napa Valley",
+  "summary": "Mumm Napa makes sparkling wines using traditional French techniques and méthode traditionnelle. Its first U.S.-made wines were released as Domaine Mumm, renamed Mumm Napa in 1990.",
+  "researched": true,
+  "sources": [
+   "s0824",
+   "s0825",
+   "s0826",
+   "s0827",
+   "s0828"
+  ]
+ },
+ {
+  "id": "murder-ridge",
+  "name": "Murder Ridge",
+  "founded_year": 2013,
+  "founders": [
+   "Steve Alden"
+  ],
+  "location": "Mendocino Ridge, Mendocino County",
+  "summary": "Founded in 2013, Murder Ridge is Steve Alden’s personal label, producing wines from Perli Vineyards on Mendocino Ridge. Its wines include Pinot Noir, Zinfandel, Chardonnay, Syrah, and the red blend Maylena.",
+  "researched": true,
+  "sources": [
+   "s0833",
+   "s0834",
+   "s0835",
+   "s0836",
+   "s0837",
+   "s0838",
+   "s0839"
+  ]
+ },
+ {
+  "id": "navarro-vineyards",
+  "name": "Navarro Vineyards",
+  "founded_year": null,
+  "founders": [
+   "Ted Bennett",
+   "Deborah Cahn"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Navarro Vineyards produces estate wines, including Gewürztraminer, Pinot Noir, Chardonnay, Riesling, Pinot Gris, and Muscat Blanc. It also produces non-alcoholic grape juice.",
+  "researched": true,
+  "sources": [
+   "s0841",
+   "s0842",
+   "s0166",
+   "s0843",
+   "s0844",
+   "s0845",
+   "s0846",
+   "s0847"
+  ]
+ },
+ {
+  "id": "olson-ogden-wines",
+  "name": "Olson Ogden Wines",
+  "founded_year": 2002,
+  "founders": [
+   "John Ogden",
+   "Tim Olson",
+   "Margaret Ryan"
+  ],
+  "location": "Sebastopol, Russian River Valley",
+  "summary": "Founded in 2002, Olson Ogden Wines is a small-production label making Pinot Noir and Rhône varietals. It is described as a boutique winery and artisan wine company.",
+  "researched": true,
+  "sources": [
+   "s0848",
+   "s0849",
+   "s0850",
+   "s0851",
+   "s0852",
+   "s0853"
+  ]
+ },
+ {
+  "id": "on-point",
+  "name": "On Point",
+  "founded_year": null,
+  "founders": [],
+  "location": null,
+  "summary": "On Point is a value-priced label from Fulcrum Wines. David Rossi vinifies its wines.",
+  "researched": true,
+  "sources": [
+   "s0856"
+  ]
+ },
+ {
+  "id": "onward",
+  "name": "Onward",
+  "founded_year": 2009,
+  "founders": [
+   "Faith Armstrong-Foster"
+  ],
+  "location": "Sonoma",
+  "summary": "Founded in 2009, Onward Wines is Faith Armstrong-Foster’s label, making single-vineyard, site-driven wines and pétillant naturel. Its approach emphasizes the vineyard, vintage, and character of the grapes.",
+  "researched": true,
+  "sources": [
+   "s0857",
+   "s0858",
+   "s0859",
+   "s0860",
+   "s0861",
+   "s0862",
+   "s0863",
+   "s0461"
+  ]
+ },
+ {
+  "id": "pangloss-cellars",
+  "name": "Pangloss Cellars",
+  "founded_year": null,
+  "founders": [],
+  "location": "Sonoma, California",
+  "summary": "Pangloss Cellars is a Sonoma wine producer whose wines include a Barricia Vineyard Zinfandel. Its 2022 release was identified as the inaugural release from that site.",
+  "researched": true,
+  "sources": [
+   "s0864",
+   "s0865",
+   "s0866",
+   "s0867",
+   "s0868",
+   "s0869",
+   "s0870",
+   "s0871"
+  ]
+ },
+ {
+  "id": "panthea-winery",
+  "name": "Panthea Winery",
+  "founded_year": null,
+  "founders": [
+   "Kelly Boss"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Panthea is a family-run winery whose first vintage was 2010. It makes Pinot Noir, including wines from Klindt Vineyard and Londer Vineyard.",
+  "researched": true,
+  "sources": [
+   "s0872",
+   "s0873",
+   "s0874",
+   "s0875",
+   "s0876"
+  ]
+ },
+ {
+  "id": "papapietro-perry",
+  "name": "Papapietro Perry",
+  "founded_year": 1998,
+  "founders": [
+   "Ben Papapietro",
+   "Yolanda Papapietro",
+   "Bruce Perry",
+   "Renae Perry"
+  ],
+  "location": "Healdsburg, Sonoma County",
+  "summary": "Founded in 1998, Papapietro Perry began with garage-made wines and launched commercially that year. It makes Pinot Noir and Zinfandel, including small-lot and vineyard-designate wines.",
+  "researched": true,
+  "sources": [
+   "s0877",
+   "s0878",
+   "s0879",
+   "s0880",
+   "s0881",
+   "s0882",
+   "s0883",
+   "s0884"
+  ]
+ },
+ {
+  "id": "paravel-wines",
+  "name": "Paravel Wines",
+  "founded_year": 2011,
+  "founders": [
+   "Jon Jones",
+   "Jaime Jones"
+  ],
+  "location": "Angwin, Howell Mountain",
+  "summary": "Founded in 2011, Paravel Wines is a family label associated with Angwin and Howell Mountain. Jon Jones created the label and began crafting its first vintage that year.",
+  "researched": true,
+  "sources": [
+   "s0885",
+   "s0886",
+   "s0887",
+   "s0888",
+   "s0889",
+   "s0890",
+   "s0891",
+   "s0892"
+  ]
+ },
+ {
+  "id": "peay",
+  "name": "Peay",
+  "founded_year": 1996,
+  "founders": [
+   "Nick Peay",
+   "Andy Peay"
+  ],
+  "location": "Annapolis, West Sonoma Coast",
+  "summary": "Founded in 1996, Peay Vineyards is a family winery on the West Sonoma Coast. It makes wines from its estate vineyard, including Pinot Noir, Syrah, and Chardonnay.",
+  "researched": true,
+  "sources": [
+   "s0893",
+   "s0894",
+   "s0895",
+   "s0896",
+   "s0897",
+   "s0898",
+   "s0899",
+   "s0900"
+  ]
+ },
+ {
+  "id": "phillips-hill",
+  "name": "Phillips Hill",
+  "founded_year": 2002,
+  "founders": [
+   "Toby Hill"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 2002, Phillips Hill makes wines including Pinot Noir from Oppenlander Vineyard. Its tasting room is in a converted apple-drying barn, and it announced plans to cease operations at the end of October 2023.",
+  "researched": true,
+  "sources": [
+   "s0901",
+   "s0902",
+   "s0903",
+   "s0904",
+   "s0905",
+   "s0906",
+   "s0907",
+   "s0908"
+  ]
+ },
+ {
+  "id": "piper-sonoma",
+  "name": "Piper Sonoma",
+  "founded_year": 1980,
+  "founders": [
+   "Marquis d’Aulan family",
+   "Piper-Heidsieck",
+   "Sonoma Vineyards",
+   "Renfield Importers"
+  ],
+  "location": "Healdsburg, Sonoma County",
+  "summary": "Founded in 1980, Piper Sonoma makes California sparkling wines using traditional methods. Its founding is described both as family-led and as a joint venture.",
+  "researched": true,
+  "sources": [
+   "s0909",
+   "s0910",
+   "s0911",
+   "s0912",
+   "s0913",
+   "s0914",
+   "s0915"
+  ]
+ },
+ {
+  "id": "poe",
+  "name": "POE",
+  "founded_year": 2009,
+  "founders": [
+   "Samantha Sheehan"
+  ],
+  "location": "Napa, California",
+  "summary": "Founded in 2009, POE makes limited-production, vineyard-specific California wines, including sparkling wine, rosé, Chardonnay, Pinot Noir, and Pinot Noir nouveau. Its wines are made with minimal intervention, judicious use of sulfur, and no additives.",
+  "researched": true,
+  "sources": [
+   "s0918",
+   "s0919",
+   "s0920",
+   "s0921",
+   "s0922"
+  ]
+ },
+ {
+  "id": "populis",
+  "name": "Populis",
+  "founded_year": null,
+  "founders": [
+   "Sam Baron",
+   "Diego Roig",
+   "Shaunt Oungoulian"
+  ],
+  "location": "Mendocino County, Northern California",
+  "summary": "Populis is a natural wine label created by Diego Roig and Shaunt Oungoulian, with Sam Baron also named as a founder. Its wines are described as approachable and made with minimal intervention.",
+  "researched": true,
+  "sources": [
+   "s0927",
+   "s0928",
+   "s0929",
+   "s0930",
+   "s0931",
+   "s0932"
+  ]
+ },
+ {
+  "id": "post-and-vine",
+  "name": "Post & Vine",
+  "founded_year": 2012,
+  "founders": [
+   "Rebekah Wineburg",
+   "Erica Schubert-Kincaid"
+  ],
+  "location": "Napa, CA",
+  "summary": "Founded in 2012, Post & Vine focuses on old-vine and historic vineyard sites, including Carignane and field blends. Its wines are sustainably farmed and made with a low-intervention approach.",
+  "researched": true,
+  "sources": [
+   "s0935",
+   "s0936",
+   "s0937",
+   "s0938",
+   "s0939",
+   "s0940"
+  ]
+ },
+ {
+  "id": "prinsley",
+  "name": "Prinsley",
+  "founded_year": 2019,
+  "founders": [
+   "Kim Prince",
+   "Rea Prince"
+  ],
+  "location": "Cloverdale, Sonoma County",
+  "summary": "Founded in 2019, Prinsley is a family-owned, women-owned wine and hospitality company making small-production wines from vineyards in Napa, Sonoma, and Mendocino. It offers private wine experiences and has no public tasting room.",
+  "researched": true,
+  "sources": [
+   "s0942",
+   "s0943",
+   "s0944"
+  ]
+ },
+ {
+  "id": "radio-coteau",
+  "name": "Radio-Coteau",
+  "founded_year": 2002,
+  "founders": [
+   "Eric Sussman",
+   "Bill Smith",
+   "Joan Smith"
+  ],
+  "location": "Sebastopol, western Sonoma County",
+  "summary": "Founded in 2002, Radio-Coteau focuses on cool-climate vineyards in western Sonoma County and Anderson Valley. Its pages describe low-intervention winemaking and Biodynamic farming, with Demeter certification since 2008.",
+  "researched": true,
+  "sources": [
+   "s0946",
+   "s0947",
+   "s0948",
+   "s0949",
+   "s0950",
+   "s0951",
+   "s0952",
+   "s0953"
+  ]
+ },
+ {
+  "id": "read-holland",
+  "name": "Read Holland",
+  "founded_year": 2016,
+  "founders": [
+   "Ashley Holland"
+  ],
+  "location": "Santa Rosa, Anderson Valley",
+  "summary": "Founded in 2016, Read Holland is Ashley Holland’s winery and wine label. It focuses on Anderson Valley wines, including Riesling from Wiley Vineyard.",
+  "researched": true,
+  "sources": [
+   "s0954",
+   "s0955",
+   "s0746",
+   "s0956",
+   "s0957",
+   "s0958",
+   "s0959"
+  ]
+ },
+ {
+  "id": "reeve",
+  "name": "Reeve",
+  "founded_year": 2015,
+  "founders": [
+   "Noah Dorrance",
+   "Kelly Dorrance"
+  ],
+  "location": "Healdsburg, Sonoma County",
+  "summary": "Founded in 2015, Reeve is a Healdsburg wine label focused on California wines, including Pinot Noir, Chardonnay, Riesling and Sangiovese. Its wines include Monte Rosso Vineyard Sangiovese.",
+  "researched": true,
+  "sources": [
+   "s0960",
+   "s0961",
+   "s0962",
+   "s0963",
+   "s0964",
+   "s0965",
+   "s0966"
+  ]
+ },
+ {
+  "id": "rhys-vineyards",
+  "name": "Rhys Vineyards",
+  "founded_year": null,
+  "founders": [
+   "Kevin Harvey"
+  ],
+  "location": "Woodside and Los Gatos, California, Santa Cruz Mountains, Mendocino County, and Sonoma",
+  "summary": "Rhys Vineyards makes Pinot Noir, Chardonnay, and Syrah from estate vineyards. Its wines focus on expressing the character of each site.",
+  "researched": true,
+  "sources": [
+   "s0968",
+   "s0969",
+   "s0014",
+   "s0970",
+   "s0971",
+   "s0972",
+   "s0973",
+   "s0974"
+  ]
+ },
+ {
+  "id": "ridge",
+  "name": "Ridge Vineyards",
+  "founded_year": 1962,
+  "founders": [
+   "David Bennion",
+   "Charles Rosen",
+   "Hewitt Crane",
+   "Howard Zeidler"
+  ],
+  "location": "Monte Bello Ridge, California, Lytton Springs, Sonoma County",
+  "summary": "Founded by Stanford Research Institute engineers, Ridge makes single-vineyard wines at Monte Bello and Lytton Springs using a described pre-industrial approach with minimal intervention.",
+  "researched": true,
+  "sources": [
+   "s0976",
+   "s0977",
+   "s0978",
+   "s0979",
+   "s0980"
+  ]
+ },
+ {
+  "id": "rivers-marie",
+  "name": "Rivers-Marie",
+  "founded_year": null,
+  "founders": [
+   "Thomas Rivers Brown",
+   "Genevieve Marie Welsh"
+  ],
+  "location": "Calistoga, California",
+  "summary": "A label shared by Thomas Rivers Brown and Genevieve Marie Welsh, producing Pinot Noir, Chardonnay, and Cabernet Sauvignon from California vineyards.",
+  "researched": true,
+  "sources": [
+   "s0984",
+   "s0985",
+   "s0986",
+   "s0987"
+  ]
+ },
+ {
+  "id": "robert-mondavi",
+  "name": "Robert Mondavi",
+  "founded_year": 1966,
+  "founders": [
+   "Robert Mondavi"
+  ],
+  "location": "Oakville, Napa Valley",
+  "summary": "Founded in 1966, the winery set out to make high-quality wines and promote Napa Valley wine. Its vineyards include To Kalon, and its stated style emphasizes balance, freshness, and vibrant fruit.",
+  "researched": true,
+  "sources": [
+   "s0991",
+   "s0992",
+   "s0993",
+   "s0994",
+   "s0995",
+   "s0996",
+   "s0997",
+   "s0998",
+   "s0999"
+  ]
+ },
+ {
+  "id": "roederer-estate",
+  "name": "Roederer Estate",
+  "founded_year": 1982,
+  "founders": [
+   "Jean-Claude Rouzaud"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 1982, Roederer Estate is a sparkling wine estate in Anderson Valley, California. It makes traditional-method sparkling wines from estate-grown fruit.",
+  "researched": true,
+  "sources": [
+   "s1000",
+   "s1001",
+   "s1002",
+   "s1003",
+   "s1004"
+  ]
+ },
+ {
+  "id": "romas-vineyard",
+  "name": "Roma's Vineyard",
+  "founded_year": null,
+  "founders": [
+   "Dean Carrell",
+   "Suzi Carrell"
+  ],
+  "location": "Boonville, Anderson Valley",
+  "summary": "Roma's Vineyard is associated with a vineyard on Lone Tree Ridge above Boonville. It makes Pinot Noir, rosé, and a port-style mistelle.",
+  "researched": true,
+  "sources": [
+   "s1009",
+   "s1010",
+   "s1011",
+   "s1012",
+   "s1013",
+   "s1014",
+   "s1015"
+  ]
+ },
+ {
+  "id": "russian-river-vineyards",
+  "name": "Russian River Vineyards",
+  "founded_year": null,
+  "founders": [],
+  "location": "Forestville, Russian River Valley",
+  "summary": "Russian River Vineyards is a winery in the Russian River Valley. In 2008, Gio Balistreri, Chris O’Neill, and Anthony Austin acquired it from the Topolos family.",
+  "researched": true,
+  "sources": [
+   "s1017",
+   "s1018",
+   "s1019",
+   "s1020",
+   "s1021",
+   "s1022"
+  ]
+ },
+ {
+  "id": "ruth-lewandowski-wines",
+  "name": "Ruth Lewandowski Wines",
+  "founded_year": 2012,
+  "founders": [
+   "Evan Lewandowski"
+  ],
+  "location": "Mendocino, California",
+  "summary": "Founded in 2012 in Utah by Evan Lewandowski, Ruth Lewandowski Wines later moved its winemaking to California. It makes low-intervention wines from organically farmed fruit, including Mendocino County grapes.",
+  "researched": true,
+  "sources": [
+   "s1023",
+   "s1024",
+   "s1025",
+   "s1026",
+   "s1027",
+   "s1028",
+   "s1029",
+   "s1030"
+  ]
+ },
+ {
+  "id": "saintsbury",
+  "name": "Saintsbury",
+  "founded_year": 1981,
+  "founders": [
+   "Richard Ward",
+   "David Graves"
+  ],
+  "location": "Napa, Carneros",
+  "summary": "Founded in 1981 by Richard Ward and David Graves, Saintsbury focuses on Pinot Noir and Chardonnay, including single-vineyard bottlings.",
+  "researched": true,
+  "sources": [
+   "s1031",
+   "s1032",
+   "s1033",
+   "s1034",
+   "s1035",
+   "s1036",
+   "s1037",
+   "s1038",
+   "s1039"
+  ]
+ },
+ {
+  "id": "salerno-family-winery",
+  "name": "Salerno Family Winery",
+  "founded_year": null,
+  "founders": [],
+  "location": "Healdsburg, California",
+  "summary": "Salerno Family Winery produced the 2002 Oppenlander Vineyard Pinot Noir.",
+  "researched": true,
+  "sources": [
+   "s1040"
+  ]
+ },
+ {
+  "id": "sante-arcangeli-family-wines",
+  "name": "Sante Arcangeli Family Wines",
+  "founded_year": 2008,
+  "founders": [
+   "John Benedetti"
+  ],
+  "location": "Aromas, Santa Cruz Mountains. Tasting room in Pescadero.",
+  "summary": "Founded in 2008, Sante Arcangeli Family Wines makes small-lot Pinot Noir and Chardonnay from the Santa Cruz Mountains and Corralitos region. The label honors John Benedetti’s great-grandfather, Sante Arcangeli.",
+  "researched": true,
+  "sources": [
+   "s1041",
+   "s1042",
+   "s1043",
+   "s1044",
+   "s1045",
+   "s1046",
+   "s1047",
+   "s1048"
+  ]
+ },
+ {
+  "id": "saracina-vineyards",
+  "name": "Saracina Vineyards",
+  "founded_year": 2001,
+  "founders": [
+   "John Fetzer",
+   "Patty Rock"
+  ],
+  "location": "Hopland, Mendocino County",
+  "summary": "Founded in 2001 by John Fetzer and Patty Rock, Saracina Vineyards is a winery and working ranch in Mendocino County. It is now owned by Marc Taub and the Taub family.",
+  "researched": true,
+  "sources": [
+   "s1049",
+   "s1050",
+   "s1051",
+   "s1052",
+   "s1053",
+   "s1054",
+   "s1055",
+   "s1056",
+   "s1057"
+  ]
+ },
+ {
+  "id": "saxon-brown",
+  "name": "Saxon Brown Wines",
+  "founded_year": 1997,
+  "founders": [
+   "Jeff Gaffner"
+  ],
+  "location": "Sonoma, Sonoma Valley",
+  "summary": "Founded in 1997, Saxon Brown makes small, site-driven single-vineyard wines. It also makes appellation blends under the Fighting Brothers name.",
+  "researched": true,
+  "sources": [
+   "s1058",
+   "s1059",
+   "s1060",
+   "s1061",
+   "s1062",
+   "s1063",
+   "s1064",
+   "s1065",
+   "s1066"
+  ]
+ },
+ {
+  "id": "scharffenberger-cellars",
+  "name": "Scharffenberger Cellars",
+  "founded_year": 1981,
+  "founders": [
+   "John Scharffenberger"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 1981 by John Scharffenberger, Scharffenberger Cellars produces sparkling wines using the méthode traditionnelle. The winery became part of the Roederer Collection in 2004.",
+  "researched": true,
+  "sources": [
+   "s1067",
+   "s1068",
+   "s1069",
+   "s1070",
+   "s1071",
+   "s1072",
+   "s1073",
+   "s1074",
+   "s1075"
+  ]
+ },
+ {
+  "id": "schramsberg",
+  "name": "Schramsberg",
+  "founded_year": 1862,
+  "founders": [
+   "Jacob Schram",
+   "Jack Davies",
+   "Jamie Davies"
+  ],
+  "location": "Calistoga, Napa Valley",
+  "summary": "Founded in 1862 by Jacob Schram, Schramsberg was revived by Jack and Jamie Davies as a sparkling-wine estate. It is known for handcrafted sparkling wines.",
+  "researched": true,
+  "sources": [
+   "s1076",
+   "s1077",
+   "s0320",
+   "s1078",
+   "s1079",
+   "s1080",
+   "s1081",
+   "s1082"
+  ]
+ },
+ {
+  "id": "seppi-wines",
+  "name": "Seppi Wines",
+  "founded_year": 2017,
+  "founders": [
+   "Kelsey Phelps"
+  ],
+  "location": "Healdsburg, California",
+  "summary": "Founded in 2017 by Kelsey Phelps, Seppi Wines focuses on vintage releases and single-vineyard sparkling wines. The wines are made at Brick & Mortar using méthode traditionnelle.",
+  "researched": true,
+  "sources": [
+   "s1084",
+   "s1085",
+   "s1086",
+   "s1087",
+   "s1088",
+   "s1089",
+   "s1090",
+   "s1091"
+  ]
+ },
+ {
+  "id": "shandels",
+  "name": "Shandel's",
+  "founded_year": null,
+  "founders": [],
+  "location": "Comptche, Mendocino County",
+  "summary": "Shandel's makes Oppenlander Vineyard Pinot Noir from grapes grown at Oppenlander Vineyard. The wine has been made since the 2002 vintage.",
+  "researched": true,
+  "sources": [
+   "s1092",
+   "s1040",
+   "s1093",
+   "s1094",
+   "s1095"
+  ]
+ },
+ {
+  "id": "siduri",
+  "name": "Siduri Wines",
+  "founded_year": 1994,
+  "founders": [
+   "Adam Lee",
+   "Dianna Novy"
+  ],
+  "location": "Santa Rosa, California",
+  "summary": "Founded by Adam Lee and Dianna Novy in 1994, Siduri produces Pinot Noir from vineyard sites in California and Oregon.",
+  "researched": true,
+  "sources": [
+   "s1096",
+   "s1097",
+   "s1098",
+   "s1099",
+   "s1100",
+   "s1101"
+  ]
+ },
+ {
+  "id": "signal-ridge",
+  "name": "Signal Ridge",
+  "founded_year": 1999,
+  "founders": [
+   "Roger Scommegna"
+  ],
+  "location": "Boonville, Mendocino Ridge AVA",
+  "summary": "Founded in 1999, Signal Ridge is associated with an estate vineyard in Mendocino Ridge. The pages describe a 2013 Pinot Noir and a 2021 Chardonnay.",
+  "researched": true,
+  "sources": [
+   "s1104",
+   "s1105",
+   "s1106",
+   "s1107"
+  ]
+ },
+ {
+  "id": "skewis-wines",
+  "name": "Skewis Wines",
+  "founded_year": 1994,
+  "founders": [
+   "Hank Skewis",
+   "Maggie Skewis"
+  ],
+  "location": "Healdsburg, North Coast",
+  "summary": "Founded in 1994, Skewis Wines produced small-lot, vineyard-designated Pinot Noir from California’s North Coast. Hank and Maggie Skewis retired, and the 2014 vintage releases in fall 2016 and spring 2017 were their last.",
+  "researched": true,
+  "sources": [
+   "s1109",
+   "s1110",
+   "s1111",
+   "s1112",
+   "s1113",
+   "s1114"
+  ]
+ },
+ {
+  "id": "spell-estate",
+  "name": "Spell Estate",
+  "founded_year": 2006,
+  "founders": [
+   "Bill Spell",
+   "Tiki Spell"
+  ],
+  "location": "Sonoma, California",
+  "summary": "Founded in 2006, Spell Estate focuses on Pinot Noir and Chardonnay, highlighting individual vineyard character. It sources grapes from Sonoma and Mendocino counties.",
+  "researched": true,
+  "sources": [
+   "s1116",
+   "s1117",
+   "s1118",
+   "s1119"
+  ]
+ },
+ {
+  "id": "stagiaire-wines",
+  "name": "Stagiaire Wines",
+  "founded_year": 2018,
+  "founders": [
+   "Brent Mayeaux"
+  ],
+  "location": "Treasure Island, San Francisco Bay Area",
+  "summary": "Founded in 2018, Stagiaire Wines is a natural wine project by Brent Mayeaux. It makes wines from California grapes, including Zinfandel.",
+  "researched": true,
+  "sources": [
+   "s1122",
+   "s1123",
+   "s1124",
+   "s0417",
+   "s1125",
+   "s1126",
+   "s1127",
+   "s1128"
+  ]
+ },
+ {
+  "id": "steele",
+  "name": "Steele",
+  "founded_year": 1991,
+  "founders": [
+   "Jed Steele"
+  ],
+  "location": "Lake County",
+  "summary": "Founded in 1991, Steele is Jedidiah Steele’s Lake County wine business. Its associated labels included Shooting Star, Stymie, and Writer’s Block.",
+  "researched": true,
+  "sources": [
+   "s1129",
+   "s1130",
+   "s1131",
+   "s1132",
+   "s1133",
+   "s1134",
+   "s1135",
+   "s1136"
+  ]
+ },
+ {
+  "id": "stemmler",
+  "name": "Stemmler",
+  "founded_year": 1976,
+  "founders": [
+   "Robert Stemmler",
+   "Trumbull Webb Kelly"
+  ],
+  "location": "Dry Creek Valley, Sonoma County",
+  "summary": "Founded in 1976 in Sonoma’s Dry Creek Valley, Stemmler produced California Pinot Noir, first released under the label in 1982. The label was later maintained as a wine club and tasting room brand within Buena Vista.",
+  "researched": true,
+  "sources": [
+   "s1138",
+   "s1139",
+   "s1140"
+  ]
+ },
+ {
+  "id": "sterling",
+  "name": "Sterling",
+  "founded_year": 1964,
+  "founders": [
+   "Peter Newton",
+   "Michael P.W. Stone"
+  ],
+  "location": "Calistoga, Napa Valley",
+  "summary": "Founded in 1964, Sterling is a Calistoga winery known for Bordeaux-inspired wines, its hilltop winery, and aerial tramway. Its portfolio includes Chardonnay.",
+  "researched": true,
+  "sources": [
+   "s1141",
+   "s1142",
+   "s1143",
+   "s1144",
+   "s1145"
+  ]
+ },
+ {
+  "id": "subject-to-change-wine-co",
+  "name": "Subject To Change Wine Co.",
+  "founded_year": 2017,
+  "founders": [
+   "Alex Pomerantz",
+   "Joe Rosenberg",
+   "Kim Rosenberg"
+  ],
+  "location": "Richmond, Northern California",
+  "summary": "Founded in 2017, Subject To Change Wine Co. made natural wines from responsibly farmed grapes under the philosophy “Nothing added, nothing subtracted.” The winery announced plans to wind down operations and cease production.",
+  "researched": true,
+  "sources": [
+   "s1146",
+   "s1147",
+   "s1148",
+   "s1149",
+   "s1150"
+  ]
+ },
+ {
+  "id": "taft-street-winery",
+  "name": "Taft Street Winery",
+  "founded_year": null,
+  "founders": [
+   "Mike Tierney",
+   "Mike Martini",
+   "John Tierney",
+   "Anderson G. Bartlett III",
+   "Arleigh Sanderson",
+   "Martin J. Tierney"
+  ],
+  "location": "Sebastopol, Sonoma County",
+  "summary": "Taft Street Winery began as a garage-based winemaking venture and later made wine in Sonoma County. It is described as family-owned and focused on California wines, including Russian River Valley wines.",
+  "researched": true,
+  "sources": [
+   "s1155",
+   "s1156",
+   "s1157",
+   "s1158",
+   "s1159",
+   "s1160",
+   "s1161",
+   "s1162",
+   "s1163"
+  ]
+ },
+ {
+  "id": "talisman",
+  "name": "Talisman",
+  "founded_year": 1993,
+  "founders": [
+   "Scott Rich",
+   "Marta Rich"
+  ],
+  "location": "Glen Ellen, Sonoma Valley",
+  "summary": "Founded in 1993, Talisman makes small-lot, vineyard-designated Pinot Noir, Rosé of Pinot Noir, and Pinot Blanc. The label has a winery in Sonoma and a tasting room in Glen Ellen.",
+  "researched": true,
+  "sources": [
+   "s1164",
+   "s1165",
+   "s1166",
+   "s1167",
+   "s1168",
+   "s1169",
+   "s1170",
+   "s1171"
+  ]
+ },
+ {
+  "id": "tandem",
+  "name": "Tandem",
+  "founded_year": 2001,
+  "founders": [
+   "Greg La Follette",
+   "Greg Bjornstad"
+  ],
+  "location": "Sebastopol, Russian River Valley",
+  "summary": "Founded in 2001 by Greg La Follette and Greg Bjornstad, Tandem produced Pinot Noir and Chardonnay from Sonoma and North Coast vineyards. The label became part of Wine Creek in 2009 and was later replaced by La Follette.",
+  "researched": true,
+  "sources": [
+   "s1172",
+   "s1173",
+   "s1174",
+   "s1175",
+   "s0693",
+   "s0606"
+  ]
+ },
+ {
+  "id": "terragena",
+  "name": "Terragena",
+  "founded_year": 2008,
+  "founders": [
+   "Chris Buchanan"
+  ],
+  "location": "Humboldt County and Redwood Valley, California",
+  "summary": "Founded in 2008, Terragena is a wine label created by Chris Buchanan to express the character of its locations and varietals. Later pages describe a digital brand operating in Mendocino County after the Humboldt property was sold.",
+  "researched": true,
+  "sources": [
+   "s1176",
+   "s1177",
+   "s1178",
+   "s1179",
+   "s1180",
+   "s1181",
+   "s1182",
+   "s1183",
+   "s1184"
+  ]
+ },
+ {
+  "id": "testa-vineyards",
+  "name": "Testa Vineyards",
+  "founded_year": 1912,
+  "founders": [
+   "Gaetano Testa",
+   "Maria Testa Martinson"
+  ],
+  "location": "Calpella, Mendocino County",
+  "summary": "Founded in 1912, Testa Vineyards is a family vineyard and winery that grows old-vine grapes and makes wines including Black and Charbono. It also sells grapes to other producers.",
+  "researched": true,
+  "sources": [
+   "s1185",
+   "s1186",
+   "s1187",
+   "s1188",
+   "s1189",
+   "s1190",
+   "s1191"
+  ]
+ },
+ {
+  "id": "texture-wines",
+  "name": "Texture Wines",
+  "founded_year": null,
+  "founders": [],
+  "location": "Anderson Valley, North Coast",
+  "summary": "Texture Wines focuses on Anderson Valley fruit, including Pinot Noir from Wendling and Ferrington vineyards, and also offers Chardonnay. Its first vintage was 2012.",
+  "researched": true,
+  "sources": [
+   "s1192",
+   "s1193",
+   "s1194",
+   "s1195"
+  ]
+ },
+ {
+  "id": "the-harris-gallery",
+  "name": "The Harris Gallery",
+  "founded_year": null,
+  "founders": [
+   "Marc Harris",
+   "A3L3XZAND3R"
+  ],
+  "location": "Healdsburg, California",
+  "summary": "The Harris Gallery is an art gallery with a wine program launched in 2022. Its wines are made with Wells Guthrie and Leo Hansen, and the labels feature the family’s artwork.",
+  "researched": true,
+  "sources": [
+   "s1197",
+   "s1198",
+   "s1199",
+   "s1200",
+   "s1201",
+   "s1202"
+  ]
+ },
+ {
+  "id": "the-withers-winery",
+  "name": "The Withers Winery",
+  "founded_year": 2013,
+  "founders": [
+   "Andrew Tow"
+  ],
+  "location": "Healdsburg, California",
+  "summary": "Founded in 2013 by Andrew Tow and partners, The Withers makes wines from cool-climate vineyard sites. Its wines include Pinot Noir, Chardonnay, Rhône varieties, and rosé, with a focus on balance and minimal intervention.",
+  "researched": true,
+  "sources": [
+   "s1203",
+   "s1204",
+   "s1205",
+   "s1206",
+   "s1207",
+   "s1208",
+   "s1209",
+   "s1210",
+   "s1211"
+  ]
+ },
+ {
+  "id": "tipsy-rose-wines",
+  "name": "Tipsy Rose Wines",
+  "founded_year": 2016,
+  "founders": [
+   "Maria Chiancola"
+  ],
+  "location": "Healdsburg, Calistoga",
+  "summary": "Founded in 2016 by Maria Chiancola, Tipsy Rose Wines makes small-production wines from responsibly grown Northern California fruit, including Rhône varietals. It emphasizes biodynamic, organic, and sustainable practices with minimal intervention and produces about 1,000 cases annually.",
+  "researched": true,
+  "sources": [
+   "s1212",
+   "s1213",
+   "s1214",
+   "s1215",
+   "s1216",
+   "s1217",
+   "s1218",
+   "s1219"
+  ]
+ },
+ {
+  "id": "toulouse-vineyards",
+  "name": "Toulouse Vineyards",
+  "founded_year": 1997,
+  "founders": [
+   "Vern Boltz",
+   "Maxine Boltz"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 1997 by Vern and Maxine Boltz, Toulouse Vineyards is a winery in Philo, Anderson Valley. It makes wines from estate grapes, including Pinot Noir and Riesling.",
+  "researched": true,
+  "sources": [
+   "s1220",
+   "s1221",
+   "s0903",
+   "s1222",
+   "s1223"
+  ]
+ },
+ {
+  "id": "trinafour",
+  "name": "Trinafour",
+  "founded_year": 2005,
+  "founders": [
+   "Alex MacGregor"
+  ],
+  "location": "Hopland, Mendocino County",
+  "summary": "Founded in 2005 by Alex MacGregor, Trinafour is a small wine label based in Hopland, Mendocino County. It makes vineyard-focused wines including Petite Sirah, Carignane, field blends, Sémillon, and French Colombard.",
+  "researched": true,
+  "sources": [
+   "s1226",
+   "s1227",
+   "s1189",
+   "s1228",
+   "s1229",
+   "s1230",
+   "s1231",
+   "s1232",
+   "s1233"
+  ]
+ },
+ {
+  "id": "twomey",
+  "name": "Twomey",
+  "founded_year": 1999,
+  "founders": [
+   "Duncan family",
+   "David Duncan",
+   "Tim Duncan",
+   "Mike Duncan",
+   "Kevin Duncan"
+  ],
+  "location": "Calistoga and Healdsburg, California",
+  "summary": "Founded in 1999, Twomey makes wines from varieties beyond Cabernet Sauvignon, including Pinot Noir and Sauvignon Blanc. Its wines are sourced from vineyards across California.",
+  "researched": true,
+  "sources": [
+   "s1234",
+   "s1235",
+   "s1236",
+   "s1237",
+   "s1238",
+   "s1239",
+   "s1240"
+  ]
+ },
+ {
+  "id": "under-the-wire",
+  "name": "Under the Wire",
+  "founded_year": 2011,
+  "founders": [
+   "Chris Cottrell",
+   "Morgan Twain-Peterson"
+  ],
+  "location": "Sonoma, Sonoma Valley",
+  "summary": "Founded in 2011, Under the Wire makes California sparkling wines, including single vineyard and single vintage wines inspired by the grower Champagne movement. Its first vintage was 2011.",
+  "researched": true,
+  "sources": [
+   "s1241",
+   "s1242",
+   "s1243",
+   "s1244",
+   "s0092",
+   "s1245",
+   "s0085",
+   "s1246"
+  ]
+ },
+ {
+  "id": "vaughn-duffy-wines",
+  "name": "Vaughn Duffy Wines",
+  "founded_year": 2009,
+  "founders": [
+   "Matt Duffy",
+   "Sara Vaughn",
+   "Vaughn Duffy"
+  ],
+  "location": "Kenwood, Sonoma County",
+  "summary": "Founded in 2009, Vaughn Duffy Wines is a family-owned Sonoma County winery producing small-lot, vineyard-designated wines from North Coast grapes.",
+  "researched": true,
+  "sources": [
+   "s1247",
+   "s1248",
+   "s1249",
+   "s1250",
+   "s1251",
+   "s1252"
+  ]
+ },
+ {
+  "id": "vinca-minor",
+  "name": "Vinca Minor",
+  "founded_year": 2013,
+  "founders": [
+   "Emily Charles",
+   "Jason Charles"
+  ],
+  "location": "Sonoma, California, formerly West Berkeley, California",
+  "summary": "Founded in 2013, Vinca Minor focused on historic Northern California vineyards, especially old-vine Carignan. The 2024 vintage was its last as production wound down.",
+  "researched": true,
+  "sources": [
+   "s1256",
+   "s1257",
+   "s1258",
+   "s1259",
+   "s1260",
+   "s1261",
+   "s1262"
+  ]
+ },
+ {
+  "id": "vision-cellars",
+  "name": "Vision Cellars",
+  "founded_year": 1995,
+  "founders": [
+   "Mac McDonald",
+   "Lil McDonald"
+  ],
+  "location": "Windsor, Sonoma County",
+  "summary": "Founded in 1995 by Mac and Lil McDonald, Vision Cellars is a Pinot Noir winery. Its first release was the 1997 vintage.",
+  "researched": true,
+  "sources": [
+   "s1264",
+   "s1265",
+   "s1266",
+   "s1267",
+   "s1268",
+   "s1269",
+   "s1270",
+   "s1271",
+   "s1272"
+  ]
+ },
+ {
+  "id": "waits-mast-family-cellars",
+  "name": "Waits-Mast Family Cellars",
+  "founded_year": 2005,
+  "founders": [
+   "Brian Mast",
+   "Jennifer Waits"
+  ],
+  "location": "San Francisco, Bayview district",
+  "summary": "Founded in 2005. This small label focuses on Pinot Noir, including single-vineyard wines from Mendocino County.",
+  "researched": true,
+  "sources": [
+   "s1273",
+   "s1274",
+   "s1275",
+   "s1276",
+   "s1277",
+   "s1278",
+   "s1279",
+   "s1280",
+   "s1281"
+  ]
+ },
+ {
+  "id": "wentworth-vineyards",
+  "name": "Wentworth Vineyards",
+  "founded_year": 2014,
+  "founders": [
+   "Mark Wentworth"
+  ],
+  "location": "Philo, Mendocino County",
+  "summary": "Founded in 2014. The label produces estate-grown Pinot Noir, Chardonnay, Grüner Veltliner and Aligoté.",
+  "researched": true,
+  "sources": [
+   "s1282",
+   "s1283",
+   "s1284",
+   "s1285",
+   "s1286",
+   "s1287"
+  ]
+ },
+ {
+  "id": "whitcraft-winery",
+  "name": "Whitcraft Winery",
+  "founded_year": 1985,
+  "founders": [
+   "Chris Whitcraft",
+   "Kathleen Whitcraft"
+  ],
+  "location": "Santa Barbara, CA",
+  "summary": "Founded in 1985, Whitcraft Winery is a family winery in Santa Barbara. Drake Whitcraft carries on its winemaking tradition.",
+  "researched": true,
+  "sources": [
+   "s1288",
+   "s1289",
+   "s1290",
+   "s1291",
+   "s1292",
+   "s1293",
+   "s1294",
+   "s1295"
+  ]
+ },
+ {
+  "id": "whitethorn-winery",
+  "name": "Whitethorn Winery",
+  "founded_year": 1991,
+  "founders": [
+   "Tasha McCorkle McKee"
+  ],
+  "location": "Whitethorn, Southern Humboldt County",
+  "summary": "Founded in 1991 by Tasha McCorkle McKee, Whitethorn Winery makes Pinot Noir from sourced vineyards, including Demuth Vineyard.",
+  "researched": true,
+  "sources": [
+   "s1296",
+   "s1297",
+   "s1298",
+   "s1299",
+   "s1300"
+  ]
+ },
+ {
+  "id": "wild-hog-vineyard",
+  "name": "Wild Hog Vineyard",
+  "founded_year": 1977,
+  "founders": [
+   "Daniel Schoenfeld"
+  ],
+  "location": "Cazadero and Fort Ross, Sonoma Coast",
+  "summary": "Founded in 1977, Wild Hog Vineyard is a small, family-owned winery and organic vineyard on the Sonoma Coast. It makes Pinot Noir, Syrah, Zinfandel, and other red wines.",
+  "researched": true,
+  "sources": [
+   "s1301",
+   "s1302",
+   "s1303",
+   "s1304",
+   "s1305",
+   "s1306"
+  ]
+ },
+ {
+  "id": "wilde-farm-wines",
+  "name": "Wilde Farm Wines",
+  "founded_year": null,
+  "founders": [
+   "Amy Grossman",
+   "Loren Grossman",
+   "Pax Mahle"
+  ],
+  "location": "Anderson Valley, California",
+  "summary": "Wilde Farm Wines produces small quantities of wine from California vineyards, including Pinot Noir from Donnelly Creek Vineyard. Its first vintage was produced in 2012.",
+  "researched": true,
+  "sources": [
+   "s1307",
+   "s1308",
+   "s1309",
+   "s1310",
+   "s1311",
+   "s1312"
+  ]
+ },
+ {
+  "id": "williams-selyem",
+  "name": "Williams Selyem",
+  "founded_year": 1978,
+  "founders": [
+   "Burt Williams",
+   "Ed Selyem"
+  ],
+  "location": "Healdsburg, Russian River Valley, California",
+  "summary": "Founded by Burt Williams and Ed Selyem. Sources give 1978 or 1979 as the founding year. Commercial production began in 1981.",
+  "researched": true,
+  "sources": [
+   "s1314",
+   "s1315",
+   "s1316",
+   "s1317",
+   "s1318"
+  ]
+ },
+ {
+  "id": "witching-stick",
+  "name": "Witching Stick",
+  "founded_year": 2010,
+  "founders": [
+   "Van Williamson",
+   "Anne Fashauer",
+   "Anne Williamson"
+  ],
+  "location": "Philo, Anderson Valley",
+  "summary": "Founded in 2010, Witching Stick produces Pinot Noir, Zinfandel, Syrah, and Chardonnay in Anderson Valley. Its Pinot Noir sources include Cerise, Wiley, and Gianoli vineyards.",
+  "researched": true,
+  "sources": [
+   "s1321",
+   "s1322",
+   "s1323",
+   "s1324",
+   "s1325",
+   "s1326",
+   "s1327",
+   "s1328"
+  ]
+ },
+ {
+  "id": "woodenhead-vintners",
+  "name": "Woodenhead Vintners",
+  "founded_year": null,
+  "founders": [
+   "Nicolai Stez",
+   "Zina Bower"
+  ],
+  "location": "Santa Rosa and Forestville, Russian River Valley, Sonoma County",
+  "summary": "Makes small-lot Pinot Noir and Zinfandel, including Pinot Noir sourced from Ritchie Vineyard. Its wines are described as handcrafted and made in a Burgundian style.",
+  "researched": true,
+  "sources": [
+   "s1329",
+   "s1330",
+   "s1331",
+   "s1332",
+   "s1333",
+   "s1334",
+   "s1335",
+   "s1336",
+   "s1337"
+  ]
+ },
+ {
+  "id": "yorkville-cellars",
+  "name": "Yorkville Cellars",
+  "founded_year": 1994,
+  "founders": [
+   "Edward Wallo",
+   "Deborah Wallo"
+  ],
+  "location": "Yorkville, Anderson Valley",
+  "summary": "Founded in 1994 by Edward and Deborah Wallo, Yorkville Cellars produces Bordeaux varietals and blends from its estate.",
+  "researched": true,
+  "sources": [
+   "s1338",
+   "s1339",
+   "s1340",
+   "s1341",
+   "s1342"
+  ]
+ }
+]

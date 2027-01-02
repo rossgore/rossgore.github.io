@@ -1,0 +1,1395 @@
+[
+ {
+  "id": "alexander-mountain-estate",
+  "name": "Alexander Mountain Estate",
+  "aka": [
+   "Gauer Ranch",
+   "Stonestreet Mountain Estate",
+   "Gauer Estate"
+  ],
+  "ava": "alexander-valley",
+  "ava_text": "Alexander Valley",
+  "planted_year": 1982,
+  "acres": null,
+  "varieties": [
+   "Cabernet Sauvignon",
+   "Merlot",
+   "Cabernet Franc",
+   "Sauvignon Blanc",
+   "Chardonnay",
+   "Petit Verdot",
+   "Semillon",
+   "Riesling",
+   "Malvasia Bianca",
+   "Assyrtiko",
+   "Tannat",
+   "Syrah"
+  ],
+  "summary": "Known as Gauer Ranch before Jess Jackson’s 1995 purchase and renaming, the estate has 170 micro-vineyards. Sources report differing total and planted acreage figures. A Pocket Peak AVA has been proposed.",
+  "open_questions": [
+   "Total estate acreage is reported as 5,200, 5,300, or 5,500 acres. Planted acreage is separately reported as 417, nearly 750, and nearly 900 acres.",
+   "The 1995 purchaser is identified variously as Jess Jackson, Jackson Family Wines, and the Jackson family."
+  ],
+  "sources": [
+   "s0851",
+   "s0944",
+   "s0945",
+   "s0946",
+   "s0947",
+   "s0948",
+   "s0388"
+  ]
+ },
+ {
+  "id": "allen",
+  "name": "Allen Vineyard",
+  "aka": [
+   "Allen North Hill"
+  ],
+  "ava": "russian-river-valley",
+  "ava_text": "Russian River Valley",
+  "planted_year": null,
+  "acres": null,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay"
+  ],
+  "summary": "Located on Westside Road in the Russian River Valley, Allen Vineyard was planted with Pinot Noir and Chardonnay in the early 1970s. Williams Selyem has sourced fruit from it since 1980.",
+  "open_questions": [
+   "Planting dates differ: early 1970s, 1972, and 1974 are reported. Another source says the oldest Allen North Hill vines date to 1974.",
+   "Reported acreage differs: 13.2 acres, 28 planted acres, 30 acres, and 32 acres.",
+   "Ownership descriptions vary: Howard Allen owned the vineyard. The Allen Family is listed as owner and Camille Allen says her parents took over. Joe Rochioli Jr. received the Three Corner parcel."
+  ],
+  "sources": [
+   "s0001",
+   "s0949",
+   "s0950",
+   "s0951",
+   "s0952",
+   "s0953",
+   "s0954"
+  ]
+ },
+ {
+  "id": "thieriot",
+  "name": "B.A. Thieriot Vineyard",
+  "aka": [
+   "Thieriot Vineyard"
+  ],
+  "ava": "west-sonoma-coast",
+  "ava_text": "West Sonoma Coast, also described as Sonoma Coast",
+  "planted_year": 1989,
+  "acres": 8.5,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir"
+  ],
+  "summary": "Near Occidental, about five miles from the Pacific and across the street from Summa Vineyard. The 8.5-acre vineyard includes Chardonnay and Pinot Noir. Its name changed from Thieriot to B.A. Thieriot after a mid-2000s divorce.",
+  "open_questions": [],
+  "sources": [
+   "s1216",
+   "s1217",
+   "s1218",
+   "s1219",
+   "s1220"
+  ]
+ },
+ {
+  "id": "bacigalupi",
+  "name": "Bacigalupi Vineyard",
+  "aka": [
+   "Goddard Ranch",
+   "Bacigalupi Family Vineyard"
+  ],
+  "ava": "russian-river-valley",
+  "ava_text": "Russian River Valley",
+  "planted_year": null,
+  "acres": null,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Zinfandel",
+   "Petite Sirah",
+   "Sémillon",
+   "Alicante Bouchet",
+   "Muscat",
+   "Mission",
+   "Golden Chaslis"
+  ],
+  "summary": "The Bacigalupi family bought Goddard Ranch in 1956, including existing vineyard acreage. Charles and Helen Bacigalupi planted Chardonnay and Pinot Noir beginning in 1964. The family supplied fruit for the 1973 Château Montelena Chardonnay.",
+  "open_questions": [],
+  "sources": [
+   "s0955",
+   "s0047",
+   "s0956",
+   "s0044",
+   "s0957",
+   "s0958",
+   "s0959",
+   "s0960",
+   "s0961"
+  ]
+ },
+ {
+  "id": "barricia",
+  "name": "Barricia Vineyard",
+  "aka": [
+   "Barricia"
+  ],
+  "ava": "sonoma-valley",
+  "ava_text": "Sonoma Valley",
+  "planted_year": null,
+  "acres": 36,
+  "varieties": [
+   "Zinfandel",
+   "Petite Sirah"
+  ],
+  "summary": "A 36-acre Sonoma Valley vineyard with old-vine Zinfandel and Petite Sirah. In the 1840s, General Mariano Vallejo traded the property to his children's music teacher for piano lessons.",
+  "open_questions": [
+   "Planting or establishment dates differ: around 1888 or 1892, 1890, and an establishment date of 1864 are reported.",
+   "Acreage is usually reported as 36 acres. Another source says 12 acres, and a CCOF listing reports 28.56 acres.",
+   "The Dagovitz purchase is dated 2006 in one source and 2008 in another."
+  ],
+  "sources": [
+   "s0962",
+   "s0963",
+   "s0964",
+   "s0605",
+   "s0965",
+   "s0966",
+   "s0967"
+  ]
+ },
+ {
+  "id": "bedrock",
+  "name": "Bedrock Vineyard",
+  "aka": [
+   "Madrone Ranch"
+  ],
+  "ava": "sonoma-valley",
+  "ava_text": "Sonoma Valley",
+  "planted_year": 1854,
+  "acres": 152,
+  "varieties": [
+   "Mission",
+   "Zinfandel",
+   "Mourvèdre",
+   "Carignane",
+   "Carignan",
+   "Petite Sirah",
+   "Barbera",
+   "Alicante Bouschet",
+   "Mondeuse",
+   "Peloursin",
+   "Serine",
+   "Tempranillo"
+  ],
+  "summary": "Bedrock Vineyard, formerly Madrone Ranch, was first planted in 1854. Many surviving vines date to an 1888 replanting. This historic mixed-variety Sonoma Valley vineyard supplies several producers and is associated with Bedrock Heritage.",
+  "open_questions": [],
+  "sources": [
+   "s0969",
+   "s0970",
+   "s0971",
+   "s0972",
+   "s0973",
+   "s0974",
+   "s0066",
+   "s0975",
+   "s0976"
+  ]
+ },
+ {
+  "id": "belle-terre",
+  "name": "Belle Terre Vineyard",
+  "aka": [
+   "Belle Terre Ranch"
+  ],
+  "ava": "alexander-valley",
+  "ava_text": "Alexander Valley",
+  "planted_year": 1970,
+  "acres": null,
+  "varieties": [
+   "Chardonnay",
+   "Riesling"
+  ],
+  "summary": "Belle Terre lies on the Russian River in southern Alexander Valley. Henry Dick planted Chardonnay vines in 1970. Its grapes were used in Chateau Montelena’s 1973 Chardonnay and Chateau St. Jean bottlings.",
+  "open_questions": [],
+  "sources": [
+   "s0977",
+   "s0978",
+   "s0979",
+   "s0980",
+   "s0981"
+  ]
+ },
+ {
+  "id": "camp-meeting-ridge",
+  "name": "Camp Meeting Ridge Vineyard",
+  "aka": [
+   "Camp Meeting Ridge"
+  ],
+  "ava": "fort-ross-seaview",
+  "ava_text": "Fort Ross-Seaview",
+  "planted_year": 1991,
+  "acres": null,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir"
+  ],
+  "summary": "Walt and Joan Flowers purchased the property in 1989 and planted Chardonnay and Pinot Noir in 1991. The estate vineyard lies on a high ridge about two miles from the Pacific.",
+  "open_questions": [],
+  "sources": [
+   "s0982",
+   "s0297",
+   "s0983",
+   "s0299",
+   "s0984",
+   "s0985",
+   "s0986",
+   "s0987",
+   "s0298"
+  ]
+ },
+ {
+  "id": "chalk-hill-estate",
+  "name": "Chalk Hill Estate Vineyards",
+  "aka": [
+   "Chalk Hill Estate",
+   "Chalk Hill Estate Vineyards & Winery"
+  ],
+  "ava": "chalk-hill",
+  "ava_text": "Chalk Hill AVA",
+  "planted_year": 1972,
+  "acres": 300,
+  "varieties": [
+   "Chardonnay",
+   "Sauvignon Blanc",
+   "Cabernet Sauvignon",
+   "Merlot",
+   "Cabernet Franc",
+   "Syrah"
+  ],
+  "summary": "Fred Furth founded the estate in 1972. Its first plantings included 11 acres of Chardonnay known as Founder’s Block. The estate is in the Chalk Hill AVA. Reported planted acreage varies.",
+  "open_questions": [
+   "Reported vineyard acreage varies: more than 270 acres, nearly or about 300 acres, and 300 or 350 acres.",
+   "The 2010 acquisition is attributed to Bill Foley, Bill and Carol Foley, or Foley Family Wines."
+  ],
+  "sources": [
+   "s0988",
+   "s0142",
+   "s0989",
+   "s0990",
+   "s0991",
+   "s0992",
+   "s0993",
+   "s0994",
+   "s0995"
+  ]
+ },
+ {
+  "id": "coastlands",
+  "name": "Coastlands Vineyard",
+  "aka": [
+   "Coastlands"
+  ],
+  "ava": "sonoma-coast",
+  "ava_text": "Sonoma Coast",
+  "planted_year": null,
+  "acres": null,
+  "varieties": [
+   "Pinot Noir",
+   "Pommard",
+   "Mt. Eden",
+   "Martini",
+   "Wädenswil"
+  ],
+  "summary": "A ridge vineyard near Occidental, about three miles from the Pacific Ocean, planted by the Cobb family. Williams Selyem made an early vineyard-designate bottling, and Cobb Wines later bottled Coastlands and block-designate wines.",
+  "open_questions": [],
+  "sources": [
+   "s0181",
+   "s0183",
+   "s0996",
+   "s0997",
+   "s0998",
+   "s0999",
+   "s1000",
+   "s1001",
+   "s1002"
+  ]
+ },
+ {
+  "id": "dry-creek-vineyard-estate",
+  "name": "Dry Creek Vineyard",
+  "aka": [
+   "Dry Creek Vineyard estate"
+  ],
+  "ava": "dry-creek-valley",
+  "ava_text": "Dry Creek Valley",
+  "planted_year": 1972,
+  "acres": 185,
+  "varieties": [
+   "Sauvignon Blanc",
+   "Zinfandel",
+   "Cabernet Sauvignon",
+   "Bordeaux varietals"
+  ],
+  "summary": "David Stare founded Dry Creek Vineyard in 1972 after buying a 55-acre prune orchard and planting Sauvignon Blanc. The estate is in Dry Creek Valley and is described as the valley’s first new winery after Prohibition.",
+  "open_questions": [],
+  "sources": [
+   "s0224",
+   "s1003",
+   "s1004",
+   "s1005",
+   "s1006"
+  ]
+ },
+ {
+  "id": "durell",
+  "name": "Durell Vineyard",
+  "aka": [
+   "Durell"
+  ],
+  "ava": "multiple-appellations",
+  "ava_text": "Sonoma Valley, Sonoma Coast, and Carneros (also called Los Carneros)",
+  "planted_year": 1979,
+  "acres": null,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Syrah",
+   "Cabernet Sauvignon",
+   "Pinot Blanc",
+   "Zinfandel"
+  ],
+  "summary": "Located where Sonoma Valley, Sonoma Coast, and Carneros meet. Ed Durell acquired the property in the 1970s, and planting began in 1979.",
+  "open_questions": [
+   "Reported acreage varies: 95, 130, 135, 160, 170, 180, and 200 acres. Some figures describe planted acres and others the property."
+  ],
+  "sources": [
+   "s1008",
+   "s0472",
+   "s0240",
+   "s1009",
+   "s1010",
+   "s1011",
+   "s1012",
+   "s0241",
+   "s1013"
+  ]
+ },
+ {
+  "id": "dutton-ranch",
+  "name": "Dutton Ranch",
+  "aka": [
+   "Dutton Ranch Vineyard"
+  ],
+  "ava": "multiple-appellations",
+  "ava_text": "Russian River Valley, Green Valley of the Russian River, Sonoma Coast",
+  "planted_year": 1967,
+  "acres": 1400,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir"
+  ],
+  "summary": "Centered near Graton, Dutton Ranch began with Warren and Gail Dutton’s first land purchase in 1964. Grapes were planted by 1967. The family farms wine grapes and organic apples across several appellations, with reported ranch acreage varying by source.",
+  "open_questions": [
+   "Founding and planting dates differ: sources describe the first land purchase as 1964, while others say Warren and Gail bought 35 acres and planted grapes in 1967.",
+   "Reported ranch acreage differs: approximately 1,100, 1,150, over 1,200, and approximately 1,400 acres."
+  ],
+  "sources": [
+   "s1014",
+   "s1015",
+   "s1016",
+   "s1017",
+   "s1018",
+   "s1019",
+   "s1020"
+  ]
+ },
+ {
+  "id": "gaps-crown",
+  "name": "Gap’s Crown Vineyard",
+  "aka": [
+   "Gap's Crown"
+  ],
+  "ava": "petaluma-gap",
+  "ava_text": "Petaluma Gap",
+  "planted_year": 1999,
+  "acres": 138,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay"
+  ],
+  "summary": "Located on Sonoma Mountain’s western slope near Penngrove, Gap’s Crown was planted in phases and acquired by Bill Price. Sources give differing estimates for planted acreage.",
+  "open_questions": [],
+  "sources": [
+   "s1021",
+   "s1022",
+   "s1023",
+   "s1024",
+   "s0472",
+   "s1025",
+   "s1026",
+   "s1027",
+   "s1028"
+  ]
+ },
+ {
+  "id": "hanzell",
+  "name": "Hanzell Vineyards Ambassador’s 1953 Vineyard",
+  "aka": [
+   "Ambassador’s Vineyard",
+   "Ambassador’s 1953 Vineyard"
+  ],
+  "ava": "sonoma-valley",
+  "ava_text": "Sonoma Valley",
+  "planted_year": 1953,
+  "acres": 4.04,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay"
+  ],
+  "summary": "James D. Zellerbach acquired the land in 1943. The Ambassador’s 1953 Vineyard was planted with Pinot Noir and Chardonnay in 1953 within Hanzell’s Sonoma Valley estate.",
+  "open_questions": [],
+  "sources": [
+   "s1038",
+   "s0336",
+   "s0335",
+   "s1039",
+   "s1040",
+   "s1041",
+   "s1042",
+   "s1043",
+   "s1044"
+  ]
+ },
+ {
+  "id": "heintz",
+  "name": "Heintz Vineyard",
+  "aka": [
+   "Charles Heintz Vineyard",
+   "Charles Heintz Ranch",
+   "Heintz Ranch",
+   "Charles Heintz Occidental Sonoma Coast"
+  ],
+  "ava": "sonoma-coast",
+  "ava_text": "Sonoma Coast",
+  "planted_year": 1982,
+  "acres": 55,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Syrah"
+  ],
+  "summary": "The Heintz family has owned the ranch since 1912. This coastal ridgeline vineyard east of Occidental covers 55 acres, with Chardonnay planted in 1982, Pinot Noir in 1996 and 2000, and Syrah in 2002.",
+  "open_questions": [
+   "The main vineyard descriptions give 55 acres, while one gives 25 acres of Clone 4 Chardonnay. The latter may describe planted acreage rather than total acreage.",
+   "Ownership is attributed both to the Heintz family since 1912 and to Charles E. Heintz, without dates or explanation of the relationship."
+  ],
+  "sources": [
+   "s1045",
+   "s1046",
+   "s0153",
+   "s1047",
+   "s1048",
+   "s0563"
+  ]
+ },
+ {
+  "id": "hirsch",
+  "name": "Hirsch Vineyards",
+  "aka": [
+   "Hirsch Vineyard",
+   "Hirsch Old Vineyard"
+  ],
+  "ava": "fort-ross-seaview",
+  "ava_text": "Fort Ross-Seaview AVA",
+  "planted_year": 1980,
+  "acres": 72,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay",
+   "Riesling"
+  ],
+  "summary": "David Hirsch bought the property in 1978 and planted its first vines in 1980. Located in the Fort Ross-Seaview area, the vineyard supplied grapes for vineyard-designated wines before Hirsch began producing wines under his own label in 2002.",
+  "open_questions": [
+   "The AVA is given as Fort Ross-Seaview, Sonoma Coast, or Fort Ross appellation."
+  ],
+  "sources": [
+   "s1051",
+   "s1052",
+   "s0344",
+   "s1053",
+   "s1054"
+  ]
+ },
+ {
+  "id": "iron-horse-estate",
+  "name": "Iron Horse Vineyards",
+  "aka": [
+   "Iron Horse Ranch and Vineyards"
+  ],
+  "ava": "green-valley-of-russian-river-valley",
+  "ava_text": "Green Valley of the Russian River Valley AVA",
+  "planted_year": 1970,
+  "acres": 164,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir"
+  ],
+  "summary": "Iron Horse Ranch and Vineyards lies in Green Valley of the Russian River Valley. Chardonnay and Pinot Noir were first planted in 1970. Barry and Audrey Sterling acquired the property in 1976. Audrey applied for Green Valley AVA recognition in 1983.",
+  "open_questions": [
+   "Acreage figures differ: 110 acres in the original planting, about 160 planted acres, 164 acres in vine, a 260-acre estate, and a 300-acre property."
+  ],
+  "sources": [
+   "s1058",
+   "s0353",
+   "s0354",
+   "s1059",
+   "s1060"
+  ]
+ },
+ {
+  "id": "jackass-hill",
+  "name": "Jackass Hill Vineyard",
+  "aka": [
+   "Jackass Hill"
+  ],
+  "ava": "russian-river-valley",
+  "ava_text": "Russian River Valley",
+  "planted_year": null,
+  "acres": 3.5,
+  "varieties": [
+   "Zinfandel",
+   "Muscat of Alexandria"
+  ],
+  "summary": "Near Forestville on Martinelli Road, Jackass Hill was planted by Giuseppe and Luisa Martinelli in the late 1880s. Its steep, non-terraced slope reaches 60–65 degrees, with Zinfandel and interplanted Muscat of Alexandria.",
+  "open_questions": [],
+  "sources": [
+   "s0504",
+   "s1063",
+   "s0509",
+   "s1064",
+   "s1065",
+   "s1066",
+   "s1067",
+   "s1068"
+  ]
+ },
+ {
+  "id": "jordan-estate",
+  "name": "Jordan Estate vineyards",
+  "aka": [
+   "Jordan Vineyard & Winery Alexander Valley"
+  ],
+  "ava": "alexander-valley",
+  "ava_text": "Alexander Valley",
+  "planted_year": 1972,
+  "acres": 120,
+  "varieties": [
+   "Cabernet Sauvignon",
+   "Merlot",
+   "Chardonnay",
+   "Cabernet Franc",
+   "Petit Verdot",
+   "Malbec"
+  ],
+  "summary": "Jordan’s Alexander Valley vines began with Cabernet Sauvignon and Merlot planted in 1972. The estate includes approximately 120 planted acres. Later plantings included Chardonnay and hillside blocks. Jordan’s wines began with estate-grown fruit and later included grapes from grower vineyards.",
+  "open_questions": [],
+  "sources": [
+   "s0359",
+   "s0360",
+   "s0366",
+   "s0361",
+   "s1069",
+   "s1070"
+  ]
+ },
+ {
+  "id": "keefer-ranch",
+  "name": "Keefer Ranch",
+  "aka": [
+   "Keefer Ranch Vineyard"
+  ],
+  "ava": "green-valley-of-russian-river-valley",
+  "ava_text": "Green Valley of Russian River Valley",
+  "planted_year": 1988,
+  "acres": 50,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay"
+  ],
+  "summary": "Near the headwaters of Green Valley Creek in Sebastopol, Keefer Ranch was planted on a former apple orchard over Goldridge soil. Marcy and Robert Keefer bought the property in 1985.",
+  "open_questions": [],
+  "sources": [
+   "s1071",
+   "s1072",
+   "s1073",
+   "s0383",
+   "s1074",
+   "s0385",
+   "s1075",
+   "s1076"
+  ]
+ },
+ {
+  "id": "kistler-vineyard",
+  "name": "Kistler Vineyard",
+  "aka": [],
+  "ava": "sonoma-valley",
+  "ava_text": "Sonoma Valley AVA",
+  "planted_year": null,
+  "acres": null,
+  "varieties": [
+   "Chardonnay"
+  ],
+  "summary": "Kistler’s original estate vineyard lies on the western edge of the Mayacamas Mountains in Sonoma Valley, nearly 1,800 feet high, with dry-farmed vines in deep red volcanic soil. Sources differ on whether planting began in 1978 or 1979. It has been bottled separately since 1986.",
+  "open_questions": [],
+  "sources": [
+   "s1077",
+   "s1078",
+   "s0405",
+   "s1079",
+   "s1080"
+  ]
+ },
+ {
+  "id": "laurel-glen",
+  "name": "Laurel Glen Vineyard",
+  "aka": [
+   "Laurel Glen",
+   "Patrick Campbell's Sonoma Mountain vineyard"
+  ],
+  "ava": "sonoma-mountain",
+  "ava_text": "Sonoma Mountain AVA",
+  "planted_year": null,
+  "acres": 14,
+  "varieties": [
+   "Cabernet Sauvignon",
+   "mixed red varietals"
+  ],
+  "summary": "First planted to mixed reds in the 1880s, this eastern-slope vineyard was replanted to Cabernet Sauvignon in 1968. The 14-acre estate is planted exclusively to the Laurel Glen Cabernet clone and has been certified organic since 2014.",
+  "open_questions": [
+   "Reported acreage is usually 14 acres, but one source reports 16 acres.",
+   "The 2011 purchaser is described as a group led by Bettina Sichel, a small group of partners, and a small group of wine lovers."
+  ],
+  "sources": [
+   "s0433",
+   "s1083",
+   "s1084",
+   "s1085",
+   "s1086",
+   "s1087",
+   "s1088",
+   "s0436",
+   "s0434"
+  ]
+ },
+ {
+  "id": "les-pavots",
+  "name": "Les Pavots Vineyard",
+  "aka": [
+   "Les Pavots"
+  ],
+  "ava": "knights-valley",
+  "ava_text": "Knights Valley",
+  "planted_year": 1983,
+  "acres": 46,
+  "varieties": [
+   "Cabernet Sauvignon",
+   "Cabernet Franc",
+   "Merlot",
+   "Petit Verdot"
+  ],
+  "summary": "Les Pavots is on the slopes of Mount Saint Helena. First planted in 1983, it was later gradually redeveloped. Upper-slope blocks include Merlot and Cabernet Franc. Lower-slope blocks include Cabernet Sauvignon and Petit Verdot.",
+  "open_questions": [],
+  "sources": [
+   "s1089",
+   "s1090",
+   "s1091",
+   "s1092",
+   "s1093"
+  ]
+ },
+ {
+  "id": "les-pierres",
+  "name": "Les Pierres Vineyard",
+  "aka": [],
+  "ava": "sonoma-coast",
+  "ava_text": "Sonoma Coast",
+  "planted_year": null,
+  "acres": null,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir"
+  ],
+  "summary": "Once a rock quarry, Les Pierres has rocky, cobblestone-filled soils said to stress vines and reduce cluster and berry size. Reynaldo Robledo developed it for Sonoma-Cutrer in the 1970s. Sources differ on its AVA and acreage.",
+  "open_questions": [],
+  "sources": [
+   "s1094",
+   "s1095",
+   "s1096",
+   "s0833",
+   "s1097",
+   "s1098"
+  ]
+ },
+ {
+  "id": "limerick-lane",
+  "name": "Limerick Lane Vineyard",
+  "aka": [
+   "Collins Vineyard",
+   "Limerick Lane estate vineyard"
+  ],
+  "ava": "russian-river-valley",
+  "ava_text": "Russian River Valley",
+  "planted_year": 1910,
+  "acres": 53,
+  "varieties": [
+   "Zinfandel",
+   "Syrah",
+   "Carignan",
+   "Petite Sirah",
+   "Rhône varieties",
+   "Pinot Noir"
+  ],
+  "summary": "Near Healdsburg in northeastern Russian River Valley, the 53-acre estate includes a Zinfandel field blend planted by the Del Fava family in 1910. The historic property and Collins Vineyard are also reported at smaller acreages.",
+  "open_questions": [
+   "Acreage differs by source and scope: reports cite 30 acres for the historic property, 18 acres for Collins Vineyard, and 53 acres for the current estate.",
+   "One source describes the Collins purchase as occurring in 1977. Another specifies 10 acres in 1977 and the remaining 20 acres in 1978."
+  ],
+  "sources": [
+   "s1099",
+   "s0442",
+   "s1100",
+   "s0448",
+   "s1101",
+   "s1102",
+   "s1103",
+   "s1104",
+   "s1105"
+  ]
+ },
+ {
+  "id": "lytton-springs",
+  "name": "Lytton Springs Vineyard",
+  "aka": [
+   "Frost Estate"
+  ],
+  "ava": "dry-creek-valley",
+  "ava_text": "Dry Creek Valley",
+  "planted_year": 1901,
+  "acres": 60,
+  "varieties": [
+   "Zinfandel",
+   "Petite Sirah",
+   "Carignane",
+   "Mataro (Mourvèdre)",
+   "Grenache"
+  ],
+  "summary": "Lytton Springs is an old-vine, interplanted Zinfandel vineyard in Dry Creek Valley. Eastern hillside blocks date to 1901 and the flats to 1910. Captain William H. Litton acquired the land in 1860. Ridge first bottled wine from the site in 1972.",
+  "open_questions": [
+   "The first planting is given as 1901 for the eastern hillside blocks, while another source describes vines planted in 1902.",
+   "Ridge's acquisition is dated 1990 by one source and 1991 by others. Another describes the purchase as occurring in the early 1990s."
+  ],
+  "sources": [
+   "s1106",
+   "s1107",
+   "s1108",
+   "s1109",
+   "s1110",
+   "s1111",
+   "s1112",
+   "s1113",
+   "s1114"
+  ]
+ },
+ {
+  "id": "maple",
+  "name": "Maple Vineyards",
+  "aka": [
+   "Maple Vineyard"
+  ],
+  "ava": "dry-creek-valley",
+  "ava_text": "Dry Creek Valley",
+  "planted_year": 1910,
+  "acres": 27,
+  "varieties": [
+   "Zinfandel",
+   "Petite Sirah",
+   "Carignane",
+   "Mission",
+   "Black Malvatia (also called “cincault” in one source)",
+   "Grenache",
+   "unidentified black grapes"
+  ],
+  "summary": "A Dry Creek Valley benchland vineyard whose oldest Zinfandel block was planted in 1910. Tom and Tina Maple acquired and farmed it beginning in 1988. Tending later passed to the Rafanelli family, and David Rafanelli has maintained it since 2015.",
+  "open_questions": [
+   "The oldest vines are dated to 1910 in several sources. Another source describes the vineyard as planted in the 1910s."
+  ],
+  "sources": [
+   "s1115",
+   "s1116",
+   "s1117",
+   "s1118",
+   "s1119",
+   "s1120",
+   "s1121",
+   "s1122",
+   "s1123"
+  ]
+ },
+ {
+  "id": "mccrea",
+  "name": "McCrea Vineyard",
+  "aka": [],
+  "ava": "sonoma-mountain",
+  "ava_text": null,
+  "planted_year": null,
+  "acres": null,
+  "varieties": [
+   "Chardonnay"
+  ],
+  "summary": "A hillside vineyard around 800 feet, with pale ash and red volcanic soils. Kistler uses fruit from both soil types for different Chardonnay bottlings.",
+  "open_questions": [],
+  "sources": [
+   "s1124"
+  ]
+ },
+ {
+  "id": "monte-rosso",
+  "name": "Monte Rosso Vineyard",
+  "aka": [
+   "Mount Pisgah",
+   "Monte Rosso Estate"
+  ],
+  "ava": "moon-mountain-district",
+  "ava_text": "Moon Mountain District",
+  "planted_year": null,
+  "acres": null,
+  "varieties": [
+   "Zinfandel",
+   "Alicante Bouschet",
+   "Grand Noir",
+   "Semillon",
+   "Palomino",
+   "Cabernet Sauvignon",
+   "Barbera",
+   "Riesling",
+   "Muscat",
+   "Burger",
+   "Folle Blanche",
+   "Dry Gewurztraminer"
+  ],
+  "summary": "Formerly called Mount Pisgah, Monte Rosso lies above Sonoma Valley on the Sonoma side of the Mayacamas. Its early plantings date to the 1880s, though sources differ on the precise year and acreage.",
+  "open_questions": [
+   "First planting is dated 1882, 1885, or 1886 across sources.",
+   "Acreage figures vary: 40 acres of old vines, about 75 acres planted in 1886, 250 planted acres, 575 acres, and nearly 600 acres.",
+   "The early partner is identified as Benjamin Dreyfus in some sources and Samuel Dryfus in another.",
+   "Louis M. Martini’s purchase is dated 1938 by several sources. One account says it may have been 1936 or 1938."
+  ],
+  "sources": [
+   "s0469",
+   "s1125",
+   "s1126",
+   "s1127",
+   "s1128",
+   "s1129",
+   "s1130",
+   "s1131",
+   "s1132"
+  ]
+ },
+ {
+  "id": "old-hill-ranch",
+  "name": "Old Hill Ranch",
+  "aka": [
+   "Bucklin Old Hill Ranch",
+   "Old Hill"
+  ],
+  "ava": "sonoma-valley",
+  "ava_text": "Sonoma Valley",
+  "planted_year": 1852,
+  "acres": null,
+  "varieties": [
+   "Black St. Peters",
+   "Black Saint Peter",
+   "Zinfandel",
+   "Tokay",
+   "Cabernet",
+   "Grenache",
+   "Petite Sirah"
+  ],
+  "summary": "Near Glen Ellen, Old Hill Ranch was planted beginning in 1852 by William McPherson Hill and may be California’s oldest continuously farmed vineyard. It is a dry-farmed, certified-organic field blend.",
+  "open_questions": [
+   "Acreage figures differ: 75 acres of vines in 1872, a 40-acre parcel, and later figures of 14 and 12 acres."
+  ],
+  "sources": [
+   "s0116",
+   "s1133",
+   "s1134",
+   "s1135",
+   "s1136",
+   "s1137"
+  ]
+ },
+ {
+  "id": "olivet-lane",
+  "name": "Olivet Lane Vineyard",
+  "aka": [
+   "Olivet Lane",
+   "Olivet Lane Estate"
+  ],
+  "ava": "russian-river-valley",
+  "ava_text": "Russian River Valley",
+  "planted_year": 1975,
+  "acres": 60,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir"
+  ],
+  "summary": "Olivet Lane is a heritage Chardonnay and Pinot Noir vineyard on West Olivet Lane in the Santa Rosa Plain. The Pellegrini family farms the vineyard, whose fruit has been used by several Russian River Valley producers.",
+  "open_questions": [],
+  "sources": [
+   "s1139",
+   "s0648",
+   "s0951",
+   "s1140",
+   "s1141",
+   "s1142",
+   "s1143",
+   "s1144",
+   "s0654"
+  ]
+ },
+ {
+  "id": "pagani-ranch",
+  "name": "Pagani Ranch",
+  "aka": [],
+  "ava": "sonoma-valley",
+  "ava_text": "Sonoma Valley",
+  "planted_year": 1884,
+  "acres": null,
+  "varieties": [
+   "Zinfandel",
+   "Sauvignon Vert",
+   "Mataro",
+   "Palomino",
+   "Grand Noir",
+   "Carignane",
+   "Alicante Bouschet",
+   "Petite Sirah",
+   "Lenoir",
+   "Muscadelle"
+  ],
+  "summary": "Near Kenwood in Sonoma Valley, Pagani Ranch is an old-vine vineyard planted by Felice Pagani. Pagani descendants continue to tend and manage the property.",
+  "open_questions": [],
+  "sources": [
+   "s1145",
+   "s1146",
+   "s1147",
+   "s1148",
+   "s1149",
+   "s1150",
+   "s1151",
+   "s1152"
+  ]
+ },
+ {
+  "id": "papera-ranch",
+  "name": "Papera Ranch",
+  "aka": [
+   "Papera Vineyard",
+   "Papera Ranch (Carlo's)"
+  ],
+  "ava": "russian-river-valley",
+  "ava_text": "Russian River Valley",
+  "planted_year": 1934,
+  "acres": 2.8,
+  "varieties": [
+   "Zinfandel",
+   "Carignane",
+   "Petite Sirah",
+   "Valdiguié",
+   "Cabernet",
+   "Trousseau Gris",
+   "Mission",
+   "Pinot Noir",
+   "Colombard",
+   "Grey Riesling",
+   "Negrette",
+   "Syrah"
+  ],
+  "summary": "Celestino “Charlie” Papera planted the vineyard in 1934 near Piner and Olivet Roads. Stuart Coulson bought it in 2007, preserving the old vines.",
+  "open_questions": [],
+  "sources": [
+   "s1153",
+   "s1154",
+   "s1155",
+   "s1156",
+   "s1157",
+   "s1158",
+   "s1159",
+   "s1160",
+   "s1161"
+  ]
+ },
+ {
+  "id": "rhinefarm",
+  "name": "Rhinefarm Vineyard",
+  "aka": [
+   "Rhine Farm"
+  ],
+  "ava": "sonoma-valley",
+  "ava_text": "Sonoma Valley",
+  "planted_year": 1858,
+  "acres": 320,
+  "varieties": [
+   "Pinot Noir",
+   "Bordeaux varieties",
+   "Riesling",
+   "Traminer",
+   "Kleinberger",
+   "Semillon",
+   "Sauvignon Blanc",
+   "Marsanne",
+   "Petite Sirah",
+   "Merlot",
+   "Cabernet Sauvignon",
+   "Gewürztraminer"
+  ],
+  "summary": "Named by Jacob Gundlach after purchasing the land, Rhinefarm was first planted in 1858 and produced its first vintage in 1861. It is Gundlach Bundschu’s Sonoma Valley estate vineyard, farmed by the Bundschu family for generations.",
+  "open_questions": [],
+  "sources": [
+   "s0328",
+   "s1162",
+   "s1163",
+   "s1164",
+   "s1165",
+   "s1166",
+   "s0329",
+   "s1167",
+   "s1168"
+  ]
+ },
+ {
+  "id": "ritchie",
+  "name": "Ritchie Vineyard",
+  "aka": [
+   "Kent Ritchie Vineyard"
+  ],
+  "ava": "russian-river-valley",
+  "ava_text": "Russian River Valley",
+  "planted_year": 1972,
+  "acres": null,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Sauvignon Blanc"
+  ],
+  "summary": "Established by Kent Ritchie in the Russian River Valley, Ritchie Vineyard is known chiefly for Chardonnay. Sources also report Pinot Noir and Sauvignon Blanc.",
+  "open_questions": [],
+  "sources": [
+   "s1169",
+   "s0951",
+   "s0965",
+   "s1170",
+   "s1171",
+   "s1172",
+   "s1173",
+   "s1174"
+  ]
+ },
+ {
+  "id": "robert-young",
+  "name": "Robert Young Vineyard",
+  "aka": [
+   "Robert Young Vineyards"
+  ],
+  "ava": "alexander-valley",
+  "ava_text": "Alexander Valley",
+  "planted_year": 1963,
+  "acres": 317,
+  "varieties": [
+   "Cabernet Sauvignon",
+   "Chardonnay"
+  ],
+  "summary": "Peter Young purchased the Alexander Valley ranch in 1858. It passed to Silas Young and then Robert Young. Robert planted Cabernet Sauvignon in 1963. The vineyard’s Chardonnay gained attention through Chateau St. Jean’s vineyard-designated bottling.",
+  "open_questions": [],
+  "sources": [
+   "s0739",
+   "s0342",
+   "s0741",
+   "s1175",
+   "s0743",
+   "s1176",
+   "s1177",
+   "s1178",
+   "s0981"
+  ]
+ },
+ {
+  "id": "rochioli",
+  "name": "Rochioli Vineyard",
+  "aka": [
+   "Rochioli Ranch",
+   "Fenton Acres"
+  ],
+  "ava": "russian-river-valley",
+  "ava_text": "Russian River Valley",
+  "planted_year": 1959,
+  "acres": null,
+  "varieties": [
+   "French Colombard",
+   "Early Burgundy",
+   "Valdeguié (Napa Gamay)",
+   "Cabernet Sauvignon",
+   "Sauvignon Blanc",
+   "Pinot Noir",
+   "Chardonnay"
+  ],
+  "summary": "Formerly Fenton Acres, the property was acquired by Joe Rochioli Sr.. The family farmed the Westside Road property from the 1930s. Cabernet Sauvignon and Sauvignon Blanc were planted in 1959, followed by Pinot Noir in 1968.",
+  "open_questions": [],
+  "sources": [
+   "s0295",
+   "s0290",
+   "s0292",
+   "s1179",
+   "s1180",
+   "s1181",
+   "s0951",
+   "s0748",
+   "s0747"
+  ]
+ },
+ {
+  "id": "rockpile-ridge",
+  "name": "Rockpile Ridge Vineyard",
+  "aka": [
+   "Mauritson Rockpile"
+  ],
+  "ava": "rockpile",
+  "ava_text": "Rockpile AVA, Sonoma County",
+  "planted_year": 1884,
+  "acres": 34,
+  "varieties": [
+   "Malbec",
+   "Zinfandel"
+  ],
+  "summary": "S.P. Hallengren planted the first vines in 1884. The original site flooded in 1982, after which the Mauritson family planted higher up. The high-elevation vineyard is divided into distinct blocks.",
+  "open_questions": [],
+  "sources": [
+   "s1182",
+   "s1183",
+   "s1184",
+   "s0514"
+  ]
+ },
+ {
+  "id": "sangiacomo",
+  "name": "Sangiacomo Vineyards",
+  "aka": [
+   "Sangiacomo Family Vineyards",
+   "Sangiacomo Vineyard"
+  ],
+  "ava": "multiple-appellations",
+  "ava_text": "Carneros, Sonoma Valley, Sonoma Coast, Petaluma Gap",
+  "planted_year": 1969,
+  "acres": 1600,
+  "varieties": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Merlot",
+   "Syrah"
+  ],
+  "summary": "The Sangiacomo family bought Home Ranch in 1927 and planted its first vineyard in 1969. It farms about 1,600 acres across more than 100 sites. Home Ranch has 110 planted acres, first planted to grapes in 1980.",
+  "open_questions": [],
+  "sources": [
+   "s1185",
+   "s1186",
+   "s1187",
+   "s0671",
+   "s1188",
+   "s1189",
+   "s1190"
+  ]
+ },
+ {
+  "id": "saralees",
+  "name": "Saralee's Vineyard",
+  "aka": [
+   "Saralee and Rich Kunde Russian River Valley"
+  ],
+  "ava": "russian-river-valley",
+  "ava_text": "Russian River Valley",
+  "planted_year": 1989,
+  "acres": 200,
+  "varieties": [
+   "Chardonnay",
+   "Gewürztraminer",
+   "Pinot Blanc",
+   "Pinot Noir",
+   "Rousanne",
+   "Viognier"
+  ],
+  "summary": "Richard and Saralee Kunde established and planted the Russian River Valley vineyard in 1989. They sold it to Jackson Family Wines in 2012. Grapes from the vineyard supplied multiple wineries.",
+  "open_questions": [],
+  "sources": [
+   "s1191",
+   "s1192",
+   "s1193",
+   "s1194",
+   "s1195",
+   "s1196",
+   "s1197",
+   "s1198"
+  ]
+ },
+ {
+  "id": "seghesio-home-ranch",
+  "name": "Seghesio Home Ranch",
+  "aka": [
+   "Home Ranch",
+   "Home Ranch Vineyard",
+   "Home Ranch Estate Vineyard"
+  ],
+  "ava": "alexander-valley",
+  "ava_text": "Alexander Valley",
+  "planted_year": 1895,
+  "acres": 130,
+  "varieties": [
+   "Zinfandel",
+   "Sangiovese",
+   "Petite Sirah",
+   "Barbera",
+   "Carignane"
+  ],
+  "summary": "Home Ranch is a 130-acre Alexander Valley estate with founding Zinfandel blocks planted in 1895. Its historic Zinfandel field blend is also described as a seven-acre vineyard.",
+  "open_questions": [
+   "Reported acreage varies by scope: sources describe a 130-acre estate, a seven-acre historic Zinfandel field blend, and 56 acres purchased by Edoardo and Angela."
+  ],
+  "sources": [
+   "s1147",
+   "s1199",
+   "s1200",
+   "s1201",
+   "s1202",
+   "s1203",
+   "s1204"
+  ]
+ },
+ {
+  "id": "summa",
+  "name": "Summa Vineyard",
+  "aka": [
+   "Summa"
+  ],
+  "ava": "sonoma-coast",
+  "ava_text": "Sonoma Coast",
+  "planted_year": 1979,
+  "acres": 6,
+  "varieties": [
+   "Pinot Noir",
+   "Chardonnay",
+   "Gewürztraminer"
+  ],
+  "summary": "On Taylor Lane west of Occidental, about six miles inland from the Pacific, Summa was planted in 1979. Its original Chardonnay and Gewürztraminer vines were grafted over to Pinot Noir. Williams Selyem and Rivers-Marie are among the labels that made wines from the vineyard.",
+  "open_questions": [],
+  "sources": [
+   "s1205",
+   "s1206",
+   "s1207",
+   "s1208",
+   "s1209",
+   "s1210",
+   "s1211"
+  ]
+ },
+ {
+  "id": "teldeschi-ranch",
+  "name": "Teldeschi Ranch",
+  "aka": [],
+  "ava": "dry-creek-valley",
+  "ava_text": "Dry Creek Valley",
+  "planted_year": null,
+  "acres": null,
+  "varieties": [
+   "Zinfandel",
+   "Petite Sirah",
+   "Carignane",
+   "Alicante Bouschet"
+  ],
+  "summary": "The ranch lies on Dry Creek Valley’s east bench and spans three ranches. Its oldest vines are variously dated to the 1880s or 1890s, or to plantings between 1913 and 1919. The Teldeschi family has farmed the property for generations.",
+  "open_questions": [
+   "Vine age and planting dates differ: vines are described as dating to the 1880s or 1890s, while another account says the 30 acres were planted between 1913 and 1919."
+  ],
+  "sources": [
+   "s1213",
+   "s1214",
+   "s0970",
+   "s1215",
+   "s0964"
+  ]
+ },
+ {
+  "id": "trenton-estate",
+  "name": "Trenton Estate Vineyard",
+  "aka": [
+   "Joseph Swan estate vineyard"
+  ],
+  "ava": "russian-river-valley",
+  "ava_text": "Russian River Valley",
+  "planted_year": null,
+  "acres": 11,
+  "varieties": [
+   "Zinfandel",
+   "Pinot Noir",
+   "Chardonnay",
+   "Cabernet Sauvignon",
+   "Syrah",
+   "Viognier"
+  ],
+  "summary": "On Laguna Road near Forestville, the estate began as a Zinfandel farm bought by Joseph Swan in 1967. Replanting to cool-climate varieties began in the late 1960s. The vineyard is mostly Pinot Noir and supplies Joseph Swan wines.",
+  "open_questions": [],
+  "sources": [
+   "s0380",
+   "s1221",
+   "s0375",
+   "s1222",
+   "s0377"
+  ]
+ },
+ {
+  "id": "geyserville",
+  "name": "Whitton Ranch",
+  "aka": [
+   "Geyserville vineyard",
+   "Whitten Ranch"
+  ],
+  "ava": "alexander-valley",
+  "ava_text": "Alexander Valley",
+  "planted_year": 1882,
+  "acres": null,
+  "varieties": [
+   "Zinfandel",
+   "Carignane",
+   "Petite Sirah",
+   "Mataro (Mourvedre)",
+   "Grenache",
+   "Alicante Bouschet"
+  ],
+  "summary": "Whitton Ranch includes Old Patch vines planted in 1882 and Old Carignane vines planted in 1891. Its grapes have been used in Ridge’s Geyserville wine since 1966.",
+  "open_questions": [],
+  "sources": [
+   "s1029",
+   "s1030",
+   "s1031",
+   "s1032",
+   "s1033",
+   "s1034",
+   "s1035",
+   "s1036",
+   "s1037"
+  ]
+ }
+]
